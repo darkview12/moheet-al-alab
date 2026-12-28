@@ -1,0 +1,42 @@
+name: Auto-Sync Moheet Al-Alab Live Data
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    # Allows clicking "Run workflow" manually anytime from GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run live data sync (PlayStation + Xbox + RAWG + Epic + Steam + CheapShark)
+        env:
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+        run: node scripts/sync-live-data.mjs
+
+      - name: Commit updated liveCache.json if changed
+        run: |
+          git config user.name "moheet-sync-bot"
+          git config user.email "bot@moheet-al-alab.local"
+          git add src/data/liveCache.json public/data/liveCache.json
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+          else
+            git commit -m "chore: auto-sync live gaming data [skip ci]"
+            git push
+          fi
