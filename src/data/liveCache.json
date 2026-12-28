@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:22:38.775Z",
+  "updatedAt": "2026-12-28T08:41:14.145Z",
   "sources": {
     "ps5": 0,
     "psPlus": 2,
@@ -142,7 +142,7 @@
       "cover": "https://store-images.s-microsoft.com/image/apps.22864.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.5f48bc6d-4e6e-4dd4-b62b-b8fa3ec03e12",
       "genre": "تصويب • Game Pass",
       "studio": "Counterplay Games",
-      "releaseDate": "2026-12-31T08:22:12.928Z",
+      "releaseDate": "2026-12-31T08:41:04.198Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -172,7 +172,7 @@
       "cover": "https://store-images.s-microsoft.com/image/apps.40263.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.3faa6703-1981-4c6f-bff1-3a9a17623f03",
       "genre": "استراتيجية • Game Pass",
       "studio": "MogDogBlog Productions",
-      "releaseDate": "2027-01-04T08:22:12.930Z",
+      "releaseDate": "2027-01-04T08:41:04.199Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -202,7 +202,7 @@
       "cover": "https://store-images.s-microsoft.com/image/apps.5120.14576195458012072.b85778c5-f1b5-40e0-b145-97031a538f8b.00bde7e6-01ad-40a9-935a-ce3ef6d86d94",
       "genre": "تقمص أدوار • Game Pass",
       "studio": "Chucklefish, Robotality",
-      "releaseDate": "2027-01-12T08:22:12.930Z",
+      "releaseDate": "2027-01-12T08:41:04.199Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -296,7 +296,7 @@
       "cover": "https://store-images.s-microsoft.com/image/apps.56898.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.e6e1ddfa-7b93-40be-9681-5a4ea47f29a6",
       "genre": "محاكاة • Game Pass",
       "studio": "Gaming Minds Studios",
-      "releaseDate": "2027-01-16T08:22:12.930Z",
+      "releaseDate": "2027-01-16T08:41:04.199Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -608,6 +608,66 @@
       "isLive": true
     },
     {
+      "id": "steam-5794200",
+      "title": "Horde Rider",
+      "englishTitle": "Horde Rider",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794200/1d01e92b785e11c5c19dde5755f2cc8241ce5370/header.jpg?t=1798444909",
+      "genre": "أكشن • مغامرة",
+      "studio": "Omut Games",
+      "releaseDate": "2026-12-28T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 3.36,
+      "priceSar": 12.59,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5794200",
+      "summary": "لعبة أكشن • مغامرة متوفرة على PC (بسعر 12.59 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5800290",
+      "title": "Astra Tactics",
+      "englishTitle": "Astra Tactics",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800290/37dc59164a8a5502d05b56ab0c344f4ed299a69e/header.jpg?t=1798444834",
+      "genre": "مستقلة • تقمص الأدوار",
+      "studio": "Mey Games",
+      "releaseDate": "2026-12-28T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 6.48,
+      "priceSar": 24.29,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5800290",
+      "summary": "لعبة مستقلة • تقمص الأدوار متوفرة على PC (بسعر 24.29 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
       "id": "steam-4703140",
       "title": "Orbit Crisis",
       "englishTitle": "Orbit Crisis",
@@ -660,67 +720,6 @@
       "storeLabel": "Steam السعودية",
       "storeUrl": "https://store.steampowered.com/app/5672210",
       "summary": "لعبة تعدين من منظور الشخص الأول: الطريق مغلق، فلا خيار أمامك سوى الحفر. اشقّ نفقًا عبر الجبل بمعول صدئ، واستخرج 12 نوعًا من الخام من الفحم حتى الألماس، وبِعه في المخيم لتطوّر عدّتك إلى مطارق هوائية ومثاقب وحفارات عملاقة. احفر وحدك أو مع ما يصل إلى 3 أصدقاء في اللعب التعاوني عبر الإنترنت.",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5532160",
-      "title": "Coalescence",
-      "englishTitle": "Coalescence",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532160/fe1455497f9fc28928be7ebbf667cfc5e58219d6/header.jpg?t=1798434101",
-      "genre": "مستقلة • ألعاب مجانية",
-      "studio": "SpecialKnifeStudios",
-      "releaseDate": "2026-12-27T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 0,
-      "priceSar": 0,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5532160",
-      "summary": "لعبة مستقلة • ألعاب مجانية متوفرة على PC (متاحة مجاناً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam",
-        "مجانية"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-3661680",
-      "title": "Brink of Broken",
-      "englishTitle": "Brink of Broken",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3661680/745aea0b555359f14ea25f91cd37a2e0c344ef28/header.jpg?t=1798434011",
-      "genre": "مستقلة • تقمص الأدوار",
-      "studio": "Hairy Skull Games LLC",
-      "releaseDate": "2026-12-27T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 2.36,
-      "priceSar": 8.86,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/3661680",
-      "summary": "لعبة مستقلة • تقمص الأدوار متوفرة على PC (بسعر 8.86 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "جديدة",
         "Steam"
