@@ -118,6 +118,7 @@ function parseSteamDate(dateObj, fallbackDays = 0) {
     const parsed = Date.parse(raw);
     if (!Number.isNaN(parsed)) return new Date(parsed).toISOString();
   }
+  if (fallbackDays == null) return null;
   const d = new Date();
   d.setDate(d.getDate() + fallbackDays);
   d.setHours(18, 0, 0, 0);
@@ -254,7 +255,7 @@ function localizePlayStationHeadline(title = '') {
   return t;
 }
 
-function mapXboxProduct(p, badge, status, extraDaysOffset = 7) {
+function mapXboxProduct(p, badge, status) {
   const loc = p?.LocalizedProperties?.[0] || {};
   const title = loc.ProductTitle || 'Xbox Game';
   const rawDesc = stripHtml(loc.ShortDescription || loc.ProductDescription || '');
@@ -263,13 +264,12 @@ function mapXboxProduct(p, badge, status, extraDaysOffset = 7) {
     p?.DisplaySkuAvailabilities?.[0]?.Availabilities?.[0]?.OrderManagementData?.Price;
   const priceSar = priceObj?.CurrencyCode === 'SAR' ? Number(priceObj.ListPrice || 0) : null;
   const priceUsd = priceSar != null ? Number((priceSar / 3.75).toFixed(2)) : Number(priceObj?.ListPrice || 0);
+  // Only use a REAL release date from Microsoft DisplayCatalog (ignore placeholder years like 2099 / 9999)
   const releaseRaw = p?.MarketProperties?.[0]?.OriginalReleaseDate;
-  const releaseIso =
-    status === 'upcoming'
-      ? new Date(Date.now() + extraDaysOffset * 86400000).toISOString()
-      : releaseRaw && !Number.isNaN(Date.parse(releaseRaw))
-        ? new Date(releaseRaw).toISOString()
-        : new Date().toISOString();
+  const parsedMs = releaseRaw ? Date.parse(releaseRaw) : NaN;
+  const releaseYear = !Number.isNaN(parsedMs) ? new Date(parsedMs).getUTCFullYear() : 0;
+  const isValidRealDate = !Number.isNaN(parsedMs) && releaseYear >= 2000 && releaseYear <= 2035;
+  const releaseIso = isValidRealDate ? new Date(parsedMs).toISOString() : null;
   const rawCat = p?.Properties?.Category || '';
   const arCat = GENRE_AR[rawCat] || rawCat || 'ألعاب Xbox';
   const platforms = ['Xbox'];
@@ -332,8 +332,8 @@ async function fetchXboxGamePass() {
     fetchXboxProductsByIds(sampleCatalogIds),
   ]);
 
-  const comingGames = comingProds.map((p, i) => mapXboxProduct(p, 'قادمة لـ Game Pass', 'upcoming', 3 + i * 4));
-  const leavingGames = leavingProds.map((p) => mapXboxProduct(p, 'تغادر Game Pass قريباً', 'released'));
+  const comingGames = comingProds.map((p) => mapXboxProduct(p, 'قادمة لـ Game Pass', 'upcoming'));
+  const leavingGames = leavingProds.map((p) => mapXboxProduct(p, 'ستُزال قريباً', 'released'));
   const catalogDeals = catalogProds.map((p) => {
     const g = mapXboxProduct(p, 'ضمن Game Pass', 'released');
     return {
@@ -350,7 +350,8 @@ async function fetchXboxGamePass() {
       oldPriceSar: g.priceSar || 199,
       newPriceSar: 0,
       discountPercent: 0,
-      expiresInDays: 30,
+      expiresAt: null,
+      expiresInDays: null,
       summary: g.summary,
       genre: g.genre,
       studio: g.studio,
@@ -368,15 +369,16 @@ async function fetchXboxGamePass() {
     cover: g.cover,
     platform: 'Xbox',
     store: 'Xbox Game Pass',
-    badge: 'تغادر قريباً',
+    badge: 'آخر فرصة',
     type: 'leaving',
     oldPriceUsd: g.priceUsd || 49.99,
     newPriceUsd: 0,
     oldPriceSar: g.priceSar || 169,
     newPriceSar: 0,
     discountPercent: 0,
-    expiresInDays: 7,
-    summary: `العبها قبل مغادرتها مكتبة Game Pass. ${g.summary}`,
+    expiresAt: null,
+    expiresInDays: null,
+    summary: `العبها قبل إزالتها من مكتبة Game Pass. ${g.summary}`,
     genre: g.genre,
     studio: g.studio,
     arabicStatus: 'unconfirmed',
@@ -561,8 +563,12 @@ async function lookupArabicOnSteamByTitle(title = '') {
       : details?.is_free
         ? 0
         : null;
-    if (ar.status === 'unconfirmed' && priceSar == null) return null;
-    return { ...ar, priceSar };
+    // Also return exact Steam release date when confirmed (helps fill unconfirmed Game Pass dates!)
+    const realSteamDate = details?.release_date?.date
+      ? parseSteamDate(details.release_date, null)
+      : null;
+    if (ar.status === 'unconfirmed' && priceSar == null && !realSteamDate) return null;
+    return { ...ar, priceSar, realReleaseDate: realSteamDate };
   } catch {
     return null;
   }
@@ -609,9 +615,10 @@ async function fetchSteamSpecialsAndGames() {
       oldPriceSar: oldSar,
       newPriceSar: newSar,
       discountPercent: sp.discount_percent,
+      expiresAt: sp.discount_expiration ? new Date(sp.discount_expiration * 1000).toISOString() : null,
       expiresInDays: sp.discount_expiration
         ? Math.max(1, Math.ceil((sp.discount_expiration * 1000 - Date.now()) / 86400000))
-        : 5,
+        : null,
       metacritic: details?.metacritic?.score || null,
       summary: (() => {
         const raw = stripHtml(details?.short_description || '');
@@ -758,7 +765,8 @@ async function fetchCheapSharkDeals() {
       oldPriceUsd: Number(d.normalPrice) || 0,
       newPriceUsd: Number(d.salePrice) || 0,
       discountPercent: Math.round(Number(d.savings) || 0),
-      expiresInDays: 5,
+      expiresAt: null,
+      expiresInDays: null,
       metacritic: Number(d.metacriticScore) || null,
       arabicStatus: 'unconfirmed',
       storeUrl: steamId ? `https://store.steampowered.com/app/${steamId}` : `https://www.cheapshark.com/redirect?dealID=${d.dealID}`,
@@ -925,6 +933,9 @@ async function main() {
         g.priceUsd = Number((matched.priceSar / 3.75).toFixed(2));
         g.storeLabel = 'Steam السعودية / المتاجر';
       }
+      if (!g.releaseDate && matched.realReleaseDate) {
+        g.releaseDate = matched.realReleaseDate;
+      }
       g.summary = buildArabicSummary({
         genre: g.genre.replace(/\s*•\s*Game Pass/i, ''),
         platforms: g.platforms,
@@ -942,14 +953,21 @@ async function main() {
     console.log(`  ✓ Steam cross-check verified Arabic status for ${crossChecked} console/Game Pass titles`);
   }
 
-  // Sort final games list cleanly: upcoming soonest-first, then newly released newest-first
+  // Sort final games list cleanly: upcoming WITH confirmed date soonest-first, then TBD upcoming, then newly released newest-first
   games.sort((a, b) => {
     const aUp = a.status === 'upcoming';
     const bUp = b.status === 'upcoming';
     if (aUp && !bUp) return -1;
     if (!aUp && bUp) return 1;
-    if (aUp) return Date.parse(a.releaseDate) - Date.parse(b.releaseDate);
-    return Date.parse(b.releaseDate) - Date.parse(a.releaseDate);
+    if (aUp) {
+      const aHas = Boolean(a.releaseDate);
+      const bHas = Boolean(b.releaseDate);
+      if (aHas && !bHas) return -1;
+      if (!aHas && bHas) return 1;
+      if (!aHas && !bHas) return 0;
+      return Date.parse(a.releaseDate) - Date.parse(b.releaseDate);
+    }
+    return Date.parse(b.releaseDate || 0) - Date.parse(a.releaseDate || 0);
   });
 
   // Console-first deals ordering: PS Plus lineups (announcements) + Xbox Game Pass + Epic Free + Steam SA + CheapShark

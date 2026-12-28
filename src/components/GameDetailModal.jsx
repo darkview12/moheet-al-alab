@@ -112,7 +112,7 @@ export default function GameDetailModal({
             <div>
               <div style={{ fontSize: '0.66rem', color: '#647b9e', fontWeight: 700 }}>
                 {game.dealType === 'leaving'
-                  ? 'تغادر Game Pass'
+                  ? 'نهاية الإتاحة'
                   : game.dealType === 'subscription' || game.isAnnouncement
                     ? 'حالة التوفر'
                     : game.isDeal
@@ -123,16 +123,20 @@ export default function GameDetailModal({
                 {game.dealType === 'subscription' || game.isAnnouncement
                   ? 'ضمن الاشتراك الآن'
                   : game.dealType === 'leaving'
-                    ? `خلال ${pluralDays(game.expiresInDays || 7, true)}`
-                    : formatArabicDate(game.releaseDate)}
+                    ? game.expiresInDays
+                      ? `خلال ${pluralDays(game.expiresInDays, true)}`
+                      : 'ستُزال قريباً'
+                    : game.isDeal && !game.releaseDate
+                      ? 'لفترة محدودة'
+                      : formatArabicDate(game.releaseDate)}
               </div>
-              {!cd.passed && !game.isDeal && !game.isAnnouncement && (
+              {!cd.passed && !cd.tbd && !game.isDeal && !game.isAnnouncement && (
                 <div style={{ fontSize: '0.68rem', color: '#9ab0d1', marginTop: 1 }}>
                   <Clock size={10} style={{ verticalAlign: '-1px', marginLeft: 3 }} />
                   متبقي {pluralDays(cd.days, true)} و {cd.hours} ساعة
                 </div>
               )}
-              {game.isDeal && game.dealType === 'discount' && (
+              {game.isDeal && game.dealType === 'discount' && game.releaseDate && (
                 <div style={{ fontSize: '0.68rem', color: '#9ab0d1', marginTop: 1 }}>
                   تاريخ انتهاء الخصم وليس الإصدار
                 </div>

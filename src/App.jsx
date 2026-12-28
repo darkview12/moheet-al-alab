@@ -71,8 +71,8 @@ function dealToModalGame(deal) {
     cover: deal.cover,
     genre: deal.genre || (deal.type === 'free' ? 'عرض مجاني لفترة محدودة' : deal.type === 'subscription' ? 'اشتراك كونسول' : 'تخفيض رقمي'),
     studio: deal.studio || deal.store,
-    releaseDate: deal.expiresAt || new Date(Date.now() + (deal.expiresInDays || 7) * 86400000).toISOString(),
-    expiresInDays: deal.expiresInDays || 7,
+    releaseDate: deal.expiresAt || null,
+    expiresInDays: deal.expiresInDays ?? null,
     isDeal: true,
     dealType: deal.type,
     isAnnouncement: Boolean(deal.isAnnouncement),
@@ -516,7 +516,7 @@ export default function App() {
                       <div className="hero-meta">
                         {featuredGame.platforms.join(' • ')} — {formatArabicDate(featuredGame.releaseDate)}
                       </div>
-                      {!featuredCd.passed && (
+                      {!featuredCd.passed && !featuredCd.tbd && (
                         <div className="hero-countdown">
                           <div className="cd-unit">
                             <span className="cd-val">{String(featuredCd.days).padStart(2, '0')}</span>
@@ -639,7 +639,13 @@ export default function App() {
                         <div className="game-footer">
                           <span className="game-date">
                             <Clock size={12} />
-                            {cd.passed ? 'متوفرة الآن' : cd.days === 0 ? 'اليوم!' : `بعد ${pluralDays(cd.days, true)}`}
+                            {cd.tbd
+                              ? 'قريباً (التاريخ يُحدد لاحقاً)'
+                              : cd.passed
+                                ? 'متوفرة الآن'
+                                : cd.days === 0
+                                  ? 'اليوم!'
+                                  : `بعد ${pluralDays(cd.days, true)}`}
                           </span>
                           {arKey !== 'unconfirmed' && (
                             <span
@@ -847,10 +853,14 @@ export default function App() {
                             )}
                             <span style={{ fontSize: '0.66rem', color: '#9ab0d1' }}>
                               {deal.type === 'leaving'
-                                ? `تغادر خلال ${pluralDays(deal.expiresInDays, true)}`
+                                ? deal.expiresInDays
+                                  ? `تنتهي إتاحتها خلال ${pluralDays(deal.expiresInDays, true)}`
+                                  : 'آخر فرصة قبل الإزالة'
                                 : deal.type === 'subscription'
                                   ? 'ضمن الاشتراك'
-                                  : `ينتهي خلال ${pluralDays(deal.expiresInDays, true)}`}
+                                  : deal.expiresInDays
+                                    ? `ينتهي خلال ${pluralDays(deal.expiresInDays, true)}`
+                                    : 'عرض لفترة محدودة'}
                             </span>
                           </div>
                         </div>
@@ -961,9 +971,11 @@ export default function App() {
                         </div>
 
                         <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#59d0ff' }}>
-                          {cd.passed
-                            ? 'متوفرة الآن!'
-                            : `${pluralDays(cd.days)} • ${cd.hours} س • ${cd.minutes} د • ${cd.seconds} ث`}
+                          {cd.tbd
+                            ? 'قريباً (بانتظار التاريخ الرسمي)'
+                            : cd.passed
+                              ? 'متوفرة الآن!'
+                              : `${pluralDays(cd.days)} • ${cd.hours} س • ${cd.minutes} د • ${cd.seconds} ث`}
                         </div>
 
                         <div className="game-footer">
@@ -994,7 +1006,7 @@ export default function App() {
               {[
                 { key: 'launch', label: 'تنبيه عند صدور ألعاب PS5 و Xbox' },
                 { key: 'delay', label: 'تنبيه بألعاب PS Plus و Game Pass الشهرية' },
-                { key: 'freebies', label: 'تنبيه قبل مغادرة أي لعبة من Game Pass' },
+                { key: 'freebies', label: 'تنبيه قبل إزالة أي لعبة من Game Pass' },
               ].map((item) => (
                 <div key={item.key} className="control-row">
                   <span style={{ fontSize: '0.78rem' }}>{item.label}</span>
@@ -1048,7 +1060,7 @@ export default function App() {
               {[
                 {
                   name: 'Xbox Game Pass السعودية',
-                  role: `الكتالوج: ${liveCache?.sources?.xboxCatalog ?? 0} • قادمة: ${liveCache?.sources?.xboxComingSoon ?? 0} • عروض/مغادرة: ${liveCache?.sources?.xboxDeals ?? 0}`,
+                  role: `الكتالوج: ${liveCache?.sources?.xboxCatalog ?? 0} • قادمة: ${liveCache?.sources?.xboxComingSoon ?? 0} • ستُزال/ضمن الاشتراك: ${liveCache?.sources?.xboxDeals ?? 0}`,
                   ok: (liveCache?.sources?.xboxCatalog ?? 0) > 0,
                 },
                 {

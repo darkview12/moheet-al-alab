@@ -24,7 +24,9 @@ export function formatPrice(usdAmount, currencyCode = 'SAR', exactSar = null) {
 }
 
 export function formatArabicDate(isoDate) {
+  if (!isoDate) return 'يُعلن لاحقاً';
   const date = new Date(isoDate);
+  if (Number.isNaN(date.getTime())) return 'يُعلن لاحقاً';
   try {
     return new Intl.DateTimeFormat('ar-SA', {
       day: 'numeric',
@@ -37,15 +39,21 @@ export function formatArabicDate(isoDate) {
 }
 
 export function getCountdownParts(targetIso, nowMs) {
+  if (!targetIso) {
+    return { tbd: true, passed: false, days: 0, hours: 0, minutes: 0, seconds: 0 };
+  }
   const diff = new Date(targetIso).getTime() - nowMs;
+  if (Number.isNaN(diff)) {
+    return { tbd: true, passed: false, days: 0, hours: 0, minutes: 0, seconds: 0 };
+  }
   if (diff <= 0) {
-    return { passed: true, days: 0, hours: 0, minutes: 0, seconds: 0 };
+    return { tbd: false, passed: true, days: 0, hours: 0, minutes: 0, seconds: 0 };
   }
   const days = Math.floor(diff / (1000 * 60 * 60 * 24));
   const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
   const minutes = Math.floor((diff / (1000 * 60)) % 60);
   const seconds = Math.floor((diff / 1000) % 60);
-  return { passed: false, days, hours, minutes, seconds };
+  return { tbd: false, passed: false, days, hours, minutes, seconds };
 }
 
 export function useNow(intervalMs = 1000) {
