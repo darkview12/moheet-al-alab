@@ -28,9 +28,9 @@
       "platforms": [
         "PC"
       ],
-      "arabicStatus": "none",
+      "arabicStatus": "subtitled",
       "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
+      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
       "hype": 80,
       "rating": null,
       "priceUsd": 0,
@@ -618,9 +618,9 @@
       "platforms": [
         "PC"
       ],
-      "arabicStatus": "subtitled",
+      "arabicStatus": "none",
       "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
+      "arabicSource": "بيانات Steam التلقائية",
       "hype": 82,
       "rating": null,
       "priceUsd": 0.72,
