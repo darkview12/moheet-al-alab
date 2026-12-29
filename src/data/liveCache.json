@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:54:46.060Z",
+  "updatedAt": "2026-12-29T11:38:08.558Z",
   "sources": {
     "ps5": 0,
     "psPlus": 2,
@@ -10,19 +10,19 @@
     "steamGames": 7,
     "steamSpecials": 4,
     "cheapShark": 5,
-    "rawg": 12
+    "rawg": 11
   },
   "rawgEnabled": true,
   "errors": [],
   "games": [
     {
-      "id": "steam-5783710",
-      "title": "借光 (Borrowed Glow)",
-      "englishTitle": "借光 (Borrowed Glow)",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783710/81e86d68ee86181a96828cf8a8ebdff9f2e5d3cd/header.jpg?t=1798422433",
-      "genre": "مغامرة • مستقلة",
-      "studio": "Fluvilume",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
+      "id": "steam-4179320",
+      "title": "Reflex Blitz",
+      "englishTitle": "Reflex Blitz",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/62acd0b91562843a75fa697c1ad372d767a8afaa/header.jpg?t=1797956274",
+      "genre": "مغامرة • ترفيه",
+      "studio": "Brutal Studio's",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -36,66 +36,8 @@
       "priceUsd": 0,
       "priceSar": null,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5783710",
-      "summary": "لعبة مغامرة • مستقلة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5084690",
-      "title": "PixPipeline",
-      "englishTitle": "PixPipeline",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084690/9f3844056fba7692a8490da393d742736d6d8c7f/header.jpg?t=1798369642",
-      "genre": "الرسوم المتحركة والنمذجة • التصميم والرسم التوضيحي",
-      "studio": "Studio Yotsuba",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
-      "status": "upcoming",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 80,
-      "rating": null,
-      "priceUsd": 0,
-      "priceSar": null,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5084690",
-      "summary": "لعبة الرسوم المتحركة والنمذجة • التصميم والرسم التوضيحي قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5128970",
-      "title": "PineCut",
-      "englishTitle": "PineCut",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128970/fef6cc979926cd077f4828ccb5a0290cc55ae1ad/header.jpg?t=1798347127",
-      "genre": "ألعاب مجانية • الأدوات",
-      "studio": "KimPineapple",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
-      "status": "upcoming",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 80,
-      "rating": null,
-      "priceUsd": 0,
-      "priceSar": null,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5128970",
-      "summary": "لعبة ألعاب مجانية • الأدوات قادمة على PC (متاحة مجاناً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "storeUrl": "https://store.steampowered.com/app/4179320",
+      "summary": "لعبة مغامرة • ترفيه قادمة على PC (متاحة مجاناً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "Steam",
         "مجانية"
@@ -104,33 +46,59 @@
       "isLive": true
     },
     {
-      "id": "rawg-490430",
-      "title": "Prince of Persia: The Sands of Time Remake",
-      "englishTitle": "Prince of Persia: The Sands of Time Remake",
-      "cover": "https://media.rawg.io/media/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
-      "genre": "أكشن",
-      "studio": "RAWG",
-      "releaseDate": "2026-12-31T00:00:00.000Z",
+      "id": "steam-5450050",
+      "title": "I Grew a Planet",
+      "englishTitle": "I Grew a Planet",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450050/43d7d3214f51ad28516592c249343df8d9f44b91/header.jpg?t=1798442322",
+      "genre": "أكشن • مغامرة",
+      "studio": "Asteroid Studio",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
-        "PC",
-        "PS5",
-        "Xbox"
+        "PC"
       ],
-      "arabicStatus": "unconfirmed",
+      "arabicStatus": "none",
       "arabicVotes": 0,
-      "arabicSource": "بانتظار تأكيد المجتمع",
-      "hype": 94,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 80,
       "rating": null,
-      "priceUsd": null,
+      "priceUsd": 0,
       "priceSar": null,
-      "storeLabel": "RAWG",
-      "storeUrl": "https://rawg.io/games/prince-of-persia-the-sands-of-time-remake",
-      "summary": "لعبة أكشن قادمة على PC و PS5 و Xbox عبر RAWG وبانتظار تأكيد دعم اللغة العربية.",
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5450050",
+      "summary": "لعبة أكشن • مغامرة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
-        "إصدار قادم",
-        "RAWG"
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5672510",
+      "title": "拆！就是这一张！Rip! That’s the One!",
+      "englishTitle": "拆！就是这一张！Rip! That’s the One!",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672510/117fbf843afc0f7a141a4e4dd0bb499748ae85e9/header.jpg?t=1798519378",
+      "genre": "ترفيه • مستقلة",
+      "studio": "0326Game",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "upcoming",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 80,
+      "rating": null,
+      "priceUsd": 0,
+      "priceSar": null,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5672510",
+      "summary": "لعبة ترفيه • مستقلة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "Steam"
       ],
       "featured": false,
       "isLive": true
@@ -608,13 +576,13 @@
       "isLive": true
     },
     {
-      "id": "steam-5794200",
-      "title": "Horde Rider",
-      "englishTitle": "Horde Rider",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794200/1d01e92b785e11c5c19dde5755f2cc8241ce5370/header.jpg?t=1798444909",
-      "genre": "أكشن • مغامرة",
-      "studio": "Omut Games",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
+      "id": "steam-5792500",
+      "title": "Escalation: Storm the Fort",
+      "englishTitle": "Escalation: Storm the Fort",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792500/4e180ae3c8f2620f30ebd467812a43e4b44124e1/header.jpg?t=1798538266",
+      "genre": "أكشن • مستقلة",
+      "studio": "Escalation",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
       "status": "released",
       "delayed": false,
       "platforms": [
@@ -625,11 +593,11 @@
       "arabicSource": "بيانات Steam التلقائية",
       "hype": 82,
       "rating": null,
-      "priceUsd": 3.36,
-      "priceSar": 12.59,
+      "priceUsd": 5.27,
+      "priceSar": 19.75,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5794200",
-      "summary": "لعبة أكشن • مغامرة متوفرة على PC (بسعر 12.59 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "storeUrl": "https://store.steampowered.com/app/5792500",
+      "summary": "لعبة أكشن • مستقلة متوفرة على PC (بسعر 19.75 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "جديدة",
         "Steam"
@@ -638,73 +606,13 @@
       "isLive": true
     },
     {
-      "id": "steam-5800290",
-      "title": "Astra Tactics",
-      "englishTitle": "Astra Tactics",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800290/37dc59164a8a5502d05b56ab0c344f4ed299a69e/header.jpg?t=1798444834",
-      "genre": "مستقلة • تقمص الأدوار",
-      "studio": "Mey Games",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 6.48,
-      "priceSar": 24.29,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5800290",
-      "summary": "لعبة مستقلة • تقمص الأدوار متوفرة على PC (بسعر 24.29 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-4703140",
-      "title": "Orbit Crisis",
-      "englishTitle": "Orbit Crisis",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703140/dab26170e67182d0a9287d3ce2646cd93206c5cd/header.jpg?t=1798442031",
+      "id": "steam-5810010",
+      "title": "CIRCLE",
+      "englishTitle": "CIRCLE",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810010/605c96e647d42eb62198b165169c8eaf10b074a3/header.jpg?t=1798536078",
       "genre": "ترفيه • مستقلة",
-      "studio": "Serious Hallucinations",
-      "releaseDate": "2026-12-27T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 3.24,
-      "priceSar": 12.14,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/4703140",
-      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 12.14 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5672210",
-      "title": "Dig Through a Mountain",
-      "englishTitle": "Dig Through a Mountain",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672210/473438e32a5667f62e401c044bc6b2252ce33241/header.jpg?t=1798442401",
-      "genre": "ترفيه • مستقلة",
-      "studio": "Genesis Works Studio",
-      "releaseDate": "2026-12-27T17:00:00.000Z",
+      "studio": "REN",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
       "status": "released",
       "delayed": false,
       "platforms": [
@@ -715,11 +623,71 @@
       "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
       "hype": 82,
       "rating": null,
-      "priceUsd": 5.12,
-      "priceSar": 19.19,
+      "priceUsd": 0.72,
+      "priceSar": 2.69,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5672210",
-      "summary": "لعبة تعدين من منظور الشخص الأول: الطريق مغلق، فلا خيار أمامك سوى الحفر. اشقّ نفقًا عبر الجبل بمعول صدئ، واستخرج 12 نوعًا من الخام من الفحم حتى الألماس، وبِعه في المخيم لتطوّر عدّتك إلى مطارق هوائية ومثاقب وحفارات عملاقة. احفر وحدك أو مع ما يصل إلى 3 أصدقاء في اللعب التعاوني عبر الإنترنت.",
+      "storeUrl": "https://store.steampowered.com/app/5810010",
+      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 2.69 ر.س تقريباً عبر Steam السعودية) وتدعم اللغة العربية (ترجمة/واجهة).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5464180",
+      "title": "Night Study: Korean Ghost Stories",
+      "englishTitle": "Night Study: Korean Ghost Stories",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464180/ee803800f66c840935784568ca67318a7870a833/header.jpg?t=1798535264",
+      "genre": "مغامرة • مستقلة",
+      "studio": "K-magpie",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 4.87,
+      "priceSar": 18.26,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5464180",
+      "summary": "لعبة مغامرة • مستقلة متوفرة على PC (بسعر 18.26 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5707940",
+      "title": "HOMELEY",
+      "englishTitle": "HOMELEY",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707940/58511846f8070e46e144cfd533ec25725f3ae2ea/header.jpg?t=1798534407",
+      "genre": "ترفيه • مستقلة",
+      "studio": "SIENTURE",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "subtitled",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 5.76,
+      "priceSar": 21.59,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5707940",
+      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 21.59 ر.س تقريباً عبر Steam السعودية) وتدعم اللغة العربية (ترجمة/واجهة).",
       "tags": [
         "جديدة",
         "Steam"
@@ -946,10 +914,10 @@
       "source": "Xbox Game Pass Live"
     },
     {
-      "id": "epic-c44e9c5a41fd409baca8acb28887ecd8",
+      "id": "epic-a531d855e14041518358f2d1f743adde",
       "gameId": null,
-      "title": "Monument Valley 3",
-      "cover": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+      "title": "Alien: Isolation",
+      "cover": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
       "platform": "PC",
       "store": "Epic Games",
       "badge": "مجانية الآن على Epic",
@@ -957,10 +925,10 @@
       "oldPriceUsd": 29.99,
       "newPriceUsd": 0,
       "discountPercent": 100,
-      "expiresAt": "2026-12-28T16:00:00.000Z",
+      "expiresAt": "2026-12-29T16:00:00.000Z",
       "expiresInDays": 1,
       "arabicStatus": "unconfirmed",
-      "storeUrl": "https://store.epicgames.com/ar/p/monument-valley-3-e8f642",
+      "storeUrl": "https://store.epicgames.com/ar/p/alien-isolation",
       "source": "Epic Games Live"
     },
     {
@@ -979,7 +947,7 @@
       "newPriceSar": 148.85,
       "discountPercent": 35,
       "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 8,
+      "expiresInDays": 7,
       "metacritic": 96,
       "summary": "لعبة مغامرة • تقمص الأدوار متوفرة على PC (بسعر 148.85 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "genre": "مغامرة • تقمص الأدوار",
@@ -1005,7 +973,7 @@
       "newPriceSar": 161.85,
       "discountPercent": 35,
       "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 8,
+      "expiresInDays": 7,
       "metacritic": 94,
       "summary": "لعبة تقمص الأدوار الخيالية والأكشن الجديدة. ارتقِ بتشوهاتك ودع النعيم يرشدك إلى قوة طوق إلدن الخطيرة وأصبح سيد إلدن في الأراضي الوسطى.",
       "genre": "أكشن • تقمص الأدوار",
@@ -1013,6 +981,32 @@
       "arabicStatus": "subtitled",
       "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
       "storeUrl": "https://store.steampowered.com/app/1245620",
+      "source": "Steam SA Live"
+    },
+    {
+      "id": "steam-sa-3240220",
+      "steamAppId": "3240220",
+      "gameId": null,
+      "title": "Grand Theft Auto V Enhanced",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "platform": "PC",
+      "store": "Steam السعودية",
+      "badge": "خصم 50%",
+      "type": "discount",
+      "oldPriceUsd": 30.13,
+      "newPriceUsd": 15.07,
+      "oldPriceSar": 113,
+      "newPriceSar": 56.5,
+      "discountPercent": 50,
+      "expiresAt": "2027-01-04T18:00:00.000Z",
+      "expiresInDays": 7,
+      "metacritic": null,
+      "summary": "لعبة أكشن • مغامرة متوفرة على PC (بسعر 56.5 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "genre": "أكشن • مغامرة",
+      "studio": "Rockstar North",
+      "arabicStatus": "none",
+      "arabicSource": "بيانات Steam التلقائية",
+      "storeUrl": "https://store.steampowered.com/app/3240220",
       "source": "Steam SA Live"
     },
     {
@@ -1031,7 +1025,7 @@
       "newPriceSar": 29.8,
       "discountPercent": 80,
       "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 8,
+      "expiresInDays": 7,
       "metacritic": 89,
       "summary": "انطلق في لعبة It Takes Two. قم بدعوة صديق للانضمام بالمجان باستخدام Friend’s Pass* وانطلقا معًا عبر مجموعة كبيرة من تحديات أسلوب اللعب المرح والثوري.",
       "genre": "أكشن • مغامرة",
@@ -1039,32 +1033,6 @@
       "arabicStatus": "none",
       "arabicSource": "بيانات Steam التلقائية",
       "storeUrl": "https://store.steampowered.com/app/1426210",
-      "source": "Steam SA Live"
-    },
-    {
-      "id": "steam-sa-1174180",
-      "steamAppId": "1174180",
-      "gameId": null,
-      "title": "Red Dead Redemption 2",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-      "platform": "PC",
-      "store": "Steam السعودية",
-      "badge": "خصم 75%",
-      "type": "discount",
-      "oldPriceUsd": 61.07,
-      "newPriceUsd": 15.27,
-      "oldPriceSar": 229,
-      "newPriceSar": 57.25,
-      "discountPercent": 75,
-      "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 8,
-      "metacritic": 93,
-      "summary": "تم الآن تحسين Red Dead Redemption 2، اللعبة الملحمية ذات العالم المفتوح من Rockstar Games والتي حصلت على أعلى تقييم من جيل وحدات التحكم، لإصدار الكمبيوتر الشخصي مع محتوى \"وضع قصة\" جديد وترقيات مرئية والمزيد من الأمور الأخرى.",
-      "genre": "أكشن • مغامرة",
-      "studio": "Rockstar Games",
-      "arabicStatus": "none",
-      "arabicSource": "بيانات Steam التلقائية",
-      "storeUrl": "https://store.steampowered.com/app/1174180",
       "source": "Steam SA Live"
     },
     {
@@ -1176,6 +1144,14 @@
   "news": [
     {
       "id": "ps-news-0",
+      "title": "How modern indie games are channeling the original PlayStation era",
+      "originalTitle": "How modern indie games are channeling the original PlayStation era",
+      "time": "٢٨ ديسمبر",
+      "tag": "PS5",
+      "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/"
+    },
+    {
+      "id": "ps-news-1",
       "title": "نظرة من الداخل ومقابلة: Echoes of Spencer — Resident Evil Requiem’s producer (الطلب المسبق متاح)",
       "originalTitle": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
       "time": "٢٣ ديسمبر",
@@ -1183,7 +1159,7 @@
       "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
     },
     {
-      "id": "ps-news-1",
+      "id": "ps-news-2",
       "title": "إعلان شخصية جديدة على PS5: Tagah Joins Avatar Legends: The Fighting Game",
       "originalTitle": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
       "time": "٢١ ديسمبر",
@@ -1191,20 +1167,12 @@
       "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
     },
     {
-      "id": "ps-news-2",
+      "id": "ps-news-3",
       "title": "وصول دعم المودات للعبة S.T.A.L.K.E.R. 2 على PS5",
       "originalTitle": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
       "time": "٢١ ديسمبر",
       "tag": "PS5",
       "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/"
-    },
-    {
-      "id": "ps-news-3",
-      "title": "انطلاق Holiday Sale على متجر PlayStation",
-      "originalTitle": "PlayStation Store’s Holiday Sale promotion starts December 21",
-      "time": "٢١ ديسمبر",
-      "tag": "PS5",
-      "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/"
     },
     {
       "id": "ps-news-4",

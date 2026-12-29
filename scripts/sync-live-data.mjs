@@ -151,6 +151,11 @@ function pickXboxImage(images = []) {
   return normalizeImageUrl(images[0]?.Uri || '');
 }
 
+// Explicitly excluded canceled/delisted titles still returned by third-party APIs
+const EXCLUDED_GAME_IDS = new Set([
+  'rawg-490430', // Prince of Persia: The Sands of Time Remake — canceled by Ubisoft (Jan 2026)
+]);
+
 const GENRE_AR = {
   Action: 'أكشن',
   'Action & adventure': 'أكشن ومغامرة',
@@ -800,7 +805,7 @@ async function fetchRawgUpcomingIfConfigured() {
   const json = await fetchJson(url);
   const platMap = { 'PlayStation 5': 'PS5', 'PlayStation 4': 'PS5', 'Xbox Series S/X': 'Xbox', 'Xbox One': 'Xbox', PC: 'PC', 'Nintendo Switch': 'Switch' };
   const mapped = (json?.results || [])
-    .filter((g) => g.background_image)
+    .filter((g) => g.background_image && !EXCLUDED_GAME_IDS.has(`rawg-${g.id}`))
     .map((g) => {
       const platforms = [...new Set((g.platforms || []).map((p) => platMap[p.platform?.name]).filter(Boolean))];
       const arGenre = (g.genres || []).map((x) => GENRE_AR[x.name] || x.name).slice(0, 2).join(' • ') || 'إصدار كونسول';
@@ -902,6 +907,7 @@ async function main() {
   const games = [];
   const byNormTitle = new Map();
   for (const g of [...rawgGames, ...ps.ps5Games, ...xbox.games, ...steam.games]) {
+    if (EXCLUDED_GAME_IDS.has(g.id)) continue;
     const key = (g.englishTitle || g.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '').trim();
     if (key && byNormTitle.has(key)) {
       const existing = byNormTitle.get(key);
