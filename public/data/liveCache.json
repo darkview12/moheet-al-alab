@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:29:51.504Z",
+  "updatedAt": "2026-12-29T00:44:03.471Z",
   "sources": {
     "ps5": 0,
     "psPlus": 2,
@@ -16,12 +16,12 @@
   "errors": [],
   "games": [
     {
-      "id": "steam-5374380",
-      "title": "She's Coming Over & My Place is a Dump!",
-      "englishTitle": "She's Coming Over & My Place is a Dump!",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374380/d5f94a34ab1ed6f6054a4c799a71c396a0572f58/header.jpg?t=1798444917",
-      "genre": "ترفيه • مستقلة",
-      "studio": "We Had a Plan",
+      "id": "steam-5819330",
+      "title": "Afterlight: Wild Paper Autobattler",
+      "englishTitle": "Afterlight: Wild Paper Autobattler",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819330/c64f9658fa656b31e2dc6e73da2a39f728a4af52/header.jpg?t=1798078668",
+      "genre": "مستقلة • استراتيجية",
+      "studio": "Cray8eve Games",
       "releaseDate": "2026-12-28T17:00:00.000Z",
       "status": "upcoming",
       "delayed": false,
@@ -36,8 +36,8 @@
       "priceUsd": 0,
       "priceSar": null,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5374380",
-      "summary": "لعبة ترفيه • مستقلة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "storeUrl": "https://store.steampowered.com/app/5819330",
+      "summary": "لعبة مستقلة • استراتيجية قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "Steam"
       ],
@@ -45,12 +45,12 @@
       "isLive": true
     },
     {
-      "id": "steam-5190300",
-      "title": "Fire To Mine",
-      "englishTitle": "Fire To Mine",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190300/744f3d17548a5f44be37de3e0b1051bf10f9e5ea/header.jpg?t=1794778524",
-      "genre": "أكشن • ترفيه",
-      "studio": "Catangos",
+      "id": "steam-4560870",
+      "title": "ガッチャ！サバイバー",
+      "englishTitle": "ガッチャ！サバイバー",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/ee425a8695756f9aa214d6e035928eb41d0eceba/header.jpg?t=1798409704",
+      "genre": "أكشن",
+      "studio": "Unite",
       "releaseDate": "2026-12-28T17:00:00.000Z",
       "status": "upcoming",
       "delayed": false,
@@ -65,37 +65,8 @@
       "priceUsd": 0,
       "priceSar": null,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5190300",
-      "summary": "لعبة أكشن • ترفيه قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5585920",
-      "title": "The Secret Beneath",
-      "englishTitle": "The Secret Beneath",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585920/536af42b53e2d19ac564e4d049f032345c1cdb32/header.jpg?t=1797415822",
-      "genre": "مغامرة • ترفيه",
-      "studio": "DiggingDev",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
-      "status": "upcoming",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 80,
-      "rating": null,
-      "priceUsd": 0,
-      "priceSar": null,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5585920",
-      "summary": "لعبة مغامرة • ترفيه قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "storeUrl": "https://store.steampowered.com/app/4560870",
+      "summary": "لعبة أكشن قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "Steam"
       ],
@@ -141,7 +112,7 @@
       "cover": "https://store-images.s-microsoft.com/image/apps.22864.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.5f48bc6d-4e6e-4dd4-b62b-b8fa3ec03e12",
       "genre": "تصويب • Game Pass",
       "studio": "Counterplay Games",
-      "releaseDate": "2026-12-31T18:29:32.972Z",
+      "releaseDate": "2027-01-01T00:43:49.437Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -165,13 +136,42 @@
       "xboxBadge": "قادمة لـ Game Pass"
     },
     {
+      "id": "steam-5109910",
+      "title": "Nobody Told The Gnomes",
+      "englishTitle": "Nobody Told The Gnomes",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109910/65395b8f80fddcf4ef93f5130b7dc5547753f904/header.jpg?t=1798266390",
+      "genre": "أكشن • مستقلة",
+      "studio": "Lost Rabbit Digital",
+      "releaseDate": "2027-01-03T18:00:00.000Z",
+      "status": "upcoming",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 80,
+      "rating": null,
+      "priceUsd": 0,
+      "priceSar": null,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5109910",
+      "summary": "لعبة أكشن • مستقلة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
       "id": "xbox-9N5NPMGBPCCR",
       "title": "Nubby's Number Factory",
       "englishTitle": "Nubby's Number Factory",
       "cover": "https://store-images.s-microsoft.com/image/apps.40263.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.3faa6703-1981-4c6f-bff1-3a9a17623f03",
       "genre": "استراتيجية • Game Pass",
       "studio": "MogDogBlog Productions",
-      "releaseDate": "2027-01-04T18:29:32.973Z",
+      "releaseDate": "2027-01-05T00:43:49.438Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -201,7 +201,7 @@
       "cover": "https://store-images.s-microsoft.com/image/apps.5120.14576195458012072.b85778c5-f1b5-40e0-b145-97031a538f8b.00bde7e6-01ad-40a9-935a-ce3ef6d86d94",
       "genre": "تقمص أدوار • Game Pass",
       "studio": "Chucklefish, Robotality",
-      "releaseDate": "2027-01-12T18:29:32.973Z",
+      "releaseDate": "2027-01-13T00:43:49.440Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -295,7 +295,7 @@
       "cover": "https://store-images.s-microsoft.com/image/apps.56898.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.e6e1ddfa-7b93-40be-9681-5a4ea47f29a6",
       "genre": "محاكاة • Game Pass",
       "studio": "Gaming Minds Studios",
-      "releaseDate": "2027-01-16T18:29:32.973Z",
+      "releaseDate": "2027-01-17T00:43:49.440Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -607,12 +607,102 @@
       "isLive": true
     },
     {
-      "id": "steam-4896780",
-      "title": "Desktop Cat Clicker",
-      "englishTitle": "Desktop Cat Clicker",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4896780/db8a2163ce37faea3a7031e5c70953602aeac693/header.jpg?t=1798478792",
+      "id": "steam-5603020",
+      "title": "Carry Crew",
+      "englishTitle": "Carry Crew",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8cff59bdf1a88c77b277033a801a65f34bd45602/header.jpg?t=1798504841",
+      "genre": "مغامرة • ترفيه",
+      "studio": "Bulldozer Games",
+      "releaseDate": "2026-12-28T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 5.16,
+      "priceSar": 19.34,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5603020",
+      "summary": "لعبة مغامرة • ترفيه متوفرة على PC (بسعر 19.34 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5716070",
+      "title": "Super-duper NetHack",
+      "englishTitle": "Super-duper NetHack",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716070/d506921b24ea70a641c9da4984a056be79645862/header.jpg?t=1798501893",
+      "genre": "مغامرة • مستقلة",
+      "studio": "Trailmarks HQ",
+      "releaseDate": "2026-12-28T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 0.98,
+      "priceSar": 3.69,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5716070",
+      "summary": "لعبة مغامرة • مستقلة متوفرة على PC (بسعر 3.69 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-4095500",
+      "title": "Menacetide",
+      "englishTitle": "Menacetide",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4095500/da8855f879779242e135f0caed65696a241726c8/header.jpg?t=1798502037",
+      "genre": "أكشن • مستقلة",
+      "studio": "Quarantine Entertainment",
+      "releaseDate": "2026-12-28T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 1.59,
+      "priceSar": 5.97,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/4095500",
+      "summary": "لعبة أكشن • مستقلة متوفرة على PC (بسعر 5.97 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5686660",
+      "title": "Is It Organic? - Market Stall Sim",
+      "englishTitle": "Is It Organic? - Market Stall Sim",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686660/cdaddc4f6f511cb5454cd72e548d9932f3181b32/header.jpg?t=1798493624",
       "genre": "ترفيه • مستقلة",
-      "studio": "Klaqstudio",
+      "studio": "Serhat Marasligil",
       "releaseDate": "2026-12-28T17:00:00.000Z",
       "status": "released",
       "delayed": false,
@@ -624,101 +714,11 @@
       "arabicSource": "بيانات Steam التلقائية",
       "hype": 82,
       "rating": null,
-      "priceUsd": 1.02,
-      "priceSar": 3.82,
+      "priceUsd": 4.8,
+      "priceSar": 17.99,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/4896780",
-      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 3.82 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5771220",
-      "title": "Gravity Overdrive",
-      "englishTitle": "Gravity Overdrive",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771220/1e63d305fa7fe0abbbb279d0d0ead188f6d6b4c9/header.jpg?t=1798477499",
-      "genre": "سباق",
-      "studio": "DamDSN",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 3.84,
-      "priceSar": 14.39,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5771220",
-      "summary": "لعبة سباق متوفرة على PC (بسعر 14.39 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5415010",
-      "title": "Cobblekin",
-      "englishTitle": "Cobblekin",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415010/896488997398578224aefe9a2a913e47a2283841/header.jpg?t=1798476856",
-      "genre": "محاكاة • استراتيجية",
-      "studio": "Cobblekin Studio",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 3.84,
-      "priceSar": 14.39,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5415010",
-      "summary": "لعبة محاكاة • استراتيجية متوفرة على PC (بسعر 14.39 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5649650",
-      "title": "KFCO - Korean Flower Card Oracle",
-      "englishTitle": "KFCO - Korean Flower Card Oracle",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649650/cdeb3659950d4f0b6a0c668c1c2e7ca6484d763b/header.jpg?t=1798475988",
-      "genre": "التعليم • الأدوات",
-      "studio": "Goodngnla",
-      "releaseDate": "2026-12-28T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 3.2,
-      "priceSar": 11.99,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5649650",
-      "summary": "لعبة التعليم • الأدوات متوفرة على PC (بسعر 11.99 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "storeUrl": "https://store.steampowered.com/app/5686660",
+      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 17.99 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "جديدة",
         "Steam"
