@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:38:08.558Z",
+  "updatedAt": "2026-12-29T12:35:59.614Z",
   "sources": {
     "ps5": 0,
     "psPlus": 2,
@@ -15,65 +15,6 @@
   "rawgEnabled": true,
   "errors": [],
   "games": [
-    {
-      "id": "steam-4179320",
-      "title": "Reflex Blitz",
-      "englishTitle": "Reflex Blitz",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/62acd0b91562843a75fa697c1ad372d767a8afaa/header.jpg?t=1797956274",
-      "genre": "مغامرة • ترفيه",
-      "studio": "Brutal Studio's",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "upcoming",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "subtitled",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
-      "hype": 80,
-      "rating": null,
-      "priceUsd": 0,
-      "priceSar": null,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/4179320",
-      "summary": "لعبة مغامرة • ترفيه قادمة على PC (متاحة مجاناً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "Steam",
-        "مجانية"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5450050",
-      "title": "I Grew a Planet",
-      "englishTitle": "I Grew a Planet",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450050/43d7d3214f51ad28516592c249343df8d9f44b91/header.jpg?t=1798442322",
-      "genre": "أكشن • مغامرة",
-      "studio": "Asteroid Studio",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "upcoming",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 80,
-      "rating": null,
-      "priceUsd": 0,
-      "priceSar": null,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5450050",
-      "summary": "لعبة أكشن • مغامرة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
     {
       "id": "steam-5672510",
       "title": "拆！就是这一张！Rip! That’s the One!",
@@ -97,6 +38,64 @@
       "storeLabel": "Steam السعودية",
       "storeUrl": "https://store.steampowered.com/app/5672510",
       "summary": "لعبة ترفيه • مستقلة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5806510",
+      "title": "Kurs & Chaos",
+      "englishTitle": "Kurs & Chaos",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806510/8f320f27e0f1953510cc4d2c807f7866a0e14e1e/header.jpg?t=1797350132",
+      "genre": "مستقلة • محاكاة",
+      "studio": "Vargawerk Games",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "upcoming",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 80,
+      "rating": null,
+      "priceUsd": 0,
+      "priceSar": null,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5806510",
+      "summary": "لعبة مستقلة • محاكاة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5623160",
+      "title": "LATENT – Fragment 01",
+      "englishTitle": "LATENT – Fragment 01",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623160/1ca21cd7b84fd7cb70346261c9088b34eaba4752/header.jpg?t=1798061263",
+      "genre": "أكشن • مغامرة",
+      "studio": "Doubt93",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "upcoming",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 80,
+      "rating": null,
+      "priceUsd": 0,
+      "priceSar": null,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5623160",
+      "summary": "لعبة أكشن • مغامرة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "Steam"
       ],
@@ -576,6 +575,96 @@
       "isLive": true
     },
     {
+      "id": "steam-5811070",
+      "title": "TOWERBREAK: Ten Floors of Fury",
+      "englishTitle": "TOWERBREAK: Ten Floors of Fury",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811070/982197238a5e1f10264593a39029b87c59510b9c/header.jpg?t=1798543735",
+      "genre": "أكشن • مستقلة",
+      "studio": "MediaVerse Labs",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 8.66,
+      "priceSar": 32.49,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5811070",
+      "summary": "لعبة أكشن • مستقلة متوفرة على PC (بسعر 32.49 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5811290",
+      "title": "Royal RPS Duel",
+      "englishTitle": "Royal RPS Duel",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811290/34611b282d16c06946af99066f8825922aa7e108/header.jpg?t=1798542391",
+      "genre": "ترفيه • مستقلة",
+      "studio": "LZH",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 3.84,
+      "priceSar": 14.39,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5811290",
+      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 14.39 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5695060",
+      "title": "No More BzZz",
+      "englishTitle": "No More BzZz",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/8f7701faee2a8449ca20b2862a5a132bf2777a46/header.jpg?t=1798541644",
+      "genre": "ترفيه • مستقلة",
+      "studio": "STFGames",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 6.12,
+      "priceSar": 22.94,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5695060",
+      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 22.94 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
       "id": "steam-5792500",
       "title": "Escalation: Storm the Fort",
       "englishTitle": "Escalation: Storm the Fort",
@@ -598,96 +687,6 @@
       "storeLabel": "Steam السعودية",
       "storeUrl": "https://store.steampowered.com/app/5792500",
       "summary": "لعبة أكشن • مستقلة متوفرة على PC (بسعر 19.75 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5810010",
-      "title": "CIRCLE",
-      "englishTitle": "CIRCLE",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810010/605c96e647d42eb62198b165169c8eaf10b074a3/header.jpg?t=1798536078",
-      "genre": "ترفيه • مستقلة",
-      "studio": "REN",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 0.72,
-      "priceSar": 2.69,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5810010",
-      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 2.69 ر.س تقريباً عبر Steam السعودية) وتدعم اللغة العربية (ترجمة/واجهة).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5464180",
-      "title": "Night Study: Korean Ghost Stories",
-      "englishTitle": "Night Study: Korean Ghost Stories",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464180/ee803800f66c840935784568ca67318a7870a833/header.jpg?t=1798535264",
-      "genre": "مغامرة • مستقلة",
-      "studio": "K-magpie",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 4.87,
-      "priceSar": 18.26,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5464180",
-      "summary": "لعبة مغامرة • مستقلة متوفرة على PC (بسعر 18.26 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5707940",
-      "title": "HOMELEY",
-      "englishTitle": "HOMELEY",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707940/58511846f8070e46e144cfd533ec25725f3ae2ea/header.jpg?t=1798534407",
-      "genre": "ترفيه • مستقلة",
-      "studio": "SIENTURE",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "subtitled",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 5.76,
-      "priceSar": 21.59,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5707940",
-      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 21.59 ر.س تقريباً عبر Steam السعودية) وتدعم اللغة العربية (ترجمة/واجهة).",
       "tags": [
         "جديدة",
         "Steam"
@@ -984,32 +983,6 @@
       "source": "Steam SA Live"
     },
     {
-      "id": "steam-sa-3240220",
-      "steamAppId": "3240220",
-      "gameId": null,
-      "title": "Grand Theft Auto V Enhanced",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-      "platform": "PC",
-      "store": "Steam السعودية",
-      "badge": "خصم 50%",
-      "type": "discount",
-      "oldPriceUsd": 30.13,
-      "newPriceUsd": 15.07,
-      "oldPriceSar": 113,
-      "newPriceSar": 56.5,
-      "discountPercent": 50,
-      "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 7,
-      "metacritic": null,
-      "summary": "لعبة أكشن • مغامرة متوفرة على PC (بسعر 56.5 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "genre": "أكشن • مغامرة",
-      "studio": "Rockstar North",
-      "arabicStatus": "none",
-      "arabicSource": "بيانات Steam التلقائية",
-      "storeUrl": "https://store.steampowered.com/app/3240220",
-      "source": "Steam SA Live"
-    },
-    {
       "id": "steam-sa-1426210",
       "steamAppId": "1426210",
       "gameId": null,
@@ -1033,6 +1006,32 @@
       "arabicStatus": "none",
       "arabicSource": "بيانات Steam التلقائية",
       "storeUrl": "https://store.steampowered.com/app/1426210",
+      "source": "Steam SA Live"
+    },
+    {
+      "id": "steam-sa-3240220",
+      "steamAppId": "3240220",
+      "gameId": null,
+      "title": "Grand Theft Auto V Enhanced",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "platform": "PC",
+      "store": "Steam السعودية",
+      "badge": "خصم 50%",
+      "type": "discount",
+      "oldPriceUsd": 30.13,
+      "newPriceUsd": 15.07,
+      "oldPriceSar": 113,
+      "newPriceSar": 56.5,
+      "discountPercent": 50,
+      "expiresAt": "2027-01-04T18:00:00.000Z",
+      "expiresInDays": 7,
+      "metacritic": null,
+      "summary": "لعبة أكشن • مغامرة متوفرة على PC (بسعر 56.5 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "genre": "أكشن • مغامرة",
+      "studio": "Rockstar North",
+      "arabicStatus": "none",
+      "arabicSource": "بيانات Steam التلقائية",
+      "storeUrl": "https://store.steampowered.com/app/3240220",
       "source": "Steam SA Live"
     },
     {
