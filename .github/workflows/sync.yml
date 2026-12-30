@@ -1,4 +1,4 @@
-name: Auto-Sync Moheet Al-Alab Live Data
+name: Auto-Sync Muheet Games Live Data
 
 on:
   schedule:
@@ -24,9 +24,11 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Run live data sync (PlayStation + Xbox + RAWG + Epic + Steam + CheapShark)
+      - name: Run global game release calendar sync (RAWG + optional IGDB)
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
         run: node scripts/sync-live-data.mjs
 
       - name: Commit updated liveCache.json if changed

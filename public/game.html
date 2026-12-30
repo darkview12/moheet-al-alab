@@ -96,9 +96,9 @@
         return Number.isNaN(d.getTime()) ? null : d;
       }
 
-      function formatDate(raw) {
+      function formatDate(raw, releaseWindow) {
         const d = parseRiyadhDate(raw);
-        if (!d) return 'يُعلن لاحقاً';
+        if (!d) return releaseWindow || 'يُعلن لاحقاً';
         try {
           return new Intl.DateTimeFormat('ar-SA', {
             timeZone: 'Asia/Riyadh',
@@ -163,7 +163,7 @@
                 ${(game.platforms || []).map((p) => `<span class="chip">${escapeHtml(p)}</span>`).join('')}
               </div>
               <div class="grid">
-                <div><div class="lbl">موعد الإصدار (بتوقيت الرياض)</div><div class="val">${formatDate(game.releaseDate)}</div></div>
+                <div><div class="lbl">موعد الإصدار (بتوقيت الرياض)</div><div class="val">${formatDate(game.releaseDate, game.releaseWindow)}</div></div>
                 <div><div class="lbl">المطوّر</div><div class="val">${escapeHtml(devs)}</div></div>
                 <div><div class="lbl">الناشر</div><div class="val">${escapeHtml(pubs)}</div></div>
                 <div><div class="lbl">المنصات</div><div class="val">${(game.platforms || []).length}</div></div>

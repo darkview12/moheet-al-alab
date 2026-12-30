@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T07:25:20.918Z",
+  "updatedAt": "2026-12-30T08:33:07.297Z",
   "source": "RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 50,
+  "totalGames": 49,
   "games": [
     {
       "id": "official-armatus",
@@ -22,6 +22,7 @@
         "Fictions"
       ],
       "releaseDate": "2027-01-07",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -54,6 +55,7 @@
         "NetEase Games"
       ],
       "releaseDate": "2027-01-15",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -86,6 +88,7 @@
         "SEGA"
       ],
       "releaseDate": "2027-01-15",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -118,6 +121,7 @@
         "Magic Pie"
       ],
       "releaseDate": "2027-01-18",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -148,6 +152,7 @@
         "Frostwood Interactive"
       ],
       "releaseDate": "2027-01-18",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -175,6 +180,7 @@
         "THQ Nordic"
       ],
       "releaseDate": "2027-01-19",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -207,6 +213,7 @@
         "Deck13"
       ],
       "releaseDate": "2027-01-20",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -237,6 +244,7 @@
         "Super Rare Originals"
       ],
       "releaseDate": "2027-01-20",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -267,6 +275,7 @@
         "DANGEN Entertainment"
       ],
       "releaseDate": "2027-01-20",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -275,6 +284,35 @@
       ],
       "rating": null,
       "descriptionAr": "اقتحم قلوب الوحوش والناس في لعبة تقمص الأدوار القاتمة هذه التي تهدف إلى ترويض الوحوش. العالم يموت. بصفتك جوزيف، الشاب الشاب المنجذب إلى أعماق الفراغ، يجب عليك النزول إلى هاوية متحللة لمواجهة القوة الوحشية التي تستنزف كل أشكال الحياة من العالم. مسلحًا بالقدرة على اختراق قلوب الوحوش، ستتمكن من تجنيد حلفاء أقوياء من خلال الكشف عن مخاوفهم ورغباتهم وقناعاتهم - ليس من خلال القوة وحدها، ولكن من خلال الفهم. ولكل روح قصة. كل خيار له عواقب. استكشف قصة متفرعة تشكلها معضلات أخلاقية صعبة تتحدى معتقدات جوزيف ومعتقداتك. في عالم حيث القليل من الخير أو الشر محض، إلى أي مدى أنت على استعداد للذهاب للوصول إلى الجزء السفلي من الفراغ؟ المميزات قم بتجنيد الوحوش من خلال المحادثة من خلال التفاوض مع أرواحهم ومواجهة المعضلات الأخلاقية الفريدة بدلاً من هزيمتهم ببساطة. أتقن القتال الاستراتيجي القائم على الأدوار المستوحى من ألعاب تقمص الأدوار الكلاسيكية لترويض الوحوش. قم ببناء المجموعة المثالية، واستغل نقاط الضعف الأساسية، واستفد من تأثيرات الحالة للتغلب على الأعداء الأقوياء."
+    },
+    {
+      "id": "rawg-973370",
+      "rawgId": 973370,
+      "title": "Usual June",
+      "cover": "https://media.rawg.io/media/screenshots/0ae/0ae34654385319030dae9890f1c7e4c6.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/a50/a5074167936971ea32e07996c17e5faa.jpg",
+        "https://media.rawg.io/media/screenshots/7c0/7c06cca9794aacea38d67ea6f28bd83b.jpg",
+        "https://media.rawg.io/media/screenshots/968/9683f64231bebb6383587d6adbd1900c.jpg",
+        "https://media.rawg.io/media/screenshots/8e5/8e5fc667225331aced44a1ac5027f801.jpg"
+      ],
+      "genre": "مغامرة • أكشن",
+      "developers": [
+        "Finji"
+      ],
+      "publishers": [
+        "Finji"
+      ],
+      "releaseDate": "2027-01-20",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "كان من المفترض أن تكون عطلة صيفية هادئة: العمل في وظائف غريبة، والتسكع مع أصدقائها الجدد، والتحدث مع الأشباح. بدلاً من ذلك، تقوم جون بالتحقيق في أحلك أسرار Fen Harbour، ومحاربة المخلوقات الطيفية، وإلغاء كارثة الزمكان قبل أن ينهار الوجود نفسه ويصبح كل شيء هادئًا إلى الأبد. اتبع جون وأصدقائها الجدد (أحياء وموتى) وهم يحققون في التاريخ السري للمدينة الممتد لقرن من الزمان، ويستكشفون سلسلة متواصلة متعددة الأبعاد، ويستردون أنفسهم في المقبرة، ويدافعون عن أنفسهم ضد الوحوش الضخمة القادمة من خارج نطاق شاحب، ويصرفون أسئلة والديهم حول ما يفعلونه بعد التخرج. Usual June هي لعبة مغامرات وحركة من منظور الشخص الثالث مع قتال محموم ومرن وطاقم بارع وقصة مؤامرة أصلية تتسم بنفس القدر من الرعب والمضحك واللطيف."
     },
     {
       "id": "rawg-1021412",
@@ -296,6 +334,7 @@
         "Revolution Software"
       ],
       "releaseDate": "2027-01-21",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -326,6 +365,7 @@
         "Xbox Game Studios"
       ],
       "releaseDate": "2027-01-21",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": true,
       "isEarlyAccess": false,
@@ -358,6 +398,7 @@
         "Forever Entertainment"
       ],
       "releaseDate": "2027-01-21",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -368,7 +409,7 @@
         "PC"
       ],
       "rating": null,
-      "descriptionAr": "Panzer Dragoon Zwei: Remake DEMO متاح هنا تقمص دور جان جاك لوندي، الفارس الشاب الذي ينطلق مع رفيقه الاستثنائي - تنين يُدعى Lagi - في رحلة خطيرة مليئة بالمعارك والاكتشافات وأسرار الحضارات القديمة. تظل طريقة اللعب لعبة إطلاق نار كلاسيكية على السكك الحديدية - قتال سريع الوتيرة حيث تضرب الأعداء باستخدام كل من مسدس Lundi وأشعة الليزر المدمرة من Lagi. مع وجود الهجوم الهائج تحت تصرفك، حتى أصعب المواجهات قد تتحول لصالحك. الميزات الرئيسية: مقدمة السلسلة: تدور أحداث القصة قبل 20 عامًا من أحداث أول لعبة Panzer Dragoon. تطور التنين: يعتمد نمو Lagi على أسلوب لعبك وأدائك القتالي. مطلق النار الديناميكي على السكك الحديدية: حركة سريعة ومواجهات مكثفة ومعارك زعماء ملحمية. المسارات المتفرعة: مسارات متعددة على المستويات تزيد من إمكانية إعادة اللعب. هجوم هائج: أطلق العنان لقوة مدمرة لقلب مجرى المعركة. صندوق باندورا: افتح خيارات اللعب الإضافية والتعديلات ومتغيرات المهام بعد إكمال الحملة. الموسيقى المعاد صياغتها: تتضمن كلاً من الموسيقى التصويرية الأصلية ونسخة معدلة مرتبة بواسطة ساوري كوباياشي."
+      "descriptionAr": "تقمص دور جان جاك لوندي، الفارس الشاب الذي ينطلق مع رفيقه الاستثنائي - تنين يُدعى Lagi - في رحلة خطيرة مليئة بالمعارك والاكتشافات وأسرار الحضارات القديمة. تظل طريقة اللعب لعبة تصويب موجهة المسار كلاسيكية - قتال سريع الوتيرة حيث تضرب الأعداء باستخدام كل من مسدس Lundi وأشعة الليزر المدمرة من Lagi. مع وجود الهجوم الهائج تحت تصرفك، حتى أصعب المواجهات قد تتحول لصالحك. الميزات الرئيسية: مقدمة السلسلة: تدور أحداث القصة قبل 20 عامًا من أحداث أول لعبة Panzer Dragoon. تطور التنين: يعتمد نمو Lagi على أسلوب لعبك وأدائك القتالي. التصويب الديناميكي موجه المسار: حركة سريعة ومواجهات مكثفة ومعارك زعماء ملحمية. المسارات المتفرعة: مسارات متعددة على المستويات تزيد من إمكانية إعادة اللعب. هجوم هائج: أطلق العنان لقوة مدمرة لقلب مجرى المعركة. صندوق باندورا: افتح خيارات اللعب الإضافية والتعديلات ومتغيرات المهام بعد إكمال الحملة. الموسيقى المعاد صياغتها: تتضمن كلاً من الموسيقى التصويرية الأصلية ونسخة معدلة مرتبة بواسطة ساوري كوباياشي."
     },
     {
       "id": "rawg-1021137",
@@ -391,6 +432,7 @@
         "Spellcast Studios"
       ],
       "releaseDate": "2027-01-24",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -403,7 +445,7 @@
     {
       "id": "rawg-1021086",
       "rawgId": 1021086,
-      "title": "PRISON OF HUSKS",
+      "title": "Prison of Husks",
       "cover": "https://media.rawg.io/media/screenshots/089/089b680269e48c537ec1a7cb73177ff9.jpg",
       "screenshots": [
         "https://media.rawg.io/media/screenshots/203/2032db7eb91664d8af21d35420046fe6.jpg",
@@ -420,12 +462,14 @@
       "publishers": [
         "Glass Head Dolls"
       ],
-      "releaseDate": "2027-01-26",
+      "releaseDate": "2027-01-27",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
-        "PC"
+        "PC",
+        "PS5"
       ],
       "rating": null,
       "descriptionAr": "ابحث عن حبيبك. استيقظ في ليسيان - الحياة الآخرة السماوية التي رسمتها يد قلب نقي. لقد وجدت روحك وعاءها الجديد هنا، ولكن كل ما تبقى من حولك هو منظر طبيعي مهجور ينهار الآن تحت قدميك. ما الذي جعل رسامها يستريح؟ أين حبك؟ كسر القلوب، إصلاح القلوب. تحدي مجموعة متنوعة من الأعداء الأشرار، بدءًا من الدمى الماكرة وحتى الوحوش المصبوغة المتحللة. رغباتهم التي لم تتحقق لا تزال قائمة، ولكن يجب أن تجد العزم. أثناء اجتيازك لهذا العالم، يمكنك مساعدة النفوس الطيبة في تهدئة قلوبهم المؤلمة. ومع ذلك، ليس الجميع صديقك. ليسيان مليئة بالرؤساء المحبوبين الذين تحولوا إلى رغبة لا تنتهي. فستان مناسب للمناسبة أشعل الشعلة بداخلك من خلال المشاركة في القتال. قم بتغذية الأدرينالين الخاص بك لتعزيز الأضرار التي لحقت بك. تصدى للهجمات بتوقيت دقيق للعثور على الفتحات الخاصة بك. يقدم العالم ترسانة من المعدات لاكتشافها وتجربتها. سواء كان الأمر يتعلق بالمسدسات أو السحر، قم بضبط دميتك من الشفرة إلى البروش. يقدم كل رئيس يواجهه تحديات جديدة. يجب عليك مزج عتادك ومطابقته للتغلب على أولئك الذين سيقفون في طريقك. لا يوجد تسوية هنا."
@@ -451,6 +495,7 @@
         "Forever Entertainment"
       ],
       "releaseDate": "2027-01-28",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -482,6 +527,7 @@
         "Aniplex"
       ],
       "releaseDate": "2027-01-28",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -501,14 +547,20 @@
       "cover": "https://media.rawg.io/media/games/582/5821d65020c1ac624d985d20e966765f.jpg",
       "screenshots": [],
       "genre": "أكشن",
-      "developers": [],
-      "publishers": [],
+      "developers": [
+        "MercurySteam",
+        "Nintendo EPD"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
       "releaseDate": "2027-01-28",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
-        "Switch"
+        "Switch 2"
       ],
       "rating": null,
       "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
@@ -529,6 +581,7 @@
         "PlayStation"
       ],
       "releaseDate": "2027-01-28",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -543,7 +596,10 @@
       "rawgId": 482919,
       "title": "Witchbrook",
       "cover": "https://media.rawg.io/media/screenshots/a08/a08e9ae9cd49a82e84e3e231c894119c.jpg",
-      "screenshots": [],
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/162/16255ee9784c36c6ca8805de3a2280e5.jpg",
+        "https://media.rawg.io/media/screenshots/fba/fbacdcf84a04eff2700dcf507652a887.jpg"
+      ],
       "genre": "تقمص أدوار • محاكاة",
       "developers": [
         "Chucklefish",
@@ -553,6 +609,7 @@
         "Chucklefish"
       ],
       "releaseDate": "2027-01-28",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -578,6 +635,7 @@
       "developers": [],
       "publishers": [],
       "releaseDate": "2027-02-04",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -607,6 +665,7 @@
         "Nine Dots Publishing"
       ],
       "releaseDate": "2027-02-08",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": true,
@@ -635,6 +694,7 @@
         "Amazon Game Studios Distribution"
       ],
       "releaseDate": "2027-02-12",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -656,6 +716,7 @@
       "developers": [],
       "publishers": [],
       "releaseDate": "2027-02-18",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -688,6 +749,7 @@
         "Xbox Game Studios"
       ],
       "releaseDate": "2027-02-23",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -706,13 +768,23 @@
       "cover": "https://media.rawg.io/media/screenshots/e43/e43b547155e69d9f3df4c243d238a0a3.jpg",
       "screenshots": [],
       "genre": "تقمص أدوار",
-      "developers": [],
-      "publishers": [],
+      "developers": [
+        "Marvelous"
+      ],
+      "publishers": [
+        "Marvelous"
+      ],
       "releaseDate": "2027-03-04",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
-      "platforms": [],
+      "platforms": [
+        "Switch 2",
+        "PS5",
+        "Xbox",
+        "PC"
+      ],
       "rating": null,
       "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
@@ -732,6 +804,7 @@
       "developers": [],
       "publishers": [],
       "releaseDate": "2027-03-04",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -754,6 +827,7 @@
       "developers": [],
       "publishers": [],
       "releaseDate": "2027-03-04",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -773,12 +847,19 @@
       "screenshots": [],
       "genre": "أكشن",
       "developers": [],
-      "publishers": [],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
       "releaseDate": "2027-03-05",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
-      "platforms": [],
+      "platforms": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ],
       "rating": null,
       "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
@@ -797,6 +878,7 @@
       ],
       "publishers": [],
       "releaseDate": "2027-03-08",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -829,6 +911,7 @@
         "11 bit studios"
       ],
       "releaseDate": "2027-03-09",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -852,6 +935,7 @@
         "Capcom"
       ],
       "releaseDate": "2027-03-19",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": true,
       "isEarlyAccess": false,
@@ -867,7 +951,7 @@
     {
       "id": "rawg-1021345",
       "rawgId": 1021345,
-      "title": "MR. RECORDS",
+      "title": "Mr. Records",
       "cover": "https://media.rawg.io/media/screenshots/15a/15ab5f2136b8faa2ce29bafe3d2014b5.jpg",
       "screenshots": [
         "https://media.rawg.io/media/screenshots/811/8118cb9f39520dca95e5b2bbc4f1ec3a.jpg",
@@ -885,6 +969,7 @@
         "Wired Productions"
       ],
       "releaseDate": "2027-03-24",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -914,6 +999,7 @@
         "Owlcat Games"
       ],
       "releaseDate": "2027-03-27",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -945,6 +1031,7 @@
         "Private Division"
       ],
       "releaseDate": "2027-03-31",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -971,6 +1058,7 @@
       "developers": [],
       "publishers": [],
       "releaseDate": "2027-04-07",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -1003,6 +1091,7 @@
         "Square Enix"
       ],
       "releaseDate": "2027-04-08",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -1033,6 +1122,7 @@
         "CI Games"
       ],
       "releaseDate": "2027-04-29",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -1060,6 +1150,7 @@
         "Sony Interactive Entertainment"
       ],
       "releaseDate": "2027-05-20",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -1068,48 +1159,6 @@
       ],
       "rating": null,
       "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
-    },
-    {
-      "id": "rawg-1009837",
-      "rawgId": 1009837,
-      "title": "Daba: Land of Water Scar",
-      "cover": "https://media.rawg.io/media/screenshots/dd4/dd48c3927a02fcae0ca1a6aa82593df3.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/420/420bad7e6324682c008915cf47ecf2b7.jpg",
-        "https://media.rawg.io/media/screenshots/407/40707be67ac9efb011679bce57042c45.jpg"
-      ],
-      "genre": "أكشن • تقمص أدوار",
-      "developers": [
-        "Dark Star"
-      ],
-      "publishers": [],
-      "releaseDate": "2027-05-31",
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "PS5"
-      ],
-      "rating": null,
-      "descriptionAr": "Daba: Land of Water Scar هي مغامرة حركة جميلة تشبه الأرواح تحكي قصة دمية ذات مظهر بشري تستكشف مدينة Guge القديمة خلال نهاية العالم الوشيكة. من خلال خوض معركة مع مجموعة من الأعداء المرعبين، سيكشف قصة هذا العالم المدمر وقصة نفسه. Daba: Land of Water Scar هو عنوان جديد من Dark Star. يحكي قصة دمية من الطين تشبه الإنسان. عندما يكون العالم على وشك الانهيار، تتتبع الدمية مكان وجود شظايا المياه داخل المدينة القديمة، وطوال رحلتها لهزيمة الأعداء والبحث عن إجابات، تكشف قصة العالم والنفس. تتميز اللعبة بمناظر طبيعية مختلفة بما في ذلك الآثار المهجورة والمدينة القديمة الرائعة والسجن الكئيب والوادي المتصدع الشاسع وحقل الثلج الممتد والغابة القاتلة والمدينة العائمة. المستويات غير الخطية مترابطة ومتميزة ومعقدة."
-    },
-    {
-      "id": "rawg-264720",
-      "rawgId": 264720,
-      "title": "Gerenimot",
-      "cover": "https://media.rawg.io/media/screenshots/e31/e316dce8abedcb69189b8951ee208a82.jpg",
-      "screenshots": [],
-      "genre": "ألعاب لوحية",
-      "developers": [],
-      "publishers": [],
-      "releaseDate": "2027-06-13",
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [],
-      "rating": null,
-      "descriptionAr": "العب Pictionary عبر الإنترنت والمانغا والقصص المصورة والبوكيمون وألعاب الفيديو وغيرها... http://gerenimot.fr/"
     },
     {
       "id": "rawg-1020244",
@@ -1129,6 +1178,7 @@
         "PlayWay S.A"
       ],
       "releaseDate": "2027-08-15",
+      "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
@@ -1137,6 +1187,86 @@
       ],
       "rating": null,
       "descriptionAr": "اختبر مهاراتك في لعبة وقوف السيارات المريحة هذه! ركن السيارات والمقطورات والحافلات في أماكن ضيقة. كل مستوى يعزز دقتك وتحكمك - هل يمكنك إتقان كل نقطة صعبة؟"
+    },
+    {
+      "id": "rawg-1009837",
+      "rawgId": 1009837,
+      "title": "Daba: Land of Water Scar",
+      "cover": "https://media.rawg.io/media/screenshots/dd4/dd48c3927a02fcae0ca1a6aa82593df3.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/420/420bad7e6324682c008915cf47ecf2b7.jpg",
+        "https://media.rawg.io/media/screenshots/407/40707be67ac9efb011679bce57042c45.jpg"
+      ],
+      "genre": "أكشن • تقمص أدوار",
+      "developers": [
+        "Dark Star"
+      ],
+      "publishers": [],
+      "releaseDate": null,
+      "releaseWindow": "ربيع 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Daba: Land of Water Scar هي مغامرة حركة جميلة تشبه الأرواح تحكي قصة دمية ذات مظهر بشري تستكشف مدينة Guge القديمة خلال نهاية العالم الوشيكة. من خلال خوض معركة مع مجموعة من الأعداء المرعبين، سيكشف قصة هذا العالم المدمر وقصة نفسه. Daba: Land of Water Scar هو عنوان جديد من Dark Star. يحكي قصة دمية من الطين تشبه الإنسان. عندما يكون العالم على وشك الانهيار، تتتبع الدمية مكان وجود شظايا المياه داخل المدينة القديمة، وطوال رحلتها لهزيمة الأعداء والبحث عن إجابات، تكشف قصة العالم والنفس. تتميز اللعبة بمناظر طبيعية مختلفة بما في ذلك الآثار المهجورة والمدينة القديمة الرائعة والسجن الكئيب والوادي المتصدع الشاسع وحقل الثلج الممتد والغابة القاتلة والمدينة العائمة. المستويات غير الخطية مترابطة ومتميزة ومعقدة."
+    },
+    {
+      "id": "rawg-1018013",
+      "rawgId": 1018013,
+      "title": "The Witcher 3: Songs of the Past",
+      "cover": "https://media.rawg.io/media/screenshots/472/472189e44b839e676ba32c56f01dd1c5.jpg",
+      "screenshots": [],
+      "genre": "تقمص أدوار",
+      "developers": [
+        "CD Projekt Red",
+        "Fool's Theory"
+      ],
+      "publishers": [
+        "CD Projekt Red"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": true,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox",
+        "Switch 2"
+      ],
+      "rating": null,
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "rawg-1015411",
+      "rawgId": 1015411,
+      "title": "Tomb Raider: Catalyst",
+      "cover": "https://media.rawg.io/media/screenshots/4c2/4c23a1f571e1569c518da6c1da1be6d2.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg"
+      ],
+      "genre": "مغامرة • أكشن",
+      "developers": [
+        "Crystal Dynamics"
+      ],
+      "publishers": [],
+      "releaseDate": null,
+      "releaseWindow": "2028",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "rating": null,
+      "descriptionAr": "يمثل Tomb Raider: Catalyst اتجاهًا جريئًا للمسلسل حيث تشرع Lara Croft في مغامرة جديدة عبر شمال الهند. تدور أحداث لعبة Tomb Raider: Catalyst في أعقاب كارثة أسطورية أطلقت العنان للأسرار القديمة وأيقظت القوى الغامضة التي تحرسها. عندما ينزل صائدو الكنوز الأكثر شهرة من جميع أنحاء العالم إلى المنطقة، تسابق لارا للكشف عن الحقيقة المدفونة تحت المناظر الطبيعية المكسورة وإيقاف أولئك الذين قد يستخدمون قوتها لتحقيق مكاسبهم الخاصة. بينما يصطدم العالم القديم بالحاضر، يجب على لارا أن تقرر بمن تثق من بين المنافسين والحلفاء لمنع وقوع كارثة وحماية سر يمكن أن يعيد تشكيل المستقبل. مدعومًا بمحرك Unreal Engine 5، يقدم Tomb Raider: Catalyst أكبر عالم Tomb Raider حتى الآن حيث ستجتاز لارا مناظر طبيعية مليئة بالأسرار، وتتعمق في المقابر المفقودة المليئة بالألغاز المعقدة، وتحل الألغاز القديمة باستخدام تألقها الذي لا مثيل له وتقنيات المغامرة المخصصة الغنية. مثالية للمشجعين القدامى والوافدين الجدد على حد سواء، سيختبر اللاعبون قصة مبهجة من الثقة والخيانة تختبر لارا كروفت بطرق جديدة."
     },
     {
       "id": "rawg-1018092",
@@ -1151,13 +1281,19 @@
       "publishers": [
         "SEGA"
       ],
-      "releaseDate": "2027-12-31",
-      "tba": false,
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
       "isDlc": false,
       "isEarlyAccess": false,
-      "platforms": [],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox",
+        "Switch 2"
+      ],
       "rating": null,
-      "descriptionAr": "عندما يكتشف فريق بحث حطامًا غامضًا لمركبة فضائية على كوكب استعماري بعيد، يقرر أحد أعضائه التحقيق فيه مهما حدث. لا أحد مستعد للرعب الذي حل فجأة بتسوية الفريق. لا يوجد مكان آمن. وهكذا يبدأ صراع يائس من أجل البقاء والهروب، حيث يتتبع مخلوق مميت كل خطوة يقوم بها الباحث."
+      "descriptionAr": "عندما يكتشف فريق بحث حطامًا غامضًا لمركبة فضائية على كوكب استعماري بعيد، يقرر أحد أعضائه التحقيق فيه مهما حدث. لا أحد مستعد للرعب الذي حل فجأة بمستوطنة الفريق. لا يوجد مكان آمن. وهكذا يبدأ صراع يائس من أجل البقاء والهروب، حيث يتتبع مخلوق مميت كل خطوة يقوم بها الباحث."
     },
     {
       "id": "rawg-962150",
@@ -1179,8 +1315,9 @@
       "publishers": [
         "Xbox Game Studios"
       ],
-      "releaseDate": "2027-12-31",
-      "tba": false,
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
@@ -1208,8 +1345,9 @@
         "Ghost Story Games"
       ],
       "publishers": [],
-      "releaseDate": "2027-12-31",
-      "tba": false,
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
@@ -1233,8 +1371,9 @@
         "Ember Lab"
       ],
       "publishers": [],
-      "releaseDate": "2027-12-31",
-      "tba": false,
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
@@ -1262,8 +1401,9 @@
       "publishers": [
         "Capcom"
       ],
-      "releaseDate": "2027-12-31",
-      "tba": false,
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
@@ -1273,27 +1413,6 @@
       ],
       "rating": null,
       "descriptionAr": "Resident Evil Veronica هي نسخة جديدة من Resident Evil Code: Veronica التي صدرت عام 2000. في عام 2027، يجتمع الجنون والمكائد والحب والكراهية ليشكلوا مدخلاً جديدًا مخيفًا في رعب البقاء."
-    },
-    {
-      "id": "rawg-1018013",
-      "rawgId": 1018013,
-      "title": "The Witcher 3: Songs of the Past",
-      "cover": "https://media.rawg.io/media/screenshots/472/472189e44b839e676ba32c56f01dd1c5.jpg",
-      "screenshots": [],
-      "genre": "تقمص أدوار",
-      "developers": [],
-      "publishers": [],
-      "releaseDate": "2027-12-31",
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "PS5",
-        "Xbox"
-      ],
-      "rating": null,
-      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "rawg-51432",
@@ -1318,8 +1437,9 @@
         "Adhoc Games",
         "LCG Entertainment"
       ],
-      "releaseDate": "2027-12-31",
-      "tba": false,
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
@@ -1330,59 +1450,6 @@
       ],
       "rating": null,
       "descriptionAr": "العب بشخصية Bigby و\"The Big Bad Wolf\" وSheriff of Fabletown، بينما تعود إلى عالم المحقق الأسود حيث لا توجد نهايات خيالية. تدور أحداث The Wolf Among Us 2 بعد ستة أشهر من أحداث الموسم الأول. إنه فصل الشتاء في مدينة نيويورك، وهناك حالة جديدة تهدد بعبور الخط الفاصل بين فابليتاون وشرطة نيويورك. إن الطريقة التي تختارها للتعامل معها يمكن أن تحدد مستقبل مجتمع Fable."
-    },
-    {
-      "id": "rawg-1015411",
-      "rawgId": 1015411,
-      "title": "Tomb Raider: Catalyst",
-      "cover": "https://media.rawg.io/media/screenshots/4c2/4c23a1f571e1569c518da6c1da1be6d2.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg"
-      ],
-      "genre": "مغامرة • أكشن",
-      "developers": [
-        "Crystal Dynamics"
-      ],
-      "publishers": [],
-      "releaseDate": "2027-12-31",
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "PS5",
-        "Xbox"
-      ],
-      "rating": null,
-      "descriptionAr": "يمثل Tomb Raider: Catalyst اتجاهًا جريئًا للمسلسل حيث تشرع Lara Croft في مغامرة جديدة عبر شمال الهند. تدور أحداث لعبة Tomb Raider: Catalyst في أعقاب كارثة أسطورية أطلقت العنان للأسرار القديمة وأيقظت القوى الغامضة التي تحرسها. عندما ينزل صائدو الكنوز الأكثر شهرة من جميع أنحاء العالم إلى المنطقة، تسابق لارا للكشف عن الحقيقة المدفونة تحت المناظر الطبيعية المكسورة وإيقاف أولئك الذين قد يستخدمون قوتها لتحقيق مكاسبهم الخاصة. بينما يصطدم العالم القديم بالحاضر، يجب على لارا أن تقرر بمن تثق من بين المنافسين والحلفاء لمنع وقوع كارثة وحماية سر يمكن أن يعيد تشكيل المستقبل. مدعومًا بمحرك Unreal Engine 5، يقدم Tomb Raider: Catalyst أكبر عالم Tomb Raider حتى الآن حيث ستجتاز لارا مناظر طبيعية مليئة بالأسرار، وتتعمق في المقابر المفقودة المليئة بالألغاز المعقدة، وتحل الألغاز القديمة باستخدام تألقها الذي لا مثيل له وتقنيات المغامرة المخصصة الغنية. مثالية للمشجعين القدامى والوافدين الجدد على حد سواء، سيختبر اللاعبون قصة مبهجة من الثقة والخيانة تختبر لارا كروفت بطرق جديدة."
-    },
-    {
-      "id": "rawg-973370",
-      "rawgId": 973370,
-      "title": "Usual June",
-      "cover": "https://media.rawg.io/media/screenshots/0ae/0ae34654385319030dae9890f1c7e4c6.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/a50/a5074167936971ea32e07996c17e5faa.jpg",
-        "https://media.rawg.io/media/screenshots/7c0/7c06cca9794aacea38d67ea6f28bd83b.jpg",
-        "https://media.rawg.io/media/screenshots/968/9683f64231bebb6383587d6adbd1900c.jpg",
-        "https://media.rawg.io/media/screenshots/8e5/8e5fc667225331aced44a1ac5027f801.jpg"
-      ],
-      "genre": "مغامرة • أكشن",
-      "developers": [
-        "Finji"
-      ],
-      "publishers": [
-        "Finji"
-      ],
-      "releaseDate": null,
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "descriptionAr": "كان من المفترض أن تكون عطلة صيفية هادئة: العمل في وظائف غريبة، والتسكع مع أصدقائها الجدد، والتحدث مع الأشباح. بدلاً من ذلك، يقوم يونيو بالتحقيق في أحلك أسرار Fen Harbour، ومحاربة المخلوقات الطيفية، وإلغاء كارثة الزمكان قبل أن ينهار الوجود نفسه ويصبح كل شيء هادئًا إلى الأبد. اتبع جون وأصدقائها الجدد (أحياء وموتى) وهم يحققون في التاريخ السري للمدينة الممتد لقرن من الزمان، ويستكشفون سلسلة متواصلة متعددة الأبعاد، ويستردون أنفسهم في المقبرة، ويدافعون عن أنفسهم ضد الوحوش الضخمة القادمة من خارج نطاق شاحب، ويصرفون أسئلة والديهم حول ما يفعلونه بعد التخرج. Usual June هي لعبة مغامرات وحركة من منظور الشخص الثالث مع قتال محموم ومرن وطاقم بارع وقصة مؤامرة أصلية تتسم بنفس القدر من الرعب والمضحك واللطيف."
     }
   ]
 }

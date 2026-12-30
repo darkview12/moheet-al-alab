@@ -1,6 +1,7 @@
 {
   "51432": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Play as Bigby, “The Big Bad Wolf” and Sheriff of Fabletown, as you return to a gritty detective noir world where there are no fairy tale endings.\r\n\r\nThe Wolf Among Us 2 picks up six months after the events of season one. It’s winter in New York City and a new case threatens to cross the line between",
     "descriptionAr": "العب بشخصية Bigby و\"The Big Bad Wolf\" وSheriff of Fabletown، بينما تعود إلى عالم المحقق الأسود حيث لا توجد نهايات خيالية. تدور أحداث The Wolf Among Us 2 بعد ستة أشهر من أحداث الموسم الأول. إنه فصل الشتاء في مدينة نيويورك، وهناك حالة جديدة تهدد بعبور الخط الفاصل بين فابليتاون وشرطة نيويورك. إن الطريقة التي تختارها للتعامل معها يمكن أن تحدد مستقبل مجتمع Fable.",
     "developers": [
       "Telltale Games",
@@ -13,7 +14,9 @@
     ],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:24:55.885Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:19.115Z"
   },
   "264720": {
     "hasRawDescription": true,
@@ -26,7 +29,8 @@
   },
   "469645": {
     "hasRawDescription": true,
-    "descriptionAr": "العدو، إلهة القصاص، خرج عن نطاق السيطرة. إنها تفسد خيوط القدر وتعاقب كل من يعارضها. احمل سلاحك، وحارب إلى جانب الآلهة، وغيّر المصير نفسه في لعبة Titan Quest 2، وهي لعبة تقمص أدوار مستوحاة من الأساطير اليونانية.",
+    "rawDescriptionSample": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her. Take up your weapon, fight alongside gods, and change fate itself in Titan Quest 2, an action RPG inspired by Greek mythology.",
+    "descriptionAr": "نيميسيس، إلهة الانتقام، خرجت عن السيطرة. إنها تفسد خيوط القدر وتعاقب كل من يعارضها. احمل سلاحك، وحارب إلى جانب الآلهة، وغيّر المصير نفسه في لعبة Titan Quest 2، وهي لعبة تقمص أدوار مستوحاة من الأساطير اليونانية.",
     "developers": [
       "Grimlore Games"
     ],
@@ -35,10 +39,13 @@
     ],
     "released": "2027-01-19",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:17.514Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:22.740Z"
   },
   "471026": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Explore a land of fantastical creatures and wondrous places. What does it mean to be a Hero? Well, in the fairytale land of Albion, that is entirely up to you. With a dark threat looming, your choices will change Albion forever.",
     "descriptionAr": "استكشف أرض المخلوقات الخيالية والأماكن الرائعة. ماذا يعني أن تكون بطلاً؟ حسنًا، في أرض ألبيون الخيالية، الأمر متروك لك تمامًا. مع وجود تهديد مظلم يلوح في الأفق، ستغير اختياراتك ألبيون إلى الأبد.",
     "developers": [
       "Playground Games"
@@ -48,10 +55,13 @@
     ],
     "released": "2027-02-23",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:13.768Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:20.134Z"
   },
   "482919": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Witchbrook is an upcoming single player school simulation and action RPG.\n\nExperience the thrills and pitfalls of high school drama in a living magical world and discover your own identity as a Witch-in-training.\n\nThe game is currently being developed by Chucklefish.",
     "descriptionAr": "Witchbrook هي لعبة محاكاة مدرسية قادمة للاعب واحد ولعبة RPG. استمتع بتجربة الإثارة والمزالق في دراما المدرسة الثانوية في عالم سحري حي واكتشف هويتك الخاصة كساحرة تحت التدريب. يتم تطوير اللعبة حاليًا بواسطة Chucklefish.",
     "developers": [
       "Chucklefish"
@@ -61,10 +71,16 @@
     ],
     "released": null,
     "tba": true,
-    "fetchedAt": "2026-12-30T07:25:20.722Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [
+      "https://media.rawg.io/media/screenshots/162/16255ee9784c36c6ca8805de3a2280e5.jpg",
+      "https://media.rawg.io/media/screenshots/fba/fbacdcf84a04eff2700dcf507652a887.jpg"
+    ],
+    "fetchedAt": "2026-12-30T08:33:06.783Z"
   },
   "892899": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?",
     "descriptionAr": "مركبة فضائية متحللة. خطة هروب يائسة. أنت يهوذا الغامض والمضطرب. أملك الوحيد للبقاء على قيد الحياة هو عقد أو كسر التحالفات مع أسوأ أعدائك. هل ستعملون معًا لإصلاح ما كسرتموه أم ستتركونه ليحترق؟",
     "developers": [
       "Ghost Story Games"
@@ -72,10 +88,13 @@
     "publishers": [],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:24:57.942Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:22.052Z"
   },
   "962150": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Clockwork Revolution is a time-bending steampunk first-person RPG. After stumbling across an incredible invention that allows you to travel into the past, you discover the city you call home—the vibrant steam-powered metropolis of Avalon—has been carefully crafted through the alteration of historica",
     "descriptionAr": "Clockwork Revolution هي لعبة تقمص أدوار من منظور الشخص الأول تعمل بنظام Steampunk. بعد أن عثرت على اختراع مذهل يسمح لك بالسفر إلى الماضي، تكتشف أن المدينة التي تسميها وطنك - مدينة أفالون النابضة بالحياة التي تعمل بالطاقة البخارية - قد تم تصميمها بعناية من خلال تغيير الأحداث التاريخية. من خلال العودة إلى اللحظات الرئيسية، سيكون لتفاعلاتك واختياراتك تأثير الفراشة على العالم العميق الذي يحركه السرد وشخصيات Avalon، مما يتسبب في تغييرهم والتفاعل بطرق غير مسبوقة.",
     "developers": [
       "InXile Entertainment"
@@ -85,10 +104,13 @@
     ],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:25:01.879Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:24.874Z"
   },
   "964145": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Fate/EXTRA Record is the chronicle of a war fought by modern magi who stake their existence on the bonds they form and the wishes they hold. This emotional story unfolds with a sleek, reimagined art style and a new strategic battle system. The first true RPG in the Fate series is reborn!\n\nAdditional",
     "descriptionAr": "Fate/EXTRA Record هو تاريخ الحرب التي خاضها السحرة المعاصرون الذين يراهنون بوجودهم على الروابط التي يشكلونها والرغبات التي يحملونها. تتكشف هذه القصة العاطفية بأسلوب فني أنيق مُعاد تصوره ونظام معركة استراتيجي جديد. أول لعبة تقمص أدوار حقيقية في سلسلة Fate تولد من جديد! معلومات إضافية: طبعة جديدة من 2010s Fate/Extra على PSP بواسطة TYPE-MOON studio BB، تم الإعلان عنها في الأصل في عام 2020. ستتميز طريقة اللعب بتغييرات كبيرة، من بينها استبدال ميكانيكي Rock-Paper-Scissor الأصلي بأوامر عمل تستهلك AP. تم إعادة تصميم الرسومات بالكامل من البداية. ستعود العديد من الشخصيات من Fate/Extra الأصلية، مثل Sabre وArcher وCaster وRider وHakuno Kishinami (كل من الأبطال الذكور والإناث) وTohsaka Rin وMatou Shinji وRani VIII.",
     "developers": [
       "Type-Moon",
@@ -99,11 +121,14 @@
     ],
     "released": "2027-01-28",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:42.881Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:49.150Z"
   },
   "973370": {
     "hasRawDescription": true,
-    "descriptionAr": "كان من المفترض أن تكون عطلة صيفية هادئة: العمل في وظائف غريبة، والتسكع مع أصدقائها الجدد، والتحدث مع الأشباح. بدلاً من ذلك، يقوم يونيو بالتحقيق في أحلك أسرار Fen Harbour، ومحاربة المخلوقات الطيفية، وإلغاء كارثة الزمكان قبل أن ينهار الوجود نفسه ويصبح كل شيء هادئًا إلى الأبد. اتبع جون وأصدقائها الجدد (أحياء وموتى) وهم يحققون في التاريخ السري للمدينة الممتد لقرن من الزمان، ويستكشفون سلسلة متواصلة متعددة الأبعاد، ويستردون أنفسهم في المقبرة، ويدافعون عن أنفسهم ضد الوحوش الضخمة القادمة من خارج نطاق شاحب، ويصرفون أسئلة والديهم حول ما يفعلونه بعد التخرج. Usual June هي لعبة مغامرات وحركة من منظور الشخص الثالث مع قتال محموم ومرن وطاقم بارع وقصة مؤامرة أصلية تتسم بنفس القدر من الرعب والمضحك واللطيف.",
+    "rawDescriptionSample": "It was supposed to be a quiet summer break: working odd jobs, hanging out with her new friends, and talking to ghosts. Instead, June is investigating Fen Harbor’s darkest secrets, fighting spectral creatures, and canceling a space-time cataclysm before existence itself breaks down and everything goe",
+    "descriptionAr": "كان من المفترض أن تكون عطلة صيفية هادئة: العمل في وظائف غريبة، والتسكع مع أصدقائها الجدد، والتحدث مع الأشباح. بدلاً من ذلك، تقوم جون بالتحقيق في أحلك أسرار Fen Harbour، ومحاربة المخلوقات الطيفية، وإلغاء كارثة الزمكان قبل أن ينهار الوجود نفسه ويصبح كل شيء هادئًا إلى الأبد. اتبع جون وأصدقائها الجدد (أحياء وموتى) وهم يحققون في التاريخ السري للمدينة الممتد لقرن من الزمان، ويستكشفون سلسلة متواصلة متعددة الأبعاد، ويستردون أنفسهم في المقبرة، ويدافعون عن أنفسهم ضد الوحوش الضخمة القادمة من خارج نطاق شاحب، ويصرفون أسئلة والديهم حول ما يفعلونه بعد التخرج. Usual June هي لعبة مغامرات وحركة من منظور الشخص الثالث مع قتال محموم ومرن وطاقم بارع وقصة مؤامرة أصلية تتسم بنفس القدر من الرعب والمضحك واللطيف.",
     "developers": [
       "Finji"
     ],
@@ -112,19 +137,25 @@
     ],
     "released": null,
     "tba": true,
-    "fetchedAt": "2026-12-30T06:10:33.567Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:37.495Z"
   },
   "973389": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "An epic new sci-fi action-adventure role-playing game (RPG) franchise developed by the team at Archetype Entertainment. The debut game from legendary RPG creator James Ohlen’s new studio is a next-generation, story-driven RPG that marries cinematic storytelling with deep emotional impact featuring b",
     "descriptionAr": "لعبة ملحمية جديدة من ألعاب الخيال العلمي والمغامرات وتقمص الأدوار (RPG) تم تطويرها بواسطة فريق Archetype Entertainment. اللعبة الأولى من الاستوديو الجديد لمنشئ لعبة تقمص الأدوار الأسطوري جيمس أوهلين هي لعبة تقمص أدوار من الجيل التالي تعتمد على القصة وتجمع بين رواية القصص السينمائية والتأثير العاطفي العميق الذي يتميز بوكالة لاعب واسعة وأسلوب لعب AAA حديث. تتغذى القصة على عواقب اختيارات اللاعب بسبب تأثير تمدد الزمن، وكيف تغير حياة الأشخاص الذين نحبهم أكثر.",
     "developers": [],
     "publishers": [],
     "released": "2027-04-07",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:29.273Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:33.767Z"
   },
   "973539": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "From Moon Studios, the award-winning developers of Ori and the Blind Forest and Ori and the Will of the Wisps comes No Rest for the Wicked, a visceral, precision Action RPG set to reinvent the genre.\n\nThe year is 841 – King Harol is dead. As word of his death echoes throughout the kingdom, the crown",
     "descriptionAr": "من Moon Studios، يأتي مطورو Ori and the Blind Forest وOri and the Will of the Wisps الحائزين على جوائز، No Rest for the Wicked، وهي لعبة تقمص أدوار أكشن دقيقة وعميقة تهدف إلى إعادة اختراع هذا النوع. العام 841 - وفاة الملك هارول. مع تردد أصداء خبر وفاته في جميع أنحاء المملكة، انتقل التاج إلى ابنه المتغطرس ماغنوس. والأسوأ من ذلك أن الوباء، وهو طاعون غير مقدس لم يُرى منذ ألف عام، قد عاد. إنه يجتاح الأرض ويفسد كل شيء وكل شخص يلمسه. مادريجال سيلين، شخصية طموحة بلا رحمة في الكنيسة، ترى في الوباء فرصة لإثبات نفسها في نظر إلهها. تتلاقى هذه القوات في منطقة إيسولا ساكرا الراكدة، حيث تتقاتل الجماعات المتمردة والحكومة الإقليمية من أجل السيطرة وسط أنقاض الجزيرة المتهالكة. أنت Cerim – عضو في مجموعة من المحاربين المقدسين الغامضين المشبعين بقوى رائعة وأقسموا على هزيمة الوباء بأي ثمن. لكن المهمة سوف تكون صعبة بشكل متزايد عندما تصبح متورطًا في محنة الناس والنضال السياسي الواسع لهذه الأرض المضطهدة.",
     "developers": [
       "Moon Studios"
@@ -134,10 +165,13 @@
     ],
     "released": "2027-03-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:15.062Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:20.707Z"
   },
   "994083": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Previously known as Project Mugen, ANANTA is a free-to-play urban open-world RPG set in Nova City. Players become the new captain of a special task force, switch between different characters and roles, fight hidden threats, and freely explore a living city filled with activities, vehicles, and unexp",
     "descriptionAr": "كانت ANANTA تُعرف سابقًا باسم Project Mugen، وهي لعبة تقمص أدوار حضرية مجانية في عالم مفتوح تدور أحداثها في مدينة Nova. يصبح اللاعبون القائد الجديد لفريق عمل خاص، ويتنقلون بين الشخصيات والأدوار المختلفة، ويحاربون التهديدات الخفية، ويستكشفون بحرية مدينة حية مليئة بالأنشطة والمركبات والأحداث غير المتوقعة. سيتم إطلاقها عالميًا في 15 يناير 2027 لأجهزة الكمبيوتر الشخصية وPlayStation 5 وiOS وAndroid.",
     "developers": [],
     "publishers": [
@@ -145,10 +179,13 @@
     ],
     "released": "2027-01-15",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:22.926Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:27.962Z"
   },
   "1004517": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "The Expanse: Osiris Reborn is a third-person Action RPG set in the world of The Expanse. You are not a hero, but a simple mercenary who found himself in the wrong place at the wrong time. Assemble a team, break through the web of lies and leave your mark on the history of the solar system.",
     "descriptionAr": "The Expanse: Osiris Reborn هي لعبة RPG أكشن من منظور الشخص الثالث تدور أحداثها في عالم The Expanse. أنت لست بطلاً، بل مرتزق بسيط وجد نفسه في المكان الخطأ في الوقت الخطأ. قم بتجميع فريق، واخترق شبكة الأكاذيب واترك بصمتك على تاريخ النظام الشمسي.",
     "developers": [
       "Owlcat Games"
@@ -158,10 +195,13 @@
     ],
     "released": "2027-03-27",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:18.533Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:24.133Z"
   },
   "1008979": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Lords of the Fallen 2 is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core. Battle against the darkness in an epic adventure across a shattered kingdom.\n\nJourney across a vast, war-torn kingdom crumbling from within, as the realms of living and dead begin t",
     "descriptionAr": "Lords of the Fallen 2 هي لعبة آر بي جي أكشن وفانتازيا مظلمة حيث يلتقي القتال الوحشي الشبيه بالروح مع عالم منقسم في جوهره. معركة ضد الظلام في مغامرة ملحمية عبر مملكة ممزقة. انطلق في رحلة عبر مملكة شاسعة مزقتها الحرب وتنهار من الداخل، حيث يبدأ عالم الأحياء والأموات في الاندماج في عالم واحد. من القلاع المقمرة إلى المعابد التي دمرها الزمن، تقدم بحذر، لأن كل خطوة إلى الأمام قد تكون الأخيرة. انخرط في معارك مكثفة تشبه المعارك حيث يكون لكل ضربة أهمية بفضل نظام القتال السريع والسلس والعدواني. سواء أكان الأمر يتعلق بالصلب أو السحر، أو الاشتباك أو المدى، قم بتجربة عدد لا يحصى من البنيات للتغلب على كل مواجهة فريدة من نوعها للعدو قبل تنفيذ عملية إعدام مليئة بالحيوية. واجه الفظائع الهائلة التي تم تشكيلها في عالم بلا أمل وخالي من الرحمة. ستمثل كل مواجهة مميزة اختبارًا وحشيًا للمهارة والعزيمة والإرادة التي لا تنضب. على الرغم من أن المساعدة في متناول اليد، إذا كنت تبحث عنها... كحامل لمصباح Umbral، لديك القدرة على المرور بين عالم الأحياء والأموات، ولكل منهما مساراته الخاصة، وكنوزه، وبالطبع المخلوقات الكابوسية. لكن هناك قوى أعظم وأكثر قتامة تنتظرك في هذه الرحلة...",
     "developers": [
       "CI Games"
@@ -171,10 +211,13 @@
     ],
     "released": "2027-04-29",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:20.850Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:27.200Z"
   },
   "1009837": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Daba: Land of Water Scar is a beautiful 'Souls-like' action adventure that tells the story of a puppet with a humanoid appearance exploring the ancient city of Guge during an imminent apocalypse. By doing battle with a range of horrific enemies he will unravel the story of both this ruined world, an",
     "descriptionAr": "Daba: Land of Water Scar هي مغامرة حركة جميلة تشبه الأرواح تحكي قصة دمية ذات مظهر بشري تستكشف مدينة Guge القديمة خلال نهاية العالم الوشيكة. من خلال خوض معركة مع مجموعة من الأعداء المرعبين، سيكشف قصة هذا العالم المدمر وقصة نفسه. Daba: Land of Water Scar هو عنوان جديد من Dark Star. يحكي قصة دمية من الطين تشبه الإنسان. عندما يكون العالم على وشك الانهيار، تتتبع الدمية مكان وجود شظايا المياه داخل المدينة القديمة، وطوال رحلتها لهزيمة الأعداء والبحث عن إجابات، تكشف قصة العالم والنفس. تتميز اللعبة بمناظر طبيعية مختلفة بما في ذلك الآثار المهجورة والمدينة القديمة الرائعة والسجن الكئيب والوادي المتصدع الشاسع وحقل الثلج الممتد والغابة القاتلة والمدينة العائمة. المستويات غير الخطية مترابطة ومتميزة ومعقدة.",
     "developers": [
       "Dark Star"
@@ -182,10 +225,13 @@
     "publishers": [],
     "released": "2027-05-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:40.761Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:48.487Z"
   },
   "1011366": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Outward 2 is a challenging action RPG with survival elements, focusing around a grounded experience. There’s no hand-holding, no scaled encounters, no divine blessings to make you tower over your enemies. Eat your meal, check your map, grab your backpack: an unforgiving, rewarding adventure awaits.\n",
     "descriptionAr": "Outward 2 هي لعبة تقمص الأدوار مليئة بالتحديات وتحتوي على عناصر البقاء على قيد الحياة، وتركز على تجربة واقعية. ليس هناك إمساك باليد، ولا مواجهات متدرجة، ولا بركات إلهية تجعلك تتفوق على أعدائك. تناول وجبتك، وتحقق من خريطتك، واحمل حقيبة ظهرك: تنتظرك مغامرة مجزية لا ترحم. لقد صممنا Outward 2 لتكون المحاكاة النهائية لحياة المغامر. إنه يقدم رحلة إنسانية معقولة ومترابطة وعميقة تكتمل بكل الصعوبات التي تصاحبها. لكن لا تقلق: سيكون لديك كل الأدوات التي تحتاجها للتغلب على التحدي. عالم تهديد أوراي هو أكثر من مجرد مناظر طبيعية خلابة. إنه عالم محفوف بالمخاطر حيث لا يجرؤ معظم الناس أبدًا على ترك أمان جدران مسقط رأسهم. عندما تختار الخروج إلى هناك، كن مستعدًا: يمكن أن يكون الجوع والعطش والإرهاق والطقس القاسي مميتًا تمامًا مثل المخلوقات التي تجوب البراري. أنت مجرد إنسان، تكافح من أجل البقاء رغم الصعاب. لا تعتمد على التركيبات أو السفر السريع لتسهيل الأمور عليك. ابحث عن أسلوب لعبك الخاص في Outward، كل عامل مهم، وكل عامل يؤثر على أسلوب لعبك. كل نوع من الأسلحة له مجموعة حركات فريدة خاصة به.",
     "developers": [
       "Nine Dots Studio"
@@ -195,10 +241,13 @@
     ],
     "released": null,
     "tba": true,
-    "fetchedAt": "2026-12-30T06:10:36.469Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:45.655Z"
   },
   "1015411": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Tomb Raider: Catalyst marks a bold direction for the series as Lara Croft embarks on a new adventure across Northern India. Tomb Raider: Catalyst is set in the wake of a mythical cataclysm that has unleashed ancient secrets and awakened the mysterious forces that guard them. When the most notorious ",
     "descriptionAr": "يمثل Tomb Raider: Catalyst اتجاهًا جريئًا للمسلسل حيث تشرع Lara Croft في مغامرة جديدة عبر شمال الهند. تدور أحداث لعبة Tomb Raider: Catalyst في أعقاب كارثة أسطورية أطلقت العنان للأسرار القديمة وأيقظت القوى الغامضة التي تحرسها. عندما ينزل صائدو الكنوز الأكثر شهرة من جميع أنحاء العالم إلى المنطقة، تسابق لارا للكشف عن الحقيقة المدفونة تحت المناظر الطبيعية المكسورة وإيقاف أولئك الذين قد يستخدمون قوتها لتحقيق مكاسبهم الخاصة. بينما يصطدم العالم القديم بالحاضر، يجب على لارا أن تقرر بمن تثق من بين المنافسين والحلفاء لمنع وقوع كارثة وحماية سر يمكن أن يعيد تشكيل المستقبل. مدعومًا بمحرك Unreal Engine 5، يقدم Tomb Raider: Catalyst أكبر عالم Tomb Raider حتى الآن حيث ستجتاز لارا مناظر طبيعية مليئة بالأسرار، وتتعمق في المقابر المفقودة المليئة بالألغاز المعقدة، وتحل الألغاز القديمة باستخدام تألقها الذي لا مثيل له وتقنيات المغامرة المخصصة الغنية. مثالية للمشجعين القدامى والوافدين الجدد على حد سواء، سيختبر اللاعبون قصة مبهجة من الثقة والخيانة تختبر لارا كروفت بطرق جديدة.",
     "developers": [
       "Crystal Dynamics"
@@ -206,10 +255,13 @@
     "publishers": [],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:24:59.857Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:23.488Z"
   },
   "1015421": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Experience a stunning reimagining of Lara Croft’s debut adventure to discover the lost secrets of Atlantis with jaw-dropping visuals, modern gameplay, and new surprises that honor the spirit of the original.",
     "descriptionAr": "استمتع بتجربة إعادة تصور مذهلة لمغامرة Lara Croft الأولى لاكتشاف أسرار Atlantis المفقودة من خلال صور مذهلة وأسلوب لعب حديث ومفاجآت جديدة تكرم روح اللعبة الأصلية.",
     "developers": [
       "Crystal Dynamics"
@@ -219,19 +271,25 @@
     ],
     "released": "2027-02-12",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:16.368Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:21.446Z"
   },
   "1015575": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-02-18",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:34.019Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:39.803Z"
   },
   "1015972": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
     "descriptionAr": "في كينا: ندوب كوسمورا، كينا أكبر سنًا وتشتهر بأنها مرشدة روحية. على أمل العثور على إجابات للمعاناة التي تحملتها طوال حياتها، تسافر كينا إلى جزيرة كوسمورا الغامضة. موطن لثقافات ومناطق متميزة، كوسمورا مليئة بالأسرار المدفونة من الماضي المأساوي.",
     "developers": [
       "Ember Lab"
@@ -239,28 +297,37 @@
     "publishers": [],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:25:02.722Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:25.974Z"
   },
   "1017176": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-02-04",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:19.177Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:26.558Z"
   },
   "1018013": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:25:09.352Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:41.070Z"
   },
   "1018045": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [
       "Santa Monica Studio"
@@ -270,10 +337,13 @@
     ],
     "released": "2027-05-20",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:18.848Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:26.261Z"
   },
   "1018058": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of something far darker than they bargained for.\n \nWhen the tale begins to manifest in terrifying ways, survival will take more than a strong sign",
     "descriptionAr": "\"هل أنت مستعد للموت من أجل الإعجابات؟ انضم إلى فريق من صائدي الأشباح الطموحين وهم يطاردون هدفهم الفيروسي التالي في جزيرة نائية تطاردها قصة امرأة مرعبة عن شيء أكثر قتامة بكثير مما ساوموا عليه. عندما تبدأ الحكاية في الظهور بطرق مرعبة، سيتطلب البقاء على قيد الحياة أكثر من مجرد إشارة قوية للخروج من الجزيرة على قيد الحياة. حياتهم بين يديك. اجعل كل خيار مهمًا.",
     "developers": [
       "Firesprite"
@@ -283,10 +353,13 @@
     ],
     "released": "2027-01-28",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:26.434Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:32.059Z"
   },
   "1018060": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Open world racing game from FH5 former creative director and staff.",
     "descriptionAr": "لعبة سباق عالمية مفتوحة من المدير الإبداعي السابق لفريق FH5.",
     "developers": [
       "Maverick Games"
@@ -294,10 +367,13 @@
     "publishers": [],
     "released": "2027-03-08",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:31.786Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:36.581Z"
   },
   "1018090": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "The final battle to decide the fate of the world has begun. Take to the skies, chart your course, and stand with your companions against Sephiroth one last time. A vast planet awaits. Everything leads here.",
     "descriptionAr": "لقد بدأت المعركة النهائية لتقرير مصير العالم. انطلق إلى السماء، وحدد مسارك، وقف مع رفاقك ضد Sephiroth للمرة الأخيرة. كوكب واسع ينتظر. كل شيء يؤدي هنا.",
     "developers": [
       "Square Enix"
@@ -307,11 +383,14 @@
     ],
     "released": "2027-04-08",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:27.777Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:32.631Z"
   },
   "1018092": {
     "hasRawDescription": true,
-    "descriptionAr": "عندما يكتشف فريق بحث حطامًا غامضًا لمركبة فضائية على كوكب استعماري بعيد، يقرر أحد أعضائه التحقيق فيه مهما حدث. لا أحد مستعد للرعب الذي حل فجأة بتسوية الفريق. لا يوجد مكان آمن. وهكذا يبدأ صراع يائس من أجل البقاء والهروب، حيث يتتبع مخلوق مميت كل خطوة يقوم بها الباحث.",
+    "rawDescriptionSample": "When a search team discovers the mysterious wreckage of a spacecraft on a remote colonial planet, one of its members resolves to investigate it no matter what. No one is prepared for the horror that suddenly descends upon the team's settlement. There is nowhere safe.\nSo begins a desperate struggle t",
+    "descriptionAr": "عندما يكتشف فريق بحث حطامًا غامضًا لمركبة فضائية على كوكب استعماري بعيد، يقرر أحد أعضائه التحقيق فيه مهما حدث. لا أحد مستعد للرعب الذي حل فجأة بمستوطنة الفريق. لا يوجد مكان آمن. وهكذا يبدأ صراع يائس من أجل البقاء والهروب، حيث يتتبع مخلوق مميت كل خطوة يقوم بها الباحث.",
     "developers": [
       "Creative Assembly"
     ],
@@ -320,10 +399,13 @@
     ],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:25:06.609Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:35.122Z"
   },
   "1018093": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
     "descriptionAr": "Resident Evil Veronica هي نسخة جديدة من Resident Evil Code: Veronica التي صدرت عام 2000. في عام 2027، يجتمع الجنون والمكائد والحب والكراهية ليشكلوا مدخلاً جديدًا مخيفًا في رعب البقاء.",
     "developers": [
       "Capcom"
@@ -333,10 +415,13 @@
     ],
     "released": "2027-12-31",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:25:03.924Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:28.497Z"
   },
   "1018094": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "A fifty-year, action-adventure saga of men with nowhere to go and their desperate struggle to find a home. Use extreme violence to survive, and musical talent to thrive as a showman across five cities and eras of modern Japan.",
     "descriptionAr": "قصة ملحمية مليئة بالإثارة والمغامرة مدتها خمسون عامًا، حيث لا يوجد مكان يذهبون إليه، ويكافحون بشدة للعثور على منزل. استخدم العنف الشديد للبقاء على قيد الحياة، واستخدم المواهب الموسيقية لتزدهر كرجل استعراض عبر خمس مدن وعصور في اليابان الحديثة.",
     "developers": [
       "Ryu ga Gotoku Studio"
@@ -346,46 +431,61 @@
     ],
     "released": "2027-01-15",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:30.091Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:34.345Z"
   },
   "1018106": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-03-04",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:30.488Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:34.581Z"
   },
   "1019803": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-03-05",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:25:10.155Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:47.027Z"
   },
   "1019940": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-03-04",
     "tba": false,
-    "fetchedAt": "2026-12-30T07:25:10.726Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:49.796Z"
   },
   "1019941": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-01-28",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:30.812Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:35.699Z"
   },
   "1020244": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Test your skills in this relaxing parking game! Park cars, trailers, and buses in tight spaces. Each level pushes your precision and control - can you master every tricky spot?",
     "descriptionAr": "اختبر مهاراتك في لعبة وقوف السيارات المريحة هذه! ركن السيارات والمقطورات والحافلات في أماكن ضيقة. كل مستوى يعزز دقتك وتحكمك - هل يمكنك إتقان كل نقطة صعبة؟",
     "developers": [],
     "publishers": [
@@ -393,10 +493,13 @@
     ],
     "released": "2027-08-15",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:46.172Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:53.053Z"
   },
   "1020431": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Meet Troy, the new Gatekeeper at a desolate railway crossing in the middle of nowhere, desperately trying to save his marriage. The job is supposed to be simple: spend one month at the Tower, control the crossing gate, stay sober, and prove to his wife that he can change.\n\nWhile train schedules and ",
     "descriptionAr": "تعرف على تروي، حارس البوابة الجديد عند معبر سكة حديد مهجور في مكان مجهول، والذي يحاول يائسًا إنقاذ زواجه. من المفترض أن تكون المهمة بسيطة: قضاء شهر واحد في البرج، والسيطرة على بوابة العبور، والبقاء رصينًا، وإثبات لزوجته أنه قادر على التغيير. بينما تبقيك جداول القطارات والمهمات اليومية في الداخل، هناك شيء ينتظرك في الضباب خلف المعبر. سيكون كشف الغموض ومساعدة تروي في إصلاح حياته أصعب مما تعتقد. Trainwatch عبارة عن لعبة رعب نفسي جديدة لإدارة الوقت من شركة Harvester Games، المطور الفردي الشهير الذي ابتكر ألعاب The Cat Lady وDownfall وLorelai وBurnhouse Lane. تحقق من الجدول الزمني. أنزل البوابات، وشاهد مرور القطار، ثم ارفعها مرة أخرى. عمل حارس البوابة بسيط ومتكرر وممل تقريبًا - إلى أن تجعلك كل مهمة، وكل مكالمة غريبة، وكل خطوة في الضباب تتساءل عما هو مهم حقًا. تعلم الروتين، واحترم الساعة، ولكن الأهم من ذلك هو الوفاء بوعدك بالاتصال بزوجتك كل يوم. هناك شيء ينادي من الضباب وراء المعبر. قم بالمغامرة بالخارج لمقابلة جيران غريبين واستكشاف الأراضي الغامضة. اكتشف الأماكن المغلقة والمسارات المخفية والأسرار التي لم تكن مخصصة لك أبدًا.",
     "developers": [
       "Harvester Games"
@@ -406,10 +509,13 @@
     ],
     "released": "2027-03-09",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:11:04.172Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:33:04.255Z"
   },
   "1020693": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Get your gears in motion for a captivating monochromatic adventure where you play as Lelu, a small but determined clockwork toy who has gained consciousness and found a taste for freedom!\n\nNavigate your way through the toy factory, a labyrinthian tower filled with puzzles and traps set by the factor",
     "descriptionAr": "حرك معداتك لمغامرة آسرة أحادية اللون حيث تلعب بشخصية Lelu، وهي لعبة صغيرة ولكن مصممة على شكل الساعة والتي اكتسبت وعيًا ووجدت طعمًا للحرية! انتقل عبر مصنع الألعاب، وهو برج متاهة مليء بالألغاز والفخاخ التي نصبها حارس المصنع غريب الأطوار. استخدم ذكائك وخفة الحركة للتغلب على التحديات، بدءًا من الأحزمة الناقلة والدوائر الكهربية وحتى الألعاب الواعية والعملاقة الشاهقة. أثناء تعمقك في العالم، اكتشف القدرات المخفية لمساعدتك في سعيك، إلى جانب مجموعة متنوعة من الأسرار والألعاب الأخرى التي تشاركك رغبتك في الحرية. هل ستجد طريقك إلى المخرج بعيد المنال، أم أنك ستكون مجرد لعبة أخرى على الرف؟ الميزات حارب الألعاب الواعية وعمالقة الساعة العملاقين اكتشف مجموعة متنوعة من القدرات الفريدة لمساعدتك في مهمتك قم بحل الألغاز والتغلب على العقبات الغادرة في مصنع ألعاب مهجور",
     "developers": [
       "jamierowan"
@@ -419,10 +525,13 @@
     ],
     "released": "2027-01-20",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:48.362Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:54.677Z"
   },
   "1020761": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Crystals Of Irm DEMO is available here\n\n\nCrystals Of Irm is the definition of an oldschool RPG. The approach combines elements of the Dungeon Crawler from a long forgotten time with a classic Overworld Map to explore you know from legends such as Ultima. That's rounded up with a combat system which ",
     "descriptionAr": "العرض التوضيحي لـ Crystals Of Irm متاح هنا Crystals Of Irm هو تعريف لعبة تقمص الأدوار للمدرسة القديمة. يجمع هذا النهج بين عناصر Dungeon Crawler من وقت طويل منسي مع خريطة Overworld الكلاسيكية لاستكشاف ما تعرفه من الأساطير مثل Ultima. يتم تقريب ذلك بنظام قتالي يسهل تعلمه ولكن يصعب إتقانه. استكشف مع أبطالك الثلاثة عالم Irm وقم بزيارة العديد من مناطق البلاد، وتعمق في الزنزانات أكثر من أي شخص آخر وواجه الوحوش القاتمة بالأسفل! اليوم، فقط الأساطير تحيط ببلورات إيرم. البلورة الحمراء للجبال - كانت ذات يوم نارًا كبيرة. البلورة الزرقاء - كانت ذات يوم رمزًا للمعرفة في الأكاديمية الأبدية. والكريستال الأخضر كان ذات يوم شفيعًا للغابات التي لا نهاية لها. لقد اختفوا جميعًا من العالم لفترة طويلة جدًا. ولكن هناك أسطورة تقول أنه سيتم لم شملهم. لذلك ربما لم يضيعوا إلى الأبد... بين الحين والآخر، يحاول الأبطال الذين نصبوا أنفسهم اتباع الأسطورة للعثور على البلورات لإعادتهم إلى حيث ينتمون. لكنهم جميعا فشلوا. لم تتم رؤية معظمهم مرة أخرى. يقال أن ثلاثة زنزانات تنتظر المغامرين.",
     "developers": [
       "David Schütze"
@@ -432,10 +541,13 @@
     ],
     "released": "2027-01-20",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:11:05.624Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:33:05.683Z"
   },
   "1021086": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "SEEK YOUR BELOVED.\n\nAwaken in Lysiane - a heavenly afterlife painted by the hand of a pure heart. Your soul has found its new vessel here, but all that is left around you is a haunting desolate landscape now crumbling beneath your feet.\nWhat put its painter to rest? Where is your love?\n\nBREAK HEARTS",
     "descriptionAr": "ابحث عن حبيبك. استيقظ في ليسيان - الحياة الآخرة السماوية التي رسمتها يد قلب نقي. لقد وجدت روحك وعاءها الجديد هنا، ولكن كل ما تبقى من حولك هو منظر طبيعي مهجور ينهار الآن تحت قدميك. ما الذي جعل رسامها يستريح؟ أين حبك؟ كسر القلوب، إصلاح القلوب. تحدي مجموعة متنوعة من الأعداء الأشرار، بدءًا من الدمى الماكرة وحتى الوحوش المصبوغة المتحللة. رغباتهم التي لم تتحقق لا تزال قائمة، ولكن يجب أن تجد العزم. أثناء اجتيازك لهذا العالم، يمكنك مساعدة النفوس الطيبة في تهدئة قلوبهم المؤلمة. ومع ذلك، ليس الجميع صديقك. ليسيان مليئة بالرؤساء المحبوبين الذين تحولوا إلى رغبة لا تنتهي. فستان مناسب للمناسبة أشعل الشعلة بداخلك من خلال المشاركة في القتال. قم بتغذية الأدرينالين الخاص بك لتعزيز الأضرار التي لحقت بك. تصدى للهجمات بتوقيت دقيق للعثور على الفتحات الخاصة بك. يقدم العالم ترسانة من المعدات لاكتشافها وتجربتها. سواء كان الأمر يتعلق بالمسدسات أو السحر، قم بضبط دميتك من الشفرة إلى البروش. يقدم كل رئيس يواجهه تحديات جديدة. يجب عليك مزج عتادك ومطابقته للتغلب على أولئك الذين سيقفون في طريقك. لا يوجد تسوية هنا.",
     "developers": [
       "Glass Head Dolls"
@@ -445,10 +557,13 @@
     ],
     "released": "2027-01-26",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:51.941Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:57.325Z"
   },
   "1021122": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Eyes Of The ElderWood DEMO is available\n\n\nhere\n\n\n\n\nEyes Of The ElderWood is a first-person adventure horror inspired by Kashubian folklore. Drawing from regional myths, beliefs, and rituals, the game explores a world where old stories have never fully disappeared. As you investigate places shaped by",
     "descriptionAr": "يتوفر الإصدار التجريبي من Eyes Of The ElderWood هنا Eyes Of The ElderWood هي لعبة رعب ومغامرة من منظور الشخص الأول مستوحاة من الفولكلور الكاشوبى. بالاعتماد على الأساطير والمعتقدات والطقوس الإقليمية، تستكشف اللعبة عالمًا لم تختفي فيه القصص القديمة تمامًا. بينما تستكشف الأماكن التي شكلتها الخرافات والتقاليد المنسية، يبدأ الفولكلور في اتخاذ شكل أكثر حرفية وخطورة. يجمع القتال بين السحر والأسلحة النارية، مما يسمح لك بالتكيف مع المواقف المختلفة. يتم رسم التعويذات يدويًا ويمكن استخدامها أثناء القتال وعند التفاعل مع البيئة. يمكنهم الكشف عن العناصر المخفية أو التلاعب بالأشياء أو إضعاف التهديدات الخارقة للطبيعة. لمزيد من المواجهات المباشرة، يوفر المسدس طريقة تقليدية للرد. يصبح استخدام كلتا الأداتين معًا أمرًا ضروريًا حيث يتفاعل الأعداء بشكل مختلف مع الأسلحة السحرية والمادية. تأتي المخلوقات التي تواجهها من المعتقدات والأساطير والأساطير المحلية الكاشوبية. كل شيطان له مظهره وسلوكه وخلفيته الدرامية. البعض لا يمكن أن يتأذى إلا بالسحر، والبعض الآخر يتطلب أسلوبًا محددًا، والبعض الآخر لا يمكن قتله على الإطلاق، مما يجبرك على فهم كيفية تصرفهم بدلاً من مواجهتهم ببساطة.",
     "developers": [
       "Virtual Sanctuary"
@@ -458,10 +573,13 @@
     ],
     "released": "2027-01-28",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:55.440Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:59.315Z"
   },
   "1021123": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Pry into the hearts of monsters and people in this bleak monster-taming RPG.\nThe world is dying.\n\nAs Josef, a young man drawn into the depths of the Void, you must descend into a decaying abyss to confront the monstrous force draining all life from the world. Armed with the ability to pry into the h",
     "descriptionAr": "اقتحم قلوب الوحوش والناس في لعبة تقمص الأدوار القاتمة هذه التي تهدف إلى ترويض الوحوش. العالم يموت. بصفتك جوزيف، الشاب الشاب المنجذب إلى أعماق الفراغ، يجب عليك النزول إلى هاوية متحللة لمواجهة القوة الوحشية التي تستنزف كل أشكال الحياة من العالم. مسلحًا بالقدرة على اختراق قلوب الوحوش، ستتمكن من تجنيد حلفاء أقوياء من خلال الكشف عن مخاوفهم ورغباتهم وقناعاتهم - ليس من خلال القوة وحدها، ولكن من خلال الفهم. ولكل روح قصة. كل خيار له عواقب. استكشف قصة متفرعة تشكلها معضلات أخلاقية صعبة تتحدى معتقدات جوزيف ومعتقداتك. في عالم حيث القليل من الخير أو الشر محض، إلى أي مدى أنت على استعداد للذهاب للوصول إلى الجزء السفلي من الفراغ؟ المميزات قم بتجنيد الوحوش من خلال المحادثة من خلال التفاوض مع أرواحهم ومواجهة المعضلات الأخلاقية الفريدة بدلاً من هزيمتهم ببساطة. أتقن القتال الاستراتيجي القائم على الأدوار المستوحى من ألعاب تقمص الأدوار الكلاسيكية لترويض الوحوش. قم ببناء المجموعة المثالية، واستغل نقاط الضعف الأساسية، واستفد من تأثيرات الحالة للتغلب على الأعداء الأقوياء.",
     "developers": [
       "Ernest Placido"
@@ -471,11 +589,14 @@
     ],
     "released": "2027-01-20",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:53.563Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:58.389Z"
   },
   "1021124": {
     "hasRawDescription": true,
-    "descriptionAr": "Panzer Dragoon Zwei: Remake DEMO متاح هنا تقمص دور جان جاك لوندي، الفارس الشاب الذي ينطلق مع رفيقه الاستثنائي - تنين يُدعى Lagi - في رحلة خطيرة مليئة بالمعارك والاكتشافات وأسرار الحضارات القديمة. تظل طريقة اللعب لعبة إطلاق نار كلاسيكية على السكك الحديدية - قتال سريع الوتيرة حيث تضرب الأعداء باستخدام كل من مسدس Lundi وأشعة الليزر المدمرة من Lagi. مع وجود الهجوم الهائج تحت تصرفك، حتى أصعب المواجهات قد تتحول لصالحك. الميزات الرئيسية: مقدمة السلسلة: تدور أحداث القصة قبل 20 عامًا من أحداث أول لعبة Panzer Dragoon. تطور التنين: يعتمد نمو Lagi على أسلوب لعبك وأدائك القتالي. مطلق النار الديناميكي على السكك الحديدية: حركة سريعة ومواجهات مكثفة ومعارك زعماء ملحمية. المسارات المتفرعة: مسارات متعددة على المستويات تزيد من إمكانية إعادة اللعب. هجوم هائج: أطلق العنان لقوة مدمرة لقلب مجرى المعركة. صندوق باندورا: افتح خيارات اللعب الإضافية والتعديلات ومتغيرات المهام بعد إكمال الحملة. الموسيقى المعاد صياغتها: تتضمن كلاً من الموسيقى التصويرية الأصلية ونسخة معدلة مرتبة بواسطة ساوري كوباياشي.",
+    "rawDescriptionSample": "Panzer Dragoon Zwei: Remake DEMO is available\n\n\nhere\n\n\n\n\nStep into the role of Jean Jacque Lundi, a young rider who, together with his extraordinary companion – a dragon named Lagi – embarks on a dangerous journey filled with battles, discoveries, and the secrets of ancient civilizations.\nThe gamepl",
+    "descriptionAr": "تقمص دور جان جاك لوندي، الفارس الشاب الذي ينطلق مع رفيقه الاستثنائي - تنين يُدعى Lagi - في رحلة خطيرة مليئة بالمعارك والاكتشافات وأسرار الحضارات القديمة. تظل طريقة اللعب لعبة تصويب موجهة المسار كلاسيكية - قتال سريع الوتيرة حيث تضرب الأعداء باستخدام كل من مسدس Lundi وأشعة الليزر المدمرة من Lagi. مع وجود الهجوم الهائج تحت تصرفك، حتى أصعب المواجهات قد تتحول لصالحك. الميزات الرئيسية: مقدمة السلسلة: تدور أحداث القصة قبل 20 عامًا من أحداث أول لعبة Panzer Dragoon. تطور التنين: يعتمد نمو Lagi على أسلوب لعبك وأدائك القتالي. التصويب الديناميكي موجه المسار: حركة سريعة ومواجهات مكثفة ومعارك زعماء ملحمية. المسارات المتفرعة: مسارات متعددة على المستويات تزيد من إمكانية إعادة اللعب. هجوم هائج: أطلق العنان لقوة مدمرة لقلب مجرى المعركة. صندوق باندورا: افتح خيارات اللعب الإضافية والتعديلات ومتغيرات المهام بعد إكمال الحملة. الموسيقى المعاد صياغتها: تتضمن كلاً من الموسيقى التصويرية الأصلية ونسخة معدلة مرتبة بواسطة ساوري كوباياشي.",
     "developers": [
       "Forever Entertainment S. A."
     ],
@@ -484,10 +605,13 @@
     ],
     "released": "2027-01-20",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:49.464Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:55.536Z"
   },
   "1021136": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Your best friend Eli is convinced his family is being haunted. At first you don't believe him. But then he shows you the photos.\nEli's parents dismiss it as an overactive imagination. He needs clearer evidence. As a budding photo editor, that's where you come in.\n\nThe Walls Have Eyes... and Faces\n\n\n",
     "descriptionAr": "صديقك المفضل إيلي مقتنع بأن عائلته مسكونة بالأشباح. في البداية أنت لا تصدقه. ولكن بعد ذلك يظهر لك الصور. يرفض والدا إيلي الأمر باعتباره خيالًا مفرطًا. فهو يحتاج إلى أدلة أوضح. كمحرر صور ناشئ، هذا هو المكان الذي تدخل فيه. الجدران لها عيون... ووجوه استخدم أحدث برامج SpectralAware™ 2.1 لتحليل صور عائلة Eli ومقاطع الفيديو المنزلية. اضبط التعرض والتباين والضوضاء، وقم بتطبيق مرشحات مختلفة للكشف عن الأهوال المختبئة على مرأى من الجميع. الاختيارات لها عواقب بمساعدة دليل مفصل، قم بتصنيف النتائج التي توصلت إليها إلى فئات مختلفة - الظهورات، ومحاكاة المحاكاة، والأضواء الغريبة، والكيانات الشيطانية، والمزيد. من المهم أن تقوم بالأمر بشكل صحيح، لأن الأخطاء لها عواقب - فمصير إيلي وعائلته يعتمد على إجاباتك. الرعب الوراثي قم بتجميع تاريخ العائلة معًا - وإذا كنت ملتزمًا - السبب الحقيقي وراء المطاردة، الموروثة والمنتقلة من جيل إلى جيل. بين التحقيقات المصورة، استكشف المنزل في أقسام متوترة من منظور الشخص الأول حيث تمتد عواقب أفعالك إلى يومنا هذا.",
     "developers": [
       "Frostwood Interactive"
@@ -497,10 +621,13 @@
     ],
     "released": "2027-01-18",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:11:01.381Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:33:03.455Z"
   },
   "1021137": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Ardenfall is an Immersive Compact Open World RPG set in an unforgiving and alien world. Play as The Traveler, an outsider with no friends nor foes. Delve into the arcane, brandish blades of flame and frost, brew potions to take you to the skies, and dominate in a world with no rules. Be careful - an",
     "descriptionAr": "Ardenfall هي لعبة تقمص الأدوار وعالم مفتوح وغامرة تدور أحداثها في عالم غريب لا يرحم. العب بشخصية المسافر، وهو شخص غريب ليس له أصدقاء ولا أعداء. انغمس في شفرات اللهب والصقيع الغامضة، وقم بتحضير الجرعات لتأخذك إلى السماء، وسيطر على عالم بلا قواعد. كن حذرًا - يمكن ذبح أي كائن حي في هذا العالم، وليس بدون عواقب. استكشف الأراضي الغريبة والمذهلة تتميز جزيرة Ardenfall بمناظر طبيعية متنوعة من السهول العاصفة والأراضي الرطبة المغمورة بالمياه والآثار القديمة والكهوف المتعرجة. أثناء استكشافك للعالم المفتوح المدمج والأبراج المحصنة المظلمة العميقة، ستكتشف أسرارًا لا حصر لها ووحوشًا خطيرة وشخصيات مثيرة للاهتمام. ضع بصمتك على عالم متغير عندما تكمل المهام وتساعد الفصائل المختلفة، ستؤثر قراراتك على عالم Ardenfall. سوف تتغير اقتصاديات المناطق حسب تأرجح نصلك، وسوف يتذكر المواطنون قراراتك. اصنع شخصيتك بطريقتك الخاصة إن الطريقة التي تصنع بها شخصيتك سيكون لها عواقب طويلة المدى - اختر عرق شخصيتك ووشومها وسماتها وسماتها والمزيد.",
     "developers": [
       "Spellcast Studios"
@@ -510,19 +637,25 @@
     ],
     "released": "2027-01-24",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:59.168Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:33:01.328Z"
   },
   "1021183": {
     "hasRawDescription": false,
+    "rawDescriptionSample": "",
     "descriptionAr": "",
     "developers": [],
     "publishers": [],
     "released": "2027-03-19",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:39.486Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:46.467Z"
   },
   "1021186": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Discover Okinawa, a tropical Racers Paradise in an exhilarating celebration of Light and Speed. Prove yourself in thrilling Knockout Races and win your place at the top of four diverse Racing Scenes to earn the right to challenge Tae-jun Kinjo, the unbeaten \"Legend of the South\", in an all-new Campa",
     "descriptionAr": "اكتشف أوكيناوا، جنة المتسابقين الاستوائية في احتفال مبهج بالضوء والسرعة. أثبت نفسك في سباقات خروج المغلوب المثيرة واربح مكانك في قمة أربعة مشاهد سباق متنوعة لتحصل على الحق في تحدي Tae-jun Kinjo، \"أسطورة الجنوب\" الذي لم يهزم، في حملة جديدة تمامًا. أضئ شوارع أوكيناوا بـ 10 سيارات جديدة استثنائية، بما في ذلك سيارة فيراري SF90 XX Stradale موديل 2024 المذهلة. تتطلب لعبة Forza Horizon 6، وتُباع بشكل منفصل.",
     "developers": [
       "Playground Games"
@@ -532,10 +665,13 @@
     ],
     "released": "2027-01-21",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:47.194Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:53.913Z"
   },
   "1021345": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "​MR. RECORDS is an uplifting adventure where every vinyl transports you into a world of memories and emotion, where you will jump, slide, and move though psychedelic landscapes in time with the music.​\n\nAlongside his loyal dog Buzz, George welcomes a colourful cast of characters to his record store ",
     "descriptionAr": "السيد. RECORDS هي مغامرة راقية حيث ينقلك كل الفينيل إلى عالم من الذكريات والعاطفة، حيث ستقفز وتنزلق وتتحرك عبر المناظر الطبيعية المخدرة في الوقت المناسب مع الموسيقى.​ إلى جانب كلبه المخلص Buzz، يرحب جورج بمجموعة ملونة من الشخصيات في متجر التسجيلات الخاص به كل يوم. ومع فتح سجلات جديدة، تعمل كل عملية بيع على تعميق علاقته بالعملاء، والكشف عن القصص الصادقة، والكشف عن دروس الحياة المهمة، وتكوين صداقات دائمة على طول الطريق. عندما تُغلق المصاريع ويغلق المتجر ليلاً، تعود السجلات إلى الحياة. يتحول كل مسار إلى رحلة إيقاعية قابلة للتشغيل من خلال خيال جورج. بعض الأغاني سوف تجعلك تبتسم. والبعض الآخر سوف يصل إلى عمق أكبر في اللحظة التي تسقط فيها الإبرة، مما يذكرك بأنه لم يفت الأوان أبدًا لبدء الحياة أخيرًا. تواصل مع العملاء في متجر التسجيلات - خلف عملية بيع الأسطوانة البسيطة، يمتلئ متجر التسجيلات بالعملاء الغريبين والقصص المخفية والألغاز الموسيقية. تعرف على كل تسجيلة، واقترح الألبوم المثالي، وافتح مخزونًا جديدًا، وحوّل متجر أحلام جورج الصغير إلى مكان تغير فيه الموسيقى حياة الناس.",
     "developers": [
       "Glee-Cheese Studio"
@@ -545,10 +681,13 @@
     ],
     "released": "2027-03-24",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:56.473Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:33:00.068Z"
   },
   "1021412": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Embark on an extraordinary adventure in, ‘Broken Sword - The Smoking Mirror: Reforged’, an extensively enhanced version of the multi-award winning, all-time classic original.\n\nWhile investigating a ruthless drug gang, journalist Nico Collard unexpectedly comes across an ancient artifact. Little can ",
     "descriptionAr": "انطلق في مغامرة غير عادية في \"Broken Sword - The Smoking Mirror: Reforged\"، وهي نسخة محسنة على نطاق واسع من النسخة الأصلية الكلاسيكية الحائزة على جوائز متعددة. أثناء التحقيق في عصابة مخدرات قاسية، يصادف الصحفي نيكو كولارد بشكل غير متوقع قطعة أثرية قديمة. لا يمكنها أن تعرف أن حجر السج المنحوت بشكل مزخرف سيقودها ورفيقها المغامر جورج ستوبارت، إلى مغامرة غامضة من المؤامرات والخداع، حيث يجب عليهم التغلب على القوى القوية والخصوم الذين لن يتوقفوا عند أي شيء لتحقيق طموحاتهم الشريرة. تم اكتشاف العذاب والإرهاب، وطقوس التضحية، والمذبحة الدموية تحت ستار من غموض المايا. الاختطاف والكنز المسروق وعلم الفلك وبارون المخدرات القاتل هي أقل ما يقلق الثنائي، حيث تهدد القوى الإلهية بإبادة البشرية! تعتبر الأعصاب والمكر والمكر ضرورية للتغلب على هذه المغامرة الجذابة، والتي من المؤكد أنها ستتركك بعقل مبهج وقلب نابض.",
     "developers": [
       "Revolution Software"
@@ -558,11 +697,14 @@
     ],
     "released": "2027-01-20",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:57.861Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:33:00.684Z"
   },
   "1021515": {
     "hasRawDescription": true,
-    "descriptionAr": "The Arctic Calls أنت مستكشف ومهندس قطبي وجد نفسه في المكان الخطأ في الوقت الخطأ، في مكان ما في أقصى الشمال، على طول الحدود بين النرويج وروسيا. تنفجر قنبلة نووية، لكن وجودك في القطب الشمالي في ذلك الوقت يجنبك التأثير المباشر. تحطمت طائرتك، ولكن بفعل القدر، ستنجو. تم فقدان كل الاتصال بالعالم الخارجي، واختفى الأشخاص الذين كانوا يعيشون في مكان قريب في ظروف غامضة. الآن كل ما لديك هو جهاز راديو، والأنهار الجليدية الذائبة، والغموض الذي ينتظر الكشف عنه. ميزات اللعبة: وضعان للعبة: وضع البقاء على قيد الحياة الذي لا نهاية له ووضع القصة. نظام تزلج فريد من نوعه لعبور الحياة البرية في القطب الشمالي. آليات شاملة للبقاء على قيد الحياة في فصل الشتاء: إدارة درجة حرارة جسمك، واختيار الملابس المناسبة، وتتبع الجوع والعطش، واستخدام النار للبقاء دافئًا، وطهي الطعام، والتكيف مع الطقس المتغير ودورات النهار والليل. صيد السمك. الملاحة بالقارب لاستكشاف الممرات المائية المتجمدة. صياغة بسيطة: قم ببناء نيران المخيمات والخيام وغيرها من عناصر البقاء الأساسية. تهديدات مختلفة: الدببة القطبية، والذئاب، والزبالين المعادين. أربعة مستويات صعوبة مستوحاة من دورات القطب الشمالي (النهار القطبي والليل القطبي)، بالإضافة إلى وضع صعوبة قابل للتخصيص بالكامل.",
+    "rawDescriptionSample": "The Arctic Calls\n\nYou are a polar explorer and engineer who found himself in the wrong place at the wrong time, somewhere in the far north, along the border between Norway and Russia.\n\nA nuclear bomb detonates, but being in the Arctic at the time, you are spared the direct impact.\n\nYour plane crashe",
+    "descriptionAr": "نداء القطب الشمالي. أنت مستكشف ومهندس قطبي وجد نفسه في المكان الخطأ في الوقت الخطأ، في مكان ما في أقصى الشمال، على طول الحدود بين النرويج وروسيا. تنفجر قنبلة نووية، لكن وجودك في القطب الشمالي في ذلك الوقت يجنبك التأثير المباشر. تحطمت طائرتك، ولكن بفعل القدر، ستنجو. تم فقدان كل الاتصال بالعالم الخارجي، واختفى الأشخاص الذين كانوا يعيشون في مكان قريب في ظروف غامضة. الآن كل ما لديك هو جهاز راديو، والأنهار الجليدية الذائبة، والغموض الذي ينتظر الكشف عنه. ميزات اللعبة: وضعان للعبة: وضع البقاء على قيد الحياة الذي لا نهاية له ووضع القصة. نظام تزلج فريد من نوعه لعبور الحياة البرية في القطب الشمالي. آليات شاملة للبقاء على قيد الحياة في فصل الشتاء: إدارة درجة حرارة جسمك، واختيار الملابس المناسبة، وتتبع الجوع والعطش، واستخدام النار للبقاء دافئًا، وطهي الطعام، والتكيف مع الطقس المتغير ودورات النهار والليل. صيد السمك. الملاحة بالقارب لاستكشاف الممرات المائية المتجمدة. صياغة بسيطة: قم ببناء نيران المخيمات والخيام وغيرها من عناصر البقاء الأساسية. تهديدات مختلفة: الدببة القطبية، والذئاب، والزبالين المعادين. أربعة مستويات صعوبة مستوحاة من دورات القطب الشمالي (النهار القطبي والليل القطبي)، بالإضافة إلى وضع صعوبة قابل للتخصيص بالكامل.",
     "developers": [
       "Magic Pie"
     ],
@@ -571,15 +713,20 @@
     ],
     "released": "2027-01-18",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:50.700Z"
+    "screenshotsFetched": false,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:56.363Z"
   },
   "1021532": {
     "hasRawDescription": true,
+    "rawDescriptionSample": "Born from war's flames, a Phoenix ascends. A dark fantasy Three Kingdoms action RPG from Team NINJA. Wield acrobatic Chinese martial arts and conquer the vast battlefields of the Three Kingdoms, where mighty generals and demons stand in your way.",
     "descriptionAr": "ولد من لهيب الحرب، طائر الفينيق يصعد. لعبة تقمص الأدوار والحركة والفانتازيا المظلمة للممالك الثلاث من Team NINJA. مارس الفنون القتالية الصينية البهلوانية واغزو ساحات القتال الشاسعة في الممالك الثلاث، حيث يقف الجنرالات الأقوياء والشياطين في طريقك.",
     "developers": [],
     "publishers": [],
     "released": "2027-03-04",
     "tba": false,
-    "fetchedAt": "2026-12-30T06:10:44.584Z"
+    "screenshotsFetched": true,
+    "extraScreenshots": [],
+    "fetchedAt": "2026-12-30T08:32:51.938Z"
   }
 }
