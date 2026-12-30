@@ -170,6 +170,7 @@
               </div>
               <p class="desc">${escapeHtml(game.descriptionAr || '')}</p>
               ${shotsHtml ? `<div class="shots">${shotsHtml}</div>` : ''}
+              ${game.trailerUrl ? `<a class="btn-sub" style="border-color:rgba(255,78,69,0.5);color:#fecaca" href="${escapeHtml(game.trailerUrl)}" target="_blank" rel="noopener">شاهد العرض الدعائي الرسمي</a>` : ''}
               <a class="btn" href="${deepLink}">افتح اللعبة داخل تطبيق محيط الألعاب</a>
               <a class="btn-sub" href="${downloadUrl}" target="_blank" rel="noopener">ليس لديك التطبيق؟ حمّل محيط الألعاب</a>
               <div class="note">سيتوفر رابط Google Play فور نشر التطبيق رسمياً.</div>

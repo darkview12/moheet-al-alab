@@ -28,8 +28,114 @@ const OUT_FILE = path.join(ROOT, 'src', 'data', 'liveCache.json');
 const PUBLIC_OUT_FILE = path.join(ROOT, 'public', 'data', 'liveCache.json');
 const DETAILS_CACHE_FILE = path.join(ROOT, 'src', 'data', 'gameDetailsCache.json');
 
+// Arabic & Saudi gamer colloquial aliases for instant Arabic search
+const ARABIC_SEARCH_ALIASES = [
+  [/grand theft auto|gta/i, ['قراند', 'جي تي اي', 'حرامي السيارات']],
+  [/resident evil/i, ['ريزدنت ايفل', 'ريزدنت إيفل', 'رزدنت ايفل', 'الشر المقيم']],
+  [/final fantasy/i, ['فاينل فانتسي', 'فاينل فانتازي', 'الخيال النهائي']],
+  [/the witcher|witcher/i, ['ويتشر', 'ذا ويتشر', 'الساحر']],
+  [/god of war/i, ['قود اوف وور', 'جود اوف وور', 'إله الحرب', 'اله الحرب']],
+  [/tomb raider/i, ['تومب رايدر', 'لارا كروفت', 'غزاة القبور']],
+  [/fable/i, ['فيبل']],
+  [/state of decay/i, ['ستيت اوف ديكاي', 'حالة الانحلال']],
+  [/silent hill/i, ['سايلنت هيل', 'التل الصامت']],
+  [/metal gear/i, ['ميتال قير', 'ميتال جير']],
+  [/metro\s*\d*/i, ['ميترو', 'مترو']],
+  [/metroid/i, ['ميترويد', 'مترويد']],
+  [/persona/i, ['بيرسونا', 'برسونا']],
+  [/alien/i, ['الين', 'ايلين', 'الفضائي']],
+  [/tropico/i, ['تروبيكو']],
+  [/witchbrook/i, ['ويتش بروك', 'مدرسة السحر']],
+  [/armatus/i, ['ارماتوس', 'أرماتوس']],
+  [/ananta/i, ['انانتا', 'أنانتا']],
+  [/outward/i, ['اوتوارد', 'أوتوارد']],
+  [/danganronpa/i, ['دانغانرونبا', 'دانجانرونبا', 'دانقانرونبا']],
+  [/squadron\s*42/i, ['سكوادرون', 'السرب 42']],
+  [/cyberpunk/i, ['سايبربانك', 'سايبر بانك']],
+  [/dark souls|elden ring/i, ['دارك سولز', 'سولز', 'الدن رينق', 'الدن رينج']],
+  [/call of duty/i, ['كول اوف ديوتي', 'كود']],
+  [/battlefield/i, ['باتلفيلد', 'باتل فيلد']],
+  [/assassin'?s creed/i, ['اساسنز كريد', 'أساسنز كريد', 'عقيدة القتلة']],
+  [/far cry/i, ['فار كراي']],
+  [/star wars/i, ['ستار وورز', 'حرب النجوم']],
+  [/marvel|spider-?man|wolverine/i, ['مارفل', 'سبايدرمان', 'الرجل العنكبوت', 'وولفرين']],
+  [/batman/i, ['باتمان', 'الرجل الوطواط']],
+  [/mario/i, ['ماريو', 'سوبر ماريو']],
+  [/zelda/i, ['زيلدا', 'اسطورة زيلدا']],
+  [/pok[eé]mon/i, ['بوكيمون']],
+  [/kirby/i, ['كيربي']],
+  [/sonic/i, ['سونيك']],
+  [/monster hunter/i, ['مونستر هانتر', 'صياد الوحوش']],
+  [/street fighter/i, ['ستريت فايتر']],
+  [/tekken/i, ['تيكن', 'تكن']],
+  [/mortal kombat/i, ['مورتال كومبات']],
+  [/forza/i, ['فورزا']],
+  [/gran turismo/i, ['قران توريزمو', 'جران توريزمو']],
+  [/house flipper/i, ['هاوس فليبر', 'تجديد المنازل']],
+  [/hollow knight/i, ['هولو نايت', 'الفارس الأجوف']],
+  [/lords of the fallen/i, ['لوردز اوف ذا فولن', 'سادة الساقطين']],
+  [/wolf among us/i, ['الذئب بيننا', 'وولف امونق اس']],
+  [/judas/i, ['جوداس', 'يهوذا']],
+  [/clockwork revolution/i, ['كلوك وورك', 'ثورة الساعة']],
+  [/no rest for the wicked/i, ['نو ريست فور ذا ويكد']],
+  [/panzer dragoon/i, ['بانزر دراجون', 'بانزر دراقون']],
+  [/broken sword/i, ['بروكن سورد', 'السيف المكسور']],
+  [/titan quest/i, ['تيتان كويست']],
+  [/trine/i, ['تراين']],
+  [/wo long/i, ['وو لونغ', 'وو لونج']],
+  [/atelier/i, ['اتيلير', 'أتيلير']],
+  [/muramasa/i, ['موراماسا']],
+  [/cassette beasts/i, ['كاسيت بيستس']],
+  [/kingdom hearts/i, ['كينقدوم هارتس', 'كينجدوم هارتس', 'مملكة القلوب']],
+  [/castlevania/i, ['كاسلفانيا', 'كاستلفانيا']],
+  [/diablo/i, ['ديابلو']],
+  [/doom/i, ['دوم']],
+  [/halo/i, ['هالو', 'هيلو']],
+  [/gears of war/i, ['قيرز اوف وور', 'جيرز اوف وور']],
+  [/dragon quest/i, ['دراجون كويست', 'دراقون كويست']],
+  [/yakuza|like a dragon/i, ['ياكوزا', 'لايك ا دراجون']],
+  [/gundam/i, ['قاندام', 'جاندام', 'غاندام']],
+  [/on[e\s]*piece/i, ['ون بيس']],
+  [/naruto/i, ['ناروتو']],
+  [/dragon ball/i, ['دراقون بول', 'دراغون بول']],
+  [/subnautica/i, ['سابنوتيكا', 'سبنوتيكا']],
+  [/arknights/i, ['اركنايتس', 'أركنايتس']],
+  [/bioshock/i, ['بايوشوك']],
+  [/borderlands/i, ['بوردرلاندز']],
+  [/mafia/i, ['مافيا']],
+  [/fallout/i, ['فول اوت', 'فول أوت']],
+  [/elder scrolls|skyrim/i, ['الدر سكرولز', 'سكايرم']],
+  [/mass effect/i, ['ماس ايفيكت', 'ماس ايفكت']],
+  [/little nightmares/i, ['ليتل نايتميرز', 'كوابيس صغيرة']],
+  [/pragmata/i, ['براغماتا', 'براقماتا']],
+  [/control/i, ['كنترول']],
+  [/the end of history/i, ['نهاية التاريخ']],
+  [/remake/i, ['ريميك']],
+  [/remaster|reforged/i, ['ريماستر']],
+  [/soccer|football|fifa|fc\s*2/i, ['فيفا', 'كرة قدم', 'كورة']],
+  [/nba|basketball/i, ['سلة', 'كرة سلة']],
+];
+
+function getArabicAliases(title = '') {
+  const aliases = new Set();
+  for (const [pattern, list] of ARABIC_SEARCH_ALIASES) {
+    if (pattern.test(title)) {
+      for (const a of list) aliases.add(a);
+    }
+  }
+  return [...aliases];
+}
+
+function pickTrailerUrl(videos = []) {
+  if (!Array.isArray(videos) || videos.length === 0) return null;
+  const valid = videos.filter((v) => v?.video_id);
+  if (!valid.length) return null;
+  const best = valid.find((v) => /official.*trailer|launch.*trailer|trailer/i.test(v.name || '')) || valid[0];
+  return `https://www.youtube.com/watch?v=${best.video_id}`;
+}
+
 const HEADERS = {
-  'User-Agent': 'MuheetGames/1.2.1 (Arabic global game release calendar)',
+  'User-Agent': 'MuheetGames/1.3 (Arabic global game release calendar)',
   Accept: 'application/json',
 };
 
@@ -735,7 +841,7 @@ async function fetchIgdbUpcomingGames(today, endWindow, todayYear, detailsCache)
     const soonEndEpoch = Math.floor(Date.parse(`${addDaysToDateStr(today, 90)}T23:59:59+03:00`) / 1000);
     const endEpoch = Math.floor(Date.parse(`${endWindow}T23:59:59+03:00`) / 1000);
     const fields =
-      'fields id,name,summary,game_type,themes,hypes,first_release_date,release_dates.date,release_dates.date_format,release_dates.human,platforms,genres.name,involved_companies.developer,involved_companies.publisher,involved_companies.company.name,cover.image_id,screenshots.image_id,aggregated_rating;';
+      'fields id,name,summary,game_type,themes,hypes,first_release_date,release_dates.date,release_dates.date_format,release_dates.human,platforms,genres.name,involved_companies.developer,involved_companies.publisher,involved_companies.company.name,cover.image_id,screenshots.image_id,videos.name,videos.video_id,aggregated_rating;';
     const platFilter = 'platforms = (167,48,169,49,6,130,508,39,34)';
     // Do NOT put `themes != (42)` or `game_type != (...)` in IGDB SQL — it drops rows where those fields are null!
     // We filter themes/game_type safely in JavaScript below.
@@ -820,6 +926,8 @@ async function fetchIgdbUpcomingGames(today, endWindow, todayYear, detailsCache)
         isEarlyAccess: Boolean(override.isEarlyAccess),
         platforms: override.platforms ? [...new Set(override.platforms)] : platforms,
         rating: row.aggregated_rating ? Math.round(row.aggregated_rating) : null,
+        trailerUrl: pickTrailerUrl(row.videos),
+        searchAliases: getArabicAliases(override.title || title),
         descriptionAr: polishArabicText(override.descriptionAr || cachedDesc || ''),
         _rawSummary: String(row.summary || '').trim(),
         _cacheKey: cacheKey,
@@ -940,6 +1048,8 @@ async function fetchRawgGames(apiKey, today, endWindow, todayYear, detailsCache)
       isEarlyAccess: Boolean(override.isEarlyAccess),
       platforms,
       rating: g.metacritic || null,
+      trailerUrl: null,
+      searchAliases: getArabicAliases(override.title || title),
       descriptionAr: polishArabicText(override.descriptionAr || detail.descriptionAr || ''),
     });
 
@@ -968,6 +1078,10 @@ function mergeGames(primary, secondary) {
     if (!existing.publishers?.length && g.publishers?.length) existing.publishers = g.publishers;
     if (!existing.screenshots?.length && g.screenshots?.length) existing.screenshots = g.screenshots;
     if (!existing.descriptionAr && g.descriptionAr) existing.descriptionAr = g.descriptionAr;
+    if (!existing.trailerUrl && g.trailerUrl) existing.trailerUrl = g.trailerUrl;
+    if (g.searchAliases?.length) {
+      existing.searchAliases = [...new Set([...(existing.searchAliases || []), ...g.searchAliases])];
+    }
     if (!existing.releaseDate && g.releaseDate) {
       existing.releaseDate = g.releaseDate;
       existing.tba = false;
@@ -1034,6 +1148,8 @@ async function main() {
   const games = merged
     .map(({ _rawSummary, _cacheKey, ...clean }) => ({
       ...clean,
+      trailerUrl: clean.trailerUrl || null,
+      searchAliases: [...new Set([...(clean.searchAliases || []), ...getArabicAliases(clean.title)])],
       releaseWindow: clean.releaseDate ? null : sanitizeReleaseWindow(clean.releaseWindow, todayYear),
       descriptionAr:
         polishArabicText(clean.descriptionAr || '') ||
