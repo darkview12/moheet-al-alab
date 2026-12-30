@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "moheet-sync-bot"
           git config user.email "bot@moheet-al-alab.local"
-          git add src/data/liveCache.json public/data/liveCache.json
+          git add src/data/liveCache.json public/data/liveCache.json src/data/gameDetailsCache.json
           if git diff --cached --quiet; then
             echo "No changes detected."
           else

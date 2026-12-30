@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>محيط الألعاب — Muheet Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: 'Cairo', system-ui, sans-serif;
+        background: #03060d;
+        color: #f1f6ff;
+        min-height: 100vh;
+        padding: 24px 16px 48px;
+      }
+      .wrap {
+        max-width: 560px;
+        margin: 0 auto;
+        background: #0b1426;
+        border: 1px solid rgba(56, 162, 255, 0.28);
+        border-radius: 22px;
+        overflow: hidden;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      }
+      .hero { width: 100%; height: 240px; object-fit: cover; display: block; background: #060a16; }
+      .body { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+      .brand { font-size: 0.85rem; color: #59d0ff; font-weight: 800; }
+      h1 { font-size: 1.5rem; font-weight: 800; line-height: 1.3; }
+      .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+      .chip {
+        font-size: 0.75rem; font-weight: 700; padding: 4px 10px;
+        border-radius: 8px; background: rgba(0, 112, 209, 0.24); color: #dbeafe;
+      }
+      .grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+        background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(74, 158, 255, 0.16);
+        border-radius: 14px; padding: 12px;
+      }
+      .lbl { font-size: 0.72rem; color: #647b9e; font-weight: 700; }
+      .val { font-size: 0.9rem; color: #f1f6ff; font-weight: 800; }
+      .desc { font-size: 0.9rem; line-height: 1.85; color: #cbd5e1; }
+      .shots { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; }
+      .shots img { width: 220px; height: 124px; object-fit: cover; border-radius: 12px; flex-shrink: 0; }
+      .btn {
+        display: block; text-align: center; text-decoration: none;
+        padding: 13px 16px; border-radius: 13px; font-weight: 800; font-size: 0.95rem;
+        background: linear-gradient(135deg, #0070d1, #2e9aff); color: #fff;
+      }
+      .btn-sub {
+        display: block; text-align: center; text-decoration: none;
+        padding: 11px 16px; border-radius: 13px; font-weight: 700; font-size: 0.85rem;
+        background: rgba(255, 255, 255, 0.05); color: #59d0ff;
+        border: 1px solid rgba(56, 162, 255, 0.35);
+      }
+      .muted { text-align: center; color: #647b9e; font-size: 0.78rem; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap" id="card">
+      <div class="body">
+        <div class="brand">محيط الألعاب • Muheet Games</div>
+        <h1 id="title">جارٍ تحميل بيانات اللعبة...</h1>
+        <p class="desc" id="desc">يرجى الانتظار قليلاً.</p>
+      </div>
+    </main>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const gameId = params.get('id');
+      const card = document.getElementById('card');
+      const deepLink = gameId ? `muheetgames://game/${encodeURIComponent(gameId)}` : 'muheetgames://';
+      const downloadUrl = 'https://play.google.com/store/apps/details?id=com.muheetgames.app';
+
+      function formatDate(iso) {
+        if (!iso) return 'يُعلن لاحقاً';
+        try {
+          return new Intl.DateTimeFormat('ar-SA', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso));
+        } catch {
+          return iso.slice(0, 10);
+        }
+      }
+
+      fetch('./public/data/liveCache.json')
+        .catch(() => fetch('./data/liveCache.json'))
+        .then((r) => r.json())
+        .then((data) => {
+          const game = (data.games || []).find((g) => g.id === gameId) || (data.games || [])[0];
+          if (!game) throw new Error('not found');
+          document.title = `${game.title} — محيط الألعاب`;
+          const devs = (game.developers || []).join('، ') || 'غير مذكور';
+          const pubs = (game.publishers || []).join('، ') || 'غير مذكور';
+          const shotsHtml = (game.screenshots || [])
+            .map((s) => `<img src="${s}" alt="${game.title}" loading="lazy" />`)
+            .join('');
+          card.innerHTML = `
+            <img class="hero" src="${game.cover}" alt="${game.title}" />
+            <div class="body">
+              <div class="brand">محيط الألعاب • Muheet Games</div>
+              <h1 dir="ltr" style="text-align:right">${game.title}</h1>
+              <div class="chips">
+                <span class="chip">${game.genre}</span>
+                ${(game.platforms || []).map((p) => `<span class="chip">${p}</span>`).join('')}
+              </div>
+              <div class="grid">
+                <div><div class="lbl">موعد الإصدار</div><div class="val">${formatDate(game.releaseDate)}</div></div>
+                <div><div class="lbl">المطوّر</div><div class="val">${devs}</div></div>
+                <div><div class="lbl">الناشر</div><div class="val">${pubs}</div></div>
+                <div><div class="lbl">المنصات</div><div class="val">${(game.platforms || []).length}</div></div>
+              </div>
+              <p class="desc">${game.descriptionAr || ''}</p>
+              ${shotsHtml ? `<div class="shots">${shotsHtml}</div>` : ''}
+              <a class="btn" href="${deepLink}">افتح اللعبة داخل تطبيق محيط الألعاب</a>
+              <a class="btn-sub" href="${downloadUrl}" target="_blank" rel="noopener">ليس لديك التطبيق؟ حمّل محيط الألعاب</a>
+              <div class="muted">البيانات الرسمية عبر RAWG.io</div>
+            </div>`;
+        })
+        .catch(() => {
+          card.innerHTML = `
+            <div class="body">
+              <div class="brand">محيط الألعاب • Muheet Games</div>
+              <h1>تعذّر العثور على اللعبة</h1>
+              <p class="desc">يمكنك تصفح مواعيد صدور جميع ألعاب العالم داخل تطبيق محيط الألعاب.</p>
+              <a class="btn" href="${downloadUrl}" target="_blank" rel="noopener">تحميل التطبيق</a>
+            </div>`;
+        });
+    </script>
+  </body>
+</html>
