@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T11:38:08.558Z",
+  "updatedAt": "2026-12-30T05:27:43.362Z",
   "sources": {
     "ps5": 0,
     "psPlus": 2,
     "xboxCatalog": 631,
     "xboxComingSoon": 6,
     "xboxDeals": 7,
-    "epic": 1,
+    "epic": 0,
     "steamGames": 7,
     "steamSpecials": 4,
     "cheapShark": 5,
@@ -16,42 +16,20 @@
   "errors": [],
   "games": [
     {
-      "id": "steam-4179320",
-      "title": "Reflex Blitz",
-      "englishTitle": "Reflex Blitz",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/62acd0b91562843a75fa697c1ad372d767a8afaa/header.jpg?t=1797956274",
-      "genre": "مغامرة • ترفيه",
-      "studio": "Brutal Studio's",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "upcoming",
-      "delayed": false,
-      "platforms": [
-        "PC"
+      "id": "steam-3956290",
+      "title": "Toys for the FX Artist",
+      "englishTitle": "Toys for the FX Artist",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956290/4f403914954609c76214c9ff03e040fccfb270c3/header.jpg?t=1797435358",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956290/3b4e7494889344960a247afac849e431bd3a6987/ss_3b4e7494889344960a247afac849e431bd3a6987.600x338.jpg?t=1797435358",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956290/9bc8e4a5a246f9bb1cdac5eaedcaaffa90edeaae/ss_9bc8e4a5a246f9bb1cdac5eaedcaaffa90edeaae.600x338.jpg?t=1797435358",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956290/13f901fed1a4142500aa6b9b9d71d3da85e7a54f/ss_13f901fed1a4142500aa6b9b9d71d3da85e7a54f.600x338.jpg?t=1797435358",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956290/f55bebdf8dc2e6be70f2da191ae7330adb80b6b1/ss_f55bebdf8dc2e6be70f2da191ae7330adb80b6b1.600x338.jpg?t=1797435358",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956290/0427ff0e80cfb6eb0317bb92fa5226064b00796d/ss_0427ff0e80cfb6eb0317bb92fa5226064b00796d.600x338.jpg?t=1797435358",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956290/500e59c1db926495e1886af3149a9821f8ef81a5/ss_500e59c1db926495e1886af3149a9821f8ef81a5.600x338.jpg?t=1797435358"
       ],
-      "arabicStatus": "subtitled",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
-      "hype": 80,
-      "rating": null,
-      "priceUsd": 0,
-      "priceSar": null,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/4179320",
-      "summary": "لعبة مغامرة • ترفيه قادمة على PC (متاحة مجاناً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "Steam",
-        "مجانية"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5450050",
-      "title": "I Grew a Planet",
-      "englishTitle": "I Grew a Planet",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450050/43d7d3214f51ad28516592c249343df8d9f44b91/header.jpg?t=1798442322",
-      "genre": "أكشن • مغامرة",
-      "studio": "Asteroid Studio",
+      "genre": "التصميم والرسم التوضيحي • تحرير الصور",
+      "studio": "ADYFXLab",
       "releaseDate": "2026-12-29T17:00:00.000Z",
       "status": "upcoming",
       "delayed": false,
@@ -63,10 +41,47 @@
       "arabicSource": "بيانات Steam التلقائية",
       "hype": 80,
       "rating": null,
-      "priceUsd": 0,
+      "priceUsd": null,
       "priceSar": null,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5450050",
+      "storeUrl": "https://store.steampowered.com/app/3956290",
+      "summary": "لعبة التصميم والرسم التوضيحي • تحرير الصور قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5849150",
+      "title": "WayFinder",
+      "englishTitle": "WayFinder",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849150/407c4f97ad30b42bd8d2d6f74f548d38dc5d170f/header.jpg?t=1797567171",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849150/53ddfa1f57055c556ae283f39db46c191af3f421/ss_53ddfa1f57055c556ae283f39db46c191af3f421.600x338.jpg?t=1797567171",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849150/880165a489d32167217cd6950cb34261a9463465/ss_880165a489d32167217cd6950cb34261a9463465.600x338.jpg?t=1797567171",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849150/c74ad5d8b09537ccb6560eda2643a64396ea3ae9/ss_c74ad5d8b09537ccb6560eda2643a64396ea3ae9.600x338.jpg?t=1797567171",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849150/4e6ec0b62e134be2bd9ab26d0fa3ff1d3906886d/ss_4e6ec0b62e134be2bd9ab26d0fa3ff1d3906886d.600x338.jpg?t=1797567171",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849150/7b8144be4c5826afb38f67b538888b35e2c3e25c/ss_7b8144be4c5826afb38f67b538888b35e2c3e25c.600x338.jpg?t=1797567171",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849150/84ed8c7232844022d33b7980ab6fa8455e5cfd78/ss_84ed8c7232844022d33b7980ab6fa8455e5cfd78.600x338.jpg?t=1797567171"
+      ],
+      "genre": "أكشن • مغامرة",
+      "studio": "Pale Rider 5 Games",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "upcoming",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 80,
+      "rating": null,
+      "priceUsd": null,
+      "priceSar": null,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5849150",
       "summary": "لعبة أكشن • مغامرة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "Steam"
@@ -75,13 +90,21 @@
       "isLive": true
     },
     {
-      "id": "steam-5672510",
-      "title": "拆！就是这一张！Rip! That’s the One!",
-      "englishTitle": "拆！就是这一张！Rip! That’s the One!",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672510/117fbf843afc0f7a141a4e4dd0bb499748ae85e9/header.jpg?t=1798519378",
+      "id": "steam-5833590",
+      "title": "Viaduct",
+      "englishTitle": "Viaduct",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/d28dabcf0361ca5d51550e0d907b3e1144eaab90/header.jpg?t=1797722169",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/bc71edec5817fe1ca529c455c49438f78d70b4b2/ss_bc71edec5817fe1ca529c455c49438f78d70b4b2.600x338.jpg?t=1797722169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/c9f44ea92dacb14ff457eb40ae52fe72fa931c9e/ss_c9f44ea92dacb14ff457eb40ae52fe72fa931c9e.600x338.jpg?t=1797722169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/a088df7208407903bf47d49a4c29a4e7b91826d2/ss_a088df7208407903bf47d49a4c29a4e7b91826d2.600x338.jpg?t=1797722169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/3dc4cd227e0c186d2300ee8132c75b2b5a90a68e/ss_3dc4cd227e0c186d2300ee8132c75b2b5a90a68e.600x338.jpg?t=1797722169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/21313324ba81df3f72044d318dac38fb358442bf/ss_21313324ba81df3f72044d318dac38fb358442bf.600x338.jpg?t=1797722169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/b576c355b25133e75b0204f1372254da6a12420a/ss_b576c355b25133e75b0204f1372254da6a12420a.600x338.jpg?t=1797722169"
+      ],
       "genre": "ترفيه • مستقلة",
-      "studio": "0326Game",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "studio": "Serhat Arslan",
+      "releaseDate": "2026-12-30T17:00:00.000Z",
       "status": "upcoming",
       "delayed": false,
       "platforms": [
@@ -92,10 +115,10 @@
       "arabicSource": "بيانات Steam التلقائية",
       "hype": 80,
       "rating": null,
-      "priceUsd": 0,
+      "priceUsd": null,
       "priceSar": null,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5672510",
+      "storeUrl": "https://store.steampowered.com/app/5833590",
       "summary": "لعبة ترفيه • مستقلة قادمة على PC عبر Steam السعودية ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "Steam"
@@ -131,7 +154,15 @@
       ],
       "featured": false,
       "isLive": true,
-      "xboxBadge": "قادمة لـ Game Pass"
+      "xboxBadge": "قادمة لـ Game Pass",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/9273afc1ee6845814d91c0ae5d5d6a395818da37/ss_9273afc1ee6845814d91c0ae5d5d6a395818da37.600x338.jpg?t=1797452818",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/479ee77b88dc661aa1bee08dad33aa1a10618254/ss_479ee77b88dc661aa1bee08dad33aa1a10618254.600x338.jpg?t=1797452818",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/92438df3b039548077090512cfd25f69d4f3e8cb/ss_92438df3b039548077090512cfd25f69d4f3e8cb.600x338.jpg?t=1797452818",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/488bb83532980e48e6d89f4a5fbf76e5db77cca8/ss_488bb83532980e48e6d89f4a5fbf76e5db77cca8.600x338.jpg?t=1797452818",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/6b73c7956f258519dece7a18378afa21b17bf070/ss_6b73c7956f258519dece7a18378afa21b17bf070.600x338.jpg?t=1797452818",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/b194c30bf40c6022d1c961951fdaa8e30ddbf7dc/ss_b194c30bf40c6022d1c961951fdaa8e30ddbf7dc.600x338.jpg?t=1797452818"
+      ]
     },
     {
       "id": "xbox-9N5NPMGBPCCR",
@@ -161,13 +192,27 @@
       ],
       "featured": false,
       "isLive": true,
-      "xboxBadge": "قادمة لـ Game Pass"
+      "xboxBadge": "قادمة لـ Game Pass",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191030/4d54c5c7751bef7b3ab46f33de22d0e7c07ae1dc/ss_4d54c5c7751bef7b3ab46f33de22d0e7c07ae1dc.600x338.jpg?t=1795318241",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191030/7b9b57780bd0d33c82ff9694c9bc547b112fb30a/ss_7b9b57780bd0d33c82ff9694c9bc547b112fb30a.600x338.jpg?t=1795318241",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191030/45b42f6e355904e3eb3a03acc659809044c7668d/ss_45b42f6e355904e3eb3a03acc659809044c7668d.600x338.jpg?t=1795318241",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191030/16514d446db919bb6c64843e58a87bdc612be08b/ss_16514d446db919bb6c64843e58a87bdc612be08b.600x338.jpg?t=1795318241",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191030/75d611090ec962ecbe596ad48ec092f068400b4c/ss_75d611090ec962ecbe596ad48ec092f068400b4c.600x338.jpg?t=1795318241"
+      ]
     },
     {
       "id": "rawg-994083",
       "title": "ananta",
       "englishTitle": "ananta",
       "cover": "https://media.rawg.io/media/screenshots/21f/21ffdb58671720697c5e7382b021755b.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/740/74058dd6785c148cc8490b25939661cf.jpg",
+        "https://media.rawg.io/media/screenshots/b36/b368a66bf001bd17d87353477426a5a4.jpg",
+        "https://media.rawg.io/media/screenshots/1f3/1f3e9d27a0213d9357b9fc9081e19dc7.jpg",
+        "https://media.rawg.io/media/screenshots/173/173e279a1d8c57a3873a6dfc2cb1f701.jpg",
+        "https://media.rawg.io/media/screenshots/237/2374991f6b265b59e3054aebaac46a7e.jpg"
+      ],
       "genre": "أكشن",
       "studio": "RAWG",
       "releaseDate": "2027-01-15T00:00:00.000Z",
@@ -175,7 +220,9 @@
       "delayed": false,
       "platforms": [
         "PC",
-        "PS5"
+        "PS5",
+        "iOS",
+        "Android"
       ],
       "arabicStatus": "subtitled",
       "arabicVotes": 0,
@@ -186,7 +233,7 @@
       "priceSar": 0,
       "storeLabel": "Steam السعودية / المتاجر",
       "storeUrl": "https://rawg.io/games/ananta",
-      "summary": "لعبة أكشن قادمة على PC و PS5 (متاحة مجاناً عبر Steam السعودية / المتاجر) وتدعم اللغة العربية (ترجمة/واجهة).",
+      "summary": "لعبة أكشن قادمة على PC و PS5 و iOS و Android (متاحة مجاناً عبر Steam السعودية / المتاجر) وتدعم اللغة العربية (ترجمة/واجهة).",
       "tags": [
         "إصدار قادم",
         "RAWG"
@@ -199,6 +246,13 @@
       "title": "Stranger Than Heaven",
       "englishTitle": "Stranger Than Heaven",
       "cover": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/55e/55ea3acc81e2c46aa2ce6ab12bfaf1b0.jpg",
+        "https://media.rawg.io/media/screenshots/56f/56ff7ab99fd56381c1ea7e16930ac888.jpg",
+        "https://media.rawg.io/media/screenshots/44b/44b93905cf0c5ef7478f2f62235fb099.jpg",
+        "https://media.rawg.io/media/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
+        "https://media.rawg.io/media/screenshots/f1b/f1b45a6f3a0b4d88432c246f47bfa50f.jpg"
+      ],
       "genre": "إندي • مغامرة",
       "studio": "RAWG",
       "releaseDate": "2027-01-15T00:00:00.000Z",
@@ -232,6 +286,11 @@
       "title": "Titan Quest 2",
       "englishTitle": "Titan Quest 2",
       "cover": "https://media.rawg.io/media/games/233/233b58ed99520a1e0b19109f7263f011.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/0e6/0e62ae82b8bb9524154c9ef967b20262.jpg",
+        "https://media.rawg.io/media/screenshots/d07/d07f6c9fcc50635dfa184f74acc3722e.jpg",
+        "https://media.rawg.io/media/screenshots/4f2/4f2f8d17f18f6ab9227bf055d222b7fc.jpg"
+      ],
       "genre": "أكشن • تقمص أدوار",
       "studio": "RAWG",
       "releaseDate": "2027-01-19T00:00:00.000Z",
@@ -264,6 +323,9 @@
       "title": "Until Dawn 2",
       "englishTitle": "Until Dawn 2",
       "cover": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/984/9844663f1c966cecc686b9cd2b4df10d.jpg"
+      ],
       "genre": "مغامرة",
       "studio": "RAWG",
       "releaseDate": "2027-01-28T00:00:00.000Z",
@@ -317,7 +379,15 @@
       ],
       "featured": false,
       "isLive": true,
-      "xboxBadge": "قادمة لـ Game Pass"
+      "xboxBadge": "قادمة لـ Game Pass",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853440/24a0885266c62f8796e3d7f26e6d79decd501792/ss_24a0885266c62f8796e3d7f26e6d79decd501792.600x338.jpg?t=1796989453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853440/199ef24cdcbd2aa4442c35ef52e70a892750b8ef/ss_199ef24cdcbd2aa4442c35ef52e70a892750b8ef.600x338.jpg?t=1796989453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853440/163e1638cc29d0ce2b37b9bbc0c36ac8fe325ce6/ss_163e1638cc29d0ce2b37b9bbc0c36ac8fe325ce6.600x338.jpg?t=1796989453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853440/015241dc1eb8b836f3b6e9a5207ef23256b572e7/ss_015241dc1eb8b836f3b6e9a5207ef23256b572e7.600x338.jpg?t=1796989453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853440/509bca5f24aaa70cd4d7ef7e6e33b0fd1ff050c2/ss_509bca5f24aaa70cd4d7ef7e6e33b0fd1ff050c2.600x338.jpg?t=1796989453",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853440/fd6c445e7b76a024c58466ce50e8ab4ff257e10e/ss_fd6c445e7b76a024c58466ce50e8ab4ff257e10e.600x338.jpg?t=1796989453"
+      ]
     },
     {
       "id": "xbox-9P54Q8W3TF4W",
@@ -347,13 +417,24 @@
       ],
       "featured": false,
       "isLive": true,
-      "xboxBadge": "قادمة لـ Game Pass"
+      "xboxBadge": "قادمة لـ Game Pass",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/ca1a6bde9054ef78cd5c557dcf011d77cfbf6411/ss_ca1a6bde9054ef78cd5c557dcf011d77cfbf6411.600x338.jpg?t=1795105957",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/4457ef2d9f3f0a2cd5d0e070a394e4c40f250552/ss_4457ef2d9f3f0a2cd5d0e070a394e4c40f250552.600x338.jpg?t=1795105957",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/969bfcd47d099a264e9335a8cc3388745648c7f6/ss_969bfcd47d099a264e9335a8cc3388745648c7f6.600x338.jpg?t=1795105957",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/2be9ba4f12ded1b755b5229fc60aeb0421309d67/ss_2be9ba4f12ded1b755b5229fc60aeb0421309d67.600x338.jpg?t=1795105957",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/30d1884c7af93c77f53a0bc10ef72bda463ff58d/ss_30d1884c7af93c77f53a0bc10ef72bda463ff58d.600x338.jpg?t=1795105957",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/5657972ccbae57bdd5e68211452c686cda8210ac/ss_5657972ccbae57bdd5e68211452c686cda8210ac.600x338.jpg?t=1795105957"
+      ]
     },
     {
       "id": "rawg-1017176",
       "title": "Metro 2039",
       "englishTitle": "Metro 2039",
       "cover": "https://media.rawg.io/media/games/4a5/4a5865eca8376e08a8e31ce278b5248f.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/ab1/ab1ae298a818be904320eb347aa5b93f.jpg"
+      ],
       "genre": "تصويب",
       "studio": "RAWG",
       "releaseDate": "2027-02-04T00:00:00.000Z",
@@ -386,6 +467,12 @@
       "title": "Tomb Raider: Legacy of Atlantis",
       "englishTitle": "Tomb Raider: Legacy of Atlantis",
       "cover": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/170/170814188bccbba7f01e9ceb2a4851ef.jpg",
+        "https://media.rawg.io/media/screenshots/592/592ec8a5c2a2d631782a0272453a1563.jpg",
+        "https://media.rawg.io/media/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
+        "https://media.rawg.io/media/screenshots/325/325fad0830b1f6ee130bde43bc44ccbf.jpg"
+      ],
       "genre": "أكشن",
       "studio": "RAWG",
       "releaseDate": "2027-02-12T00:00:00.000Z",
@@ -418,6 +505,14 @@
       "title": "Persona 4 Revival",
       "englishTitle": "Persona 4 Revival",
       "cover": "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.600x338.jpg?t=1797468185",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/b1067b2b3050db914ec8ec3d83fd6287edbe912c/ss_b1067b2b3050db914ec8ec3d83fd6287edbe912c.600x338.jpg?t=1797468185",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8a7ca2c4bcee42c742d4435d43bb965dea1a3b33/ss_8a7ca2c4bcee42c742d4435d43bb965dea1a3b33.600x338.jpg?t=1797468185",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/7b521c7e2ac7b823b1295d6af8c238553811218a/ss_7b521c7e2ac7b823b1295d6af8c238553811218a.600x338.jpg?t=1797468185",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2/ss_ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2.600x338.jpg?t=1797468185",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/873c7deb977bbeb4c561ea7a638820602ac7852a/ss_873c7deb977bbeb4c561ea7a638820602ac7852a.600x338.jpg?t=1797468185"
+      ],
       "genre": "تقمص أدوار",
       "studio": "RAWG",
       "releaseDate": "2027-02-18T00:00:00.000Z",
@@ -451,6 +546,14 @@
       "title": "Fable",
       "englishTitle": "Fable",
       "cover": "https://media.rawg.io/media/games/e06/e06a04ece5555c8c15a7c68e22649f0c.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/1cb/1cb8c4bbf2eddbeee787ba0ff1721aca.jpg",
+        "https://media.rawg.io/media/screenshots/750/750a8797af6cb6bc15b51a2be46cc085.jpg",
+        "https://media.rawg.io/media/screenshots/8f4/8f4f5dc506820462698f63c80ddb8752.jpg",
+        "https://media.rawg.io/media/screenshots/504/504b50fbb2d4f4d79b2b26f7d4d693eb.jpg",
+        "https://media.rawg.io/media/screenshots/c3f/c3f7a6bb043a897bc7039b03776db16c.jpg",
+        "https://media.rawg.io/media/screenshots/f91/f91b1a2e762b183bf540adddb631bf46.jpg"
+      ],
       "genre": "أكشن • تقمص أدوار",
       "studio": "RAWG",
       "releaseDate": "2027-02-23T00:00:00.000Z",
@@ -483,6 +586,13 @@
       "title": "Trine 6: Together in Time",
       "englishTitle": "Trine 6: Together in Time",
       "cover": "https://media.rawg.io/media/screenshots/a1f/a1f4f1730429302fa1a4c674737b1644.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/4fd/4fd6dcea4ee5c92f108db4a2053a2380.jpg",
+        "https://media.rawg.io/media/screenshots/5e4/5e4f736db55e74192006a55325b7ef9e.jpg",
+        "https://media.rawg.io/media/screenshots/5b9/5b900a4a5990d3346cfa10556a78ed8b.jpg",
+        "https://media.rawg.io/media/screenshots/346/346b0a8f0acfe1c3912af5224c84a72f.jpg",
+        "https://media.rawg.io/media/screenshots/5b0/5b0f30b07951ffc06f224f61b6afce33.jpg"
+      ],
       "genre": "مغامرة",
       "studio": "RAWG",
       "releaseDate": "2027-03-04T00:00:00.000Z",
@@ -516,6 +626,10 @@
       "title": "Clutch (2027)",
       "englishTitle": "Clutch (2027)",
       "cover": "https://media.rawg.io/media/screenshots/ec8/ec89db4b4184dc1850b265b324faf4bf.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/b52/b5284270dca4d4882a9141e0271f04d7.jpg",
+        "https://media.rawg.io/media/screenshots/ee8/ee87ad140dfb1452a26e8b5c428bdca5.jpg"
+      ],
       "genre": "سباقات",
       "studio": "RAWG",
       "releaseDate": "2027-03-08T00:00:00.000Z",
@@ -548,6 +662,13 @@
       "title": "The Expanse: Osiris Reborn",
       "englishTitle": "The Expanse: Osiris Reborn",
       "cover": "https://media.rawg.io/media/screenshots/06f/06f914c132e93076fb6b4919b83357a0.jpg",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/24f/24f9d4901b865728dffe99442d4bc025.jpg",
+        "https://media.rawg.io/media/screenshots/72a/72ad0f2c4e6907ca7c6fa7dc0d0c2921.jpg",
+        "https://media.rawg.io/media/screenshots/1db/1dbcf1e6bffb3a2c11316f0628024560.jpg",
+        "https://media.rawg.io/media/screenshots/4af/4af09b36726b4eac2266691295a3b80f.jpg",
+        "https://media.rawg.io/media/screenshots/a84/a846a0908771199f8926f5d5348d7472.jpg"
+      ],
       "genre": "أكشن • تقمص أدوار",
       "studio": "RAWG",
       "releaseDate": "2027-03-27T00:00:00.000Z",
@@ -576,12 +697,20 @@
       "isLive": true
     },
     {
-      "id": "steam-5792500",
-      "title": "Escalation: Storm the Fort",
-      "englishTitle": "Escalation: Storm the Fort",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792500/4e180ae3c8f2620f30ebd467812a43e4b44124e1/header.jpg?t=1798538266",
+      "id": "steam-5494700",
+      "title": "Sanity Shooter",
+      "englishTitle": "Sanity Shooter",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494700/85adcaebde9702e04d314d64b5726cbee4351e1a/header.jpg?t=1798605066",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494700/350601e2eda7cd0be529b6972537eb397d9a05a3/ss_350601e2eda7cd0be529b6972537eb397d9a05a3.600x338.jpg?t=1798605066",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494700/7fe59bb6e70b7f765ecc22d90fdf24d615ab09a4/ss_7fe59bb6e70b7f765ecc22d90fdf24d615ab09a4.600x338.jpg?t=1798605066",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494700/aa90b2aa9f121d94b3ca0ce292951fb78c3a3c03/ss_aa90b2aa9f121d94b3ca0ce292951fb78c3a3c03.600x338.jpg?t=1798605066",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494700/9f58dd7be5c1ff47b92b755cf5ce2a019c8f8a9e/ss_9f58dd7be5c1ff47b92b755cf5ce2a019c8f8a9e.600x338.jpg?t=1798605066",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494700/72dc9de3214feb0e71f16b4e891d41d868840f15/ss_72dc9de3214feb0e71f16b4e891d41d868840f15.600x338.jpg?t=1798605066",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494700/9799eea8c16e9cd58047beba6177a65b882720b2/ss_9799eea8c16e9cd58047beba6177a65b882720b2.600x338.jpg?t=1798605066"
+      ],
       "genre": "أكشن • مستقلة",
-      "studio": "Escalation",
+      "studio": "Sawie Noowie",
       "releaseDate": "2026-12-29T17:00:00.000Z",
       "status": "released",
       "delayed": false,
@@ -593,11 +722,11 @@
       "arabicSource": "بيانات Steam التلقائية",
       "hype": 82,
       "rating": null,
-      "priceUsd": 5.27,
-      "priceSar": 19.75,
+      "priceUsd": 7.36,
+      "priceSar": 27.61,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5792500",
-      "summary": "لعبة أكشن • مستقلة متوفرة على PC (بسعر 19.75 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "storeUrl": "https://store.steampowered.com/app/5494700",
+      "summary": "لعبة أكشن • مستقلة متوفرة على PC (بسعر 27.61 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "جديدة",
         "Steam"
@@ -606,12 +735,97 @@
       "isLive": true
     },
     {
-      "id": "steam-5810010",
-      "title": "CIRCLE",
-      "englishTitle": "CIRCLE",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810010/605c96e647d42eb62198b165169c8eaf10b074a3/header.jpg?t=1798536078",
+      "id": "steam-3134190",
+      "title": "Way Out",
+      "englishTitle": "Way Out",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/da65c867e880d7052c85c3654a507ff3d346b700/header.jpg?t=1798604746",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/0af2220a7522e0f05e4bd7d1a18b4375d86bccf5/ss_0af2220a7522e0f05e4bd7d1a18b4375d86bccf5.600x338.jpg?t=1798604746",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/729cf747646fd603d9b84fde997fa6ea47081ed6/ss_729cf747646fd603d9b84fde997fa6ea47081ed6.600x338.jpg?t=1798604746",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/4ef11132f53fe15b668b02fd3d9af391937a7d16/ss_4ef11132f53fe15b668b02fd3d9af391937a7d16.600x338.jpg?t=1798604746",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/db4f9df15d3fb569370a13bcc42a8ee3c5b06e21/ss_db4f9df15d3fb569370a13bcc42a8ee3c5b06e21.600x338.jpg?t=1798604746",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/c620d4a2f2a351aebab77b13cb935715546f87d9/ss_c620d4a2f2a351aebab77b13cb935715546f87d9.600x338.jpg?t=1798604746",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/bba4d4e7ee96ba62320ec2d801f85df3d32ca270/ss_bba4d4e7ee96ba62320ec2d801f85df3d32ca270.600x338.jpg?t=1798604746"
+      ],
+      "genre": "أكشن • مغامرة",
+      "studio": "TenDuck Games",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 1.28,
+      "priceSar": 4.79,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/3134190",
+      "summary": "لعبة أكشن • مغامرة متوفرة على PC (بسعر 4.79 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-5817250",
+      "title": "Aidacra",
+      "englishTitle": "Aidacra",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/e2cf4be4a6c96827bfdc935b11392435ef631287/header.jpg?t=1798602530",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/4a333af939a67e747d7e689f875f336eacf2d2ec/ss_4a333af939a67e747d7e689f875f336eacf2d2ec.600x338.jpg?t=1798602530",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/0759e8caf8dad4b3eae1d1fcc9e2a16776635f94/ss_0759e8caf8dad4b3eae1d1fcc9e2a16776635f94.600x338.jpg?t=1798602530",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/bc389308dfa87a376da8cad55f468658a5e8c817/ss_bc389308dfa87a376da8cad55f468658a5e8c817.600x338.jpg?t=1798602530",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/8eee2f1a82ca137a1f9ab7106fc557d20eb0a384/ss_8eee2f1a82ca137a1f9ab7106fc557d20eb0a384.600x338.jpg?t=1798602530",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/0ee616f997292e1562724c4b20e5f95a69e4725e/ss_0ee616f997292e1562724c4b20e5f95a69e4725e.600x338.jpg?t=1798602530",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/9a030d561a26d53bb85fe8d4ee1aace38f69acd8/ss_9a030d561a26d53bb85fe8d4ee1aace38f69acd8.600x338.jpg?t=1798602530"
+      ],
+      "genre": "ألعاب مجانية",
+      "studio": "Wearablock",
+      "releaseDate": "2026-12-29T17:00:00.000Z",
+      "status": "released",
+      "delayed": false,
+      "platforms": [
+        "PC"
+      ],
+      "arabicStatus": "none",
+      "arabicVotes": 0,
+      "arabicSource": "بيانات Steam التلقائية",
+      "hype": 82,
+      "rating": null,
+      "priceUsd": 0,
+      "priceSar": 0,
+      "storeLabel": "Steam السعودية",
+      "storeUrl": "https://store.steampowered.com/app/5817250",
+      "summary": "لعبة ألعاب مجانية متوفرة على PC (متاحة مجاناً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "tags": [
+        "جديدة",
+        "Steam",
+        "مجانية"
+      ],
+      "featured": false,
+      "isLive": true
+    },
+    {
+      "id": "steam-4334780",
+      "title": "Hakuroku Game Collection",
+      "englishTitle": "Hakuroku Game Collection",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334780/3ab20c418f96fd2818f8d9ea4ab4f2ffd010e99a/header.jpg?t=1798600047",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334780/d43cf9eae346a14bb7d354f6506360b653a41d20/ss_d43cf9eae346a14bb7d354f6506360b653a41d20.600x338.jpg?t=1798600047",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334780/b2835b7ed727dd60caac4268f2fe725ca56a5a2e/ss_b2835b7ed727dd60caac4268f2fe725ca56a5a2e.600x338.jpg?t=1798600047",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334780/e416969300c24a7bdca9f17ca73de9c3d4b01284/ss_e416969300c24a7bdca9f17ca73de9c3d4b01284.600x338.jpg?t=1798600047",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334780/66e0b2bd1dbecefbae57d7d4a5540962d67cabae/ss_66e0b2bd1dbecefbae57d7d4a5540962d67cabae.600x338.jpg?t=1798600047",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334780/5e829c37c07687bda6a5bb37fe2ea72307ac81f6/ss_5e829c37c07687bda6a5bb37fe2ea72307ac81f6.600x338.jpg?t=1798600047",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334780/c5098455f34229d2b6c489a2c9b8cc9aa25f511e/ss_c5098455f34229d2b6c489a2c9b8cc9aa25f511e.600x338.jpg?t=1798600047"
+      ],
       "genre": "ترفيه • مستقلة",
-      "studio": "REN",
+      "studio": "Shintaro Hirai",
       "releaseDate": "2026-12-29T17:00:00.000Z",
       "status": "released",
       "delayed": false,
@@ -623,71 +837,11 @@
       "arabicSource": "بيانات Steam التلقائية",
       "hype": 82,
       "rating": null,
-      "priceUsd": 0.72,
-      "priceSar": 2.69,
+      "priceUsd": 10.56,
+      "priceSar": 39.59,
       "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5810010",
-      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 2.69 ر.س تقريباً عبر Steam السعودية) وتدعم اللغة العربية (ترجمة/واجهة).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5464180",
-      "title": "Night Study: Korean Ghost Stories",
-      "englishTitle": "Night Study: Korean Ghost Stories",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464180/ee803800f66c840935784568ca67318a7870a833/header.jpg?t=1798535264",
-      "genre": "مغامرة • مستقلة",
-      "studio": "K-magpie",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "none",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 4.87,
-      "priceSar": 18.26,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5464180",
-      "summary": "لعبة مغامرة • مستقلة متوفرة على PC (بسعر 18.26 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
-      "tags": [
-        "جديدة",
-        "Steam"
-      ],
-      "featured": false,
-      "isLive": true
-    },
-    {
-      "id": "steam-5707940",
-      "title": "HOMELEY",
-      "englishTitle": "HOMELEY",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707940/58511846f8070e46e144cfd533ec25725f3ae2ea/header.jpg?t=1798534407",
-      "genre": "ترفيه • مستقلة",
-      "studio": "SIENTURE",
-      "releaseDate": "2026-12-29T17:00:00.000Z",
-      "status": "released",
-      "delayed": false,
-      "platforms": [
-        "PC"
-      ],
-      "arabicStatus": "subtitled",
-      "arabicVotes": 0,
-      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
-      "hype": 82,
-      "rating": null,
-      "priceUsd": 5.76,
-      "priceSar": 21.59,
-      "storeLabel": "Steam السعودية",
-      "storeUrl": "https://store.steampowered.com/app/5707940",
-      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 21.59 ر.س تقريباً عبر Steam السعودية) وتدعم اللغة العربية (ترجمة/واجهة).",
+      "storeUrl": "https://store.steampowered.com/app/4334780",
+      "summary": "لعبة ترفيه • مستقلة متوفرة على PC (بسعر 39.59 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "tags": [
         "جديدة",
         "Steam"
@@ -914,24 +1068,6 @@
       "source": "Xbox Game Pass Live"
     },
     {
-      "id": "epic-a531d855e14041518358f2d1f743adde",
-      "gameId": null,
-      "title": "Alien: Isolation",
-      "cover": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-      "platform": "PC",
-      "store": "Epic Games",
-      "badge": "مجانية الآن على Epic",
-      "type": "free",
-      "oldPriceUsd": 29.99,
-      "newPriceUsd": 0,
-      "discountPercent": 100,
-      "expiresAt": "2026-12-29T16:00:00.000Z",
-      "expiresInDays": 1,
-      "arabicStatus": "unconfirmed",
-      "storeUrl": "https://store.epicgames.com/ar/p/alien-isolation",
-      "source": "Epic Games Live"
-    },
-    {
       "id": "steam-sa-1086940",
       "steamAppId": "1086940",
       "gameId": null,
@@ -947,7 +1083,7 @@
       "newPriceSar": 148.85,
       "discountPercent": 35,
       "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 7,
+      "expiresInDays": 6,
       "metacritic": 96,
       "summary": "لعبة مغامرة • تقمص الأدوار متوفرة على PC (بسعر 148.85 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
       "genre": "مغامرة • تقمص الأدوار",
@@ -973,7 +1109,7 @@
       "newPriceSar": 161.85,
       "discountPercent": 35,
       "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 7,
+      "expiresInDays": 6,
       "metacritic": 94,
       "summary": "لعبة تقمص الأدوار الخيالية والأكشن الجديدة. ارتقِ بتشوهاتك ودع النعيم يرشدك إلى قوة طوق إلدن الخطيرة وأصبح سيد إلدن في الأراضي الوسطى.",
       "genre": "أكشن • تقمص الأدوار",
@@ -984,55 +1120,55 @@
       "source": "Steam SA Live"
     },
     {
-      "id": "steam-sa-3240220",
-      "steamAppId": "3240220",
+      "id": "steam-sa-1174180",
+      "steamAppId": "1174180",
       "gameId": null,
-      "title": "Grand Theft Auto V Enhanced",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "title": "Red Dead Redemption 2",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "platform": "PC",
       "store": "Steam السعودية",
-      "badge": "خصم 50%",
+      "badge": "خصم 75%",
       "type": "discount",
-      "oldPriceUsd": 30.13,
-      "newPriceUsd": 15.07,
-      "oldPriceSar": 113,
-      "newPriceSar": 56.5,
-      "discountPercent": 50,
+      "oldPriceUsd": 61.07,
+      "newPriceUsd": 15.27,
+      "oldPriceSar": 229,
+      "newPriceSar": 57.25,
+      "discountPercent": 75,
       "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 7,
-      "metacritic": null,
-      "summary": "لعبة أكشن • مغامرة متوفرة على PC (بسعر 56.5 ر.س تقريباً عبر Steam السعودية) ولا تدعم اللغة العربية حالياً (وفق بيانات المتجر).",
+      "expiresInDays": 6,
+      "metacritic": 93,
+      "summary": "تم الآن تحسين Red Dead Redemption 2، اللعبة الملحمية ذات العالم المفتوح من Rockstar Games والتي حصلت على أعلى تقييم من جيل وحدات التحكم، لإصدار الكمبيوتر الشخصي مع محتوى \"وضع قصة\" جديد وترقيات مرئية والمزيد من الأمور الأخرى.",
       "genre": "أكشن • مغامرة",
-      "studio": "Rockstar North",
+      "studio": "Rockstar Games",
       "arabicStatus": "none",
       "arabicSource": "بيانات Steam التلقائية",
-      "storeUrl": "https://store.steampowered.com/app/3240220",
+      "storeUrl": "https://store.steampowered.com/app/1174180",
       "source": "Steam SA Live"
     },
     {
-      "id": "steam-sa-1426210",
-      "steamAppId": "1426210",
+      "id": "steam-sa-2406770",
+      "steamAppId": "2406770",
       "gameId": null,
-      "title": "It Takes Two",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
+      "title": "Bodycam",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "platform": "PC",
       "store": "Steam السعودية",
-      "badge": "خصم 80%",
+      "badge": "خصم 25%",
       "type": "discount",
-      "oldPriceUsd": 39.73,
-      "newPriceUsd": 7.95,
-      "oldPriceSar": 149,
-      "newPriceSar": 29.8,
-      "discountPercent": 80,
+      "oldPriceUsd": 19.19,
+      "newPriceUsd": 14.39,
+      "oldPriceSar": 71.95,
+      "newPriceSar": 53.96,
+      "discountPercent": 25,
       "expiresAt": "2027-01-04T18:00:00.000Z",
-      "expiresInDays": 7,
-      "metacritic": 89,
-      "summary": "انطلق في لعبة It Takes Two. قم بدعوة صديق للانضمام بالمجان باستخدام Friend’s Pass* وانطلقا معًا عبر مجموعة كبيرة من تحديات أسلوب اللعب المرح والثوري.",
-      "genre": "أكشن • مغامرة",
-      "studio": "Hazelight Studios",
-      "arabicStatus": "none",
-      "arabicSource": "بيانات Steam التلقائية",
-      "storeUrl": "https://store.steampowered.com/app/1426210",
+      "expiresInDays": 6,
+      "metacritic": null,
+      "summary": "لعبة أكشن • مستقلة متوفرة على PC (بسعر 53.96 ر.س تقريباً عبر Steam السعودية) وتدعم اللغة العربية (ترجمة/واجهة).",
+      "genre": "أكشن • مستقلة",
+      "studio": "Reissad",
+      "arabicStatus": "subtitled",
+      "arabicSource": "بيانات Steam التلقائية (ترجمة/واجهة)",
+      "storeUrl": "https://store.steampowered.com/app/2406770",
       "source": "Steam SA Live"
     },
     {
@@ -1099,6 +1235,27 @@
       "arabicSource": "بيانات Steam التلقائية"
     },
     {
+      "id": "cs-EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D",
+      "steamAppId": "1458300",
+      "gameId": null,
+      "title": "The Gap",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458300/6feafb391af1d2fddf07a52e83b92452f0134d23/header.jpg?t=1768413923",
+      "platform": "PC",
+      "store": "Steam",
+      "badge": "خصم 80%",
+      "type": "discount",
+      "oldPriceUsd": 19.99,
+      "newPriceUsd": 3.99,
+      "discountPercent": 80,
+      "expiresAt": null,
+      "expiresInDays": null,
+      "metacritic": 80,
+      "arabicStatus": "none",
+      "storeUrl": "https://store.steampowered.com/app/1458300",
+      "source": "CheapShark + Steam",
+      "arabicSource": "بيانات Steam التلقائية"
+    },
+    {
       "id": "cs-G%2BXAA0GGjaN4wXzRSpEpKtspbGp%2Bz3TJoNnhJI72Bug%3D",
       "steamAppId": "70",
       "gameId": null,
@@ -1116,27 +1273,6 @@
       "metacritic": 96,
       "arabicStatus": "none",
       "storeUrl": "https://store.steampowered.com/app/70",
-      "source": "CheapShark + Steam",
-      "arabicSource": "بيانات Steam التلقائية"
-    },
-    {
-      "id": "cs-SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D",
-      "steamAppId": "1336490",
-      "gameId": null,
-      "title": "Against the Storm",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/4df5edc84dea5dae1269f3f95c2bd2cf22333af6/header.jpg?t=1797516394",
-      "platform": "PC",
-      "store": "Steam",
-      "badge": "تحفة 91",
-      "type": "discount",
-      "oldPriceUsd": 29.99,
-      "newPriceUsd": 2.99,
-      "discountPercent": 90,
-      "expiresAt": null,
-      "expiresInDays": null,
-      "metacritic": 91,
-      "arabicStatus": "none",
-      "storeUrl": "https://store.steampowered.com/app/1336490",
       "source": "CheapShark + Steam",
       "arabicSource": "بيانات Steam التلقائية"
     }

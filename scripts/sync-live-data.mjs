@@ -563,17 +563,22 @@ async function lookupArabicOnSteamByTitle(title = '') {
     const details = await fetchSteamDetails(exact.id);
     if (!details) return null;
     const ar = detectArabicFromSteam(details.supported_languages);
+    // Only treat as free when store EXPLICITLY marks is_free === true!
     const priceSar = details?.price_overview?.final != null
       ? Number((details.price_overview.final / 100).toFixed(2))
-      : details?.is_free
+      : details?.is_free === true
         ? 0
         : null;
-    // Also return exact Steam release date when confirmed (helps fill unconfirmed Game Pass dates!)
+    // Also return exact Steam release date when confirmed & up to 6 real screenshots
     const realSteamDate = details?.release_date?.date
       ? parseSteamDate(details.release_date, null)
       : null;
-    if (ar.status === 'unconfirmed' && priceSar == null && !realSteamDate) return null;
-    return { ...ar, priceSar, realReleaseDate: realSteamDate };
+    const screenshots = (details?.screenshots || [])
+      .slice(0, 6)
+      .map((s) => s.path_thumbnail || s.path_full)
+      .filter(Boolean);
+    if (ar.status === 'unconfirmed' && priceSar == null && !realSteamDate && !screenshots.length) return null;
+    return { ...ar, priceSar, realReleaseDate: realSteamDate, screenshots };
   } catch {
     return null;
   }
@@ -654,12 +659,20 @@ async function fetchSteamSpecialsAndGames() {
     const ar = detectArabicFromSteam(details?.supported_languages);
     const rawDesc = stripHtml(details?.short_description || '');
     const arGenre = (details?.genres || []).map((g) => g.description).slice(0, 2).join(' • ') || 'ألعاب PC';
+    const priceSar = item.final_price != null && item.final_price > 0
+      ? Number((item.final_price / 100).toFixed(2))
+      : details?.is_free === true
+        ? 0
+        : null;
+    const priceUsd = priceSar != null ? Number((priceSar / 3.75).toFixed(2)) : null;
     const platforms = ['PC'];
+    const screenshots = (details?.screenshots || []).slice(0, 6).map((s) => s.path_thumbnail || s.path_full).filter(Boolean);
     games.push({
       id: `steam-${item.id}`,
       title: details?.name || item.name,
       englishTitle: item.name,
       cover: details?.header_image || item.large_capsule_image || item.header_image,
+      screenshots,
       genre: arGenre,
       studio: details?.developers?.[0] || 'Steam',
       releaseDate: parseSteamDate(details?.release_date, 5),
@@ -671,8 +684,8 @@ async function fetchSteamSpecialsAndGames() {
       arabicSource: ar.source,
       hype: 80,
       rating: details?.metacritic?.score || null,
-      priceUsd: 0,
-      priceSar: null,
+      priceUsd,
+      priceSar,
       storeLabel: 'Steam السعودية',
       storeUrl: `https://store.steampowered.com/app/${item.id}`,
       summary: hasArabicText(rawDesc)
@@ -682,8 +695,9 @@ async function fetchSteamSpecialsAndGames() {
             platforms,
             storeLabel: 'Steam السعودية',
             isUpcoming: true,
-            isFree: Boolean(details?.is_free),
+            isFree: details?.is_free === true,
             arabicStatus: ar.status,
+            priceSar,
           }),
       tags: cleanUniqueTags(['Steam', details?.is_free ? 'مجانية' : ''], platforms),
       featured: false,
@@ -699,14 +713,20 @@ async function fetchSteamSpecialsAndGames() {
     const ar = detectArabicFromSteam(details?.supported_languages);
     const rawDesc = stripHtml(details?.short_description || '');
     const arGenre = (details?.genres || []).map((g) => g.description).slice(0, 2).join(' • ') || 'ألعاب PC';
-    const priceSar = item.final_price != null ? Number((item.final_price / 100).toFixed(2)) : null;
-    const priceUsd = priceSar != null ? Number((priceSar / 3.75).toFixed(2)) : details?.is_free ? 0 : null;
+    const priceSar = item.final_price != null && item.final_price > 0
+      ? Number((item.final_price / 100).toFixed(2))
+      : details?.is_free === true
+        ? 0
+        : null;
+    const priceUsd = priceSar != null ? Number((priceSar / 3.75).toFixed(2)) : null;
     const platforms = ['PC'];
+    const screenshots = (details?.screenshots || []).slice(0, 6).map((s) => s.path_thumbnail || s.path_full).filter(Boolean);
     games.push({
       id: `steam-${item.id}`,
       title: details?.name || item.name,
       englishTitle: item.name,
       cover: details?.header_image || item.large_capsule_image || item.header_image,
+      screenshots,
       genre: arGenre,
       studio: details?.developers?.[0] || 'Steam',
       releaseDate: parseSteamDate(details?.release_date, -2),
@@ -729,7 +749,7 @@ async function fetchSteamSpecialsAndGames() {
             platforms,
             storeLabel: 'Steam السعودية',
             isUpcoming: false,
-            isFree: Boolean(details?.is_free || priceSar === 0),
+            isFree: details?.is_free === true,
             arabicStatus: ar.status,
             priceSar,
           }),
@@ -803,20 +823,35 @@ async function fetchRawgUpcomingIfConfigured() {
   const future = new Date(Date.now() + 90 * 86400000).toISOString().slice(0, 10);
   const url = `https://api.rawg.io/api/games?key=${encodeURIComponent(key)}&dates=${today},${future}&ordering=-added&page_size=12&platforms=187,186,1,18`;
   const json = await fetchJson(url);
-  const platMap = { 'PlayStation 5': 'PS5', 'PlayStation 4': 'PS5', 'Xbox Series S/X': 'Xbox', 'Xbox One': 'Xbox', PC: 'PC', 'Nintendo Switch': 'Switch' };
+  const platMap = {
+    'PlayStation 5': 'PS5',
+    'PlayStation 4': 'PS4',
+    'Xbox Series S/X': 'Xbox',
+    'Xbox One': 'Xbox',
+    PC: 'PC',
+    'Nintendo Switch': 'Switch',
+    'Nintendo Switch 2': 'Switch 2',
+    iOS: 'iOS',
+    Android: 'Android',
+  };
   const mapped = (json?.results || [])
     .filter((g) => g.background_image && !EXCLUDED_GAME_IDS.has(`rawg-${g.id}`))
     .map((g) => {
       const platforms = [...new Set((g.platforms || []).map((p) => platMap[p.platform?.name]).filter(Boolean))];
       const arGenre = (g.genres || []).map((x) => GENRE_AR[x.name] || x.name).slice(0, 2).join(' • ') || 'إصدار كونسول';
+      const screenshots = (g.short_screenshots || [])
+        .map((s) => s.image)
+        .filter((u) => u && u !== g.background_image)
+        .slice(0, 6);
       return {
         id: `rawg-${g.id}`,
         title: g.name,
         englishTitle: g.name,
         cover: g.background_image,
+        screenshots,
         genre: arGenre,
         studio: 'RAWG',
-        releaseDate: g.released ? new Date(g.released).toISOString() : new Date(Date.now() + 20 * 86400000).toISOString(),
+        releaseDate: g.released ? new Date(g.released).toISOString() : null,
         status: 'upcoming',
         delayed: false,
         platforms,
@@ -942,6 +977,9 @@ async function main() {
       if (!g.releaseDate && matched.realReleaseDate) {
         g.releaseDate = matched.realReleaseDate;
       }
+      if ((!g.screenshots || !g.screenshots.length) && matched.screenshots?.length) {
+        g.screenshots = matched.screenshots;
+      }
       g.summary = buildArabicSummary({
         genre: g.genre.replace(/\s*•\s*Game Pass/i, ''),
         platforms: g.platforms,
@@ -976,14 +1014,35 @@ async function main() {
     return Date.parse(b.releaseDate || 0) - Date.parse(a.releaseDate || 0);
   });
 
-  // Console-first deals ordering: PS Plus lineups (announcements) + Xbox Game Pass + Epic Free + Steam SA + CheapShark
+  // Console-first deals ordering: skip expired deals right away!
+  const nowMs = Date.now();
   const seenTitles = new Set();
   const deals = [];
   for (const d of [...ps.psPlusDeals, ...xbox.deals, ...epicDeals, ...steam.saSpecialDeals, ...csDeals]) {
+    if (d.expiresAt && Date.parse(d.expiresAt) <= nowMs) continue;
     const key = d.title.toLowerCase().trim();
     if (seenTitles.has(key)) continue;
     seenTitles.add(key);
     deals.push(d);
+  }
+
+  // Rolling news archive (keep up to 40 items across syncs for Radar pagination)
+  let prevNews = [];
+  try {
+    if (fs.existsSync(OUT_FILE)) {
+      prevNews = JSON.parse(fs.readFileSync(OUT_FILE, 'utf8'))?.news || [];
+    }
+  } catch {
+    prevNews = [];
+  }
+  const seenNewsUrls = new Set();
+  const archivedNews = [];
+  for (const item of [...ps.news, ...prevNews]) {
+    const key = item.url || item.title;
+    if (!key || seenNewsUrls.has(key)) continue;
+    seenNewsUrls.add(key);
+    archivedNews.push(item);
+    if (archivedNews.length >= 40) break;
   }
 
   const payload = {
@@ -1004,7 +1063,7 @@ async function main() {
     errors,
     games,
     deals,
-    news: ps.news,
+    news: archivedNews,
   };
 
   const serialized = JSON.stringify(payload, null, 2);
