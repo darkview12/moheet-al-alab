@@ -14,7 +14,7 @@
       * { box-sizing: border-box; margin: 0; padding: 0; }
       body {
         font-family: 'Cairo', system-ui, sans-serif;
-        background: #03060d;
+        background: #060a16;
         color: #f1f6ff;
         min-height: 100vh;
         padding: 24px 16px 48px;
@@ -36,6 +36,16 @@
       .chip {
         font-size: 0.75rem; font-weight: 700; padding: 4px 10px;
         border-radius: 8px; background: rgba(0, 112, 209, 0.24); color: #dbeafe;
+      }
+      .chip-dlc {
+        background: rgba(245, 158, 11, 0.22);
+        border: 1px solid rgba(245, 158, 11, 0.45);
+        color: #fcd34d;
+      }
+      .chip-ea {
+        background: rgba(168, 85, 247, 0.22);
+        border: 1px solid rgba(168, 85, 247, 0.45);
+        color: #d8b4fe;
       }
       .grid {
         display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
@@ -59,6 +69,8 @@
         border: 1px solid rgba(56, 162, 255, 0.35);
       }
       .muted { text-align: center; color: #647b9e; font-size: 0.78rem; }
+      .muted a { color: #59d0ff; text-decoration: underline; }
+      .note { text-align: center; color: #94a3b8; font-size: 0.74rem; margin-top: -6px; }
     </style>
   </head>
   <body>
@@ -76,58 +88,95 @@
       const deepLink = gameId ? `muheetgames://game/${encodeURIComponent(gameId)}` : 'muheetgames://';
       const downloadUrl = 'https://play.google.com/store/apps/details?id=com.muheetgames.app';
 
-      function formatDate(iso) {
-        if (!iso) return 'يُعلن لاحقاً';
+      function parseRiyadhDate(raw) {
+        if (!raw) return null;
+        const m = String(raw).match(/^(\d{4}-\d{2}-\d{2})/);
+        if (m) return new Date(`${m[1]}T00:00:00+03:00`);
+        const d = new Date(raw);
+        return Number.isNaN(d.getTime()) ? null : d;
+      }
+
+      function formatDate(raw) {
+        const d = parseRiyadhDate(raw);
+        if (!d) return 'يُعلن لاحقاً';
         try {
-          return new Intl.DateTimeFormat('ar-SA', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso));
+          return new Intl.DateTimeFormat('ar-SA', {
+            timeZone: 'Asia/Riyadh',
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric',
+          }).format(d);
         } catch {
-          return iso.slice(0, 10);
+          return String(raw).slice(0, 10);
         }
       }
 
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderNotFound() {
+        card.innerHTML = `
+          <div class="body">
+            <div class="brand">محيط الألعاب • Muheet Games</div>
+            <h1>اللعبة غير متوفرة حالياً</h1>
+            <p class="desc">ربما صدرت هذه اللعبة أو تم تحديث قائمة الإصدارات. يمكنك تصفح جميع المواعيد المحدّثة داخل تطبيق محيط الألعاب.</p>
+            <a class="btn" href="muheetgames://">فتح تطبيق محيط الألعاب</a>
+            <a class="btn-sub" href="${downloadUrl}" target="_blank" rel="noopener">رابط التطبيق على Google Play</a>
+            <div class="note">سيتوفر رابط المتجر فور نشر التطبيق رسمياً.</div>
+            <div class="muted">البيانات عبر <a href="https://rawg.io" target="_blank" rel="noopener">RAWG.io</a></div>
+          </div>`;
+      }
+
       fetch('./public/data/liveCache.json')
-        .catch(() => fetch('./data/liveCache.json'))
-        .then((r) => r.json())
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error('missing'))))
+        .catch(() => fetch('./data/liveCache.json').then((r) => r.json()))
         .then((data) => {
-          const game = (data.games || []).find((g) => g.id === gameId) || (data.games || [])[0];
-          if (!game) throw new Error('not found');
+          if (!gameId) {
+            renderNotFound();
+            return;
+          }
+          const game = (data.games || []).find((g) => g.id === gameId);
+          if (!game) {
+            renderNotFound();
+            return;
+          }
           document.title = `${game.title} — محيط الألعاب`;
           const devs = (game.developers || []).join('، ') || 'غير مذكور';
           const pubs = (game.publishers || []).join('، ') || 'غير مذكور';
           const shotsHtml = (game.screenshots || [])
-            .map((s) => `<img src="${s}" alt="${game.title}" loading="lazy" />`)
+            .map((s) => `<img src="${escapeHtml(s)}" alt="${escapeHtml(game.title)}" loading="lazy" />`)
             .join('');
           card.innerHTML = `
-            <img class="hero" src="${game.cover}" alt="${game.title}" />
+            <img class="hero" src="${escapeHtml(game.cover)}" alt="${escapeHtml(game.title)}" />
             <div class="body">
               <div class="brand">محيط الألعاب • Muheet Games</div>
-              <h1 dir="ltr" style="text-align:right">${game.title}</h1>
+              <h1 dir="ltr" style="text-align:right">${escapeHtml(game.title)}</h1>
               <div class="chips">
-                <span class="chip">${game.genre}</span>
-                ${(game.platforms || []).map((p) => `<span class="chip">${p}</span>`).join('')}
+                ${game.isDlc ? '<span class="chip chip-dlc">إضافة</span>' : ''}
+                ${game.isEarlyAccess ? '<span class="chip chip-ea">وصول مبكر</span>' : ''}
+                <span class="chip">${escapeHtml(game.genre)}</span>
+                ${(game.platforms || []).map((p) => `<span class="chip">${escapeHtml(p)}</span>`).join('')}
               </div>
               <div class="grid">
-                <div><div class="lbl">موعد الإصدار</div><div class="val">${formatDate(game.releaseDate)}</div></div>
-                <div><div class="lbl">المطوّر</div><div class="val">${devs}</div></div>
-                <div><div class="lbl">الناشر</div><div class="val">${pubs}</div></div>
+                <div><div class="lbl">موعد الإصدار (بتوقيت الرياض)</div><div class="val">${formatDate(game.releaseDate)}</div></div>
+                <div><div class="lbl">المطوّر</div><div class="val">${escapeHtml(devs)}</div></div>
+                <div><div class="lbl">الناشر</div><div class="val">${escapeHtml(pubs)}</div></div>
                 <div><div class="lbl">المنصات</div><div class="val">${(game.platforms || []).length}</div></div>
               </div>
-              <p class="desc">${game.descriptionAr || ''}</p>
+              <p class="desc">${escapeHtml(game.descriptionAr || '')}</p>
               ${shotsHtml ? `<div class="shots">${shotsHtml}</div>` : ''}
               <a class="btn" href="${deepLink}">افتح اللعبة داخل تطبيق محيط الألعاب</a>
               <a class="btn-sub" href="${downloadUrl}" target="_blank" rel="noopener">ليس لديك التطبيق؟ حمّل محيط الألعاب</a>
-              <div class="muted">البيانات الرسمية عبر RAWG.io</div>
+              <div class="note">سيتوفر رابط Google Play فور نشر التطبيق رسمياً.</div>
+              <div class="muted">البيانات عبر <a href="https://rawg.io" target="_blank" rel="noopener">RAWG.io</a></div>
             </div>`;
         })
-        .catch(() => {
-          card.innerHTML = `
-            <div class="body">
-              <div class="brand">محيط الألعاب • Muheet Games</div>
-              <h1>تعذّر العثور على اللعبة</h1>
-              <p class="desc">يمكنك تصفح مواعيد صدور جميع ألعاب العالم داخل تطبيق محيط الألعاب.</p>
-              <a class="btn" href="${downloadUrl}" target="_blank" rel="noopener">تحميل التطبيق</a>
-            </div>`;
-        });
+        .catch(() => renderNotFound());
     </script>
   </body>
 </html>
