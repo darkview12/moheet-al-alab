@@ -1,19 +1,19 @@
 /**
  * Muheet Games (محيط الألعاب) — Multi-Source Global Game Release Calendar Sync
- * Sources:
- *   1. RAWG.io API (clickable attribution required by RAWG ToS)
- *   2. Optional IGDB API (Twitch) — auto-enabled when IGDB_CLIENT_ID & IGDB_CLIENT_SECRET are set
- *      Provides broader coverage (incl. mobile, Switch 2, indie), exact release precision flags,
- *      DLC categories, screenshots, developers & publishers with far fewer placeholders.
- *   3. VERIFIED_OVERRIDES — explicit official announcements correcting lagged RAWG records
+ * Primary Sources:
+ *   1. IGDB API (Twitch) — auto-enabled when IGDB_CLIENT_ID & IGDB_CLIENT_SECRET are set
+ *      Provides rich coverage across PS5, PS4, Xbox, PC, Switch, Switch 2, iOS & Android,
+ *      with real release_dates precision flags (exact day vs month/quarter/year/TBD),
+ *      official game_type (DLC/Expansion detection), covers, screenshots, devs & publishers.
+ *   2. RAWG.io API — supplemental metadata & coverage (clickable attribution required by ToS).
+ *   3. VERIFIED_OVERRIDES — explicit official announcements correcting lagged database records.
  *
  * Automated Hygiene:
- *   - Automatically rejects RAWG placeholder "YYYY-12-31" dates (turns them into "يُعلن لاحقاً")
- *   - Automatically drops non-game entries (no platforms + URL in description, or excluded IDs)
- *   - Automatically fetches /games/{id}/screenshots when short_screenshots is empty (e.g. Witchbrook)
+ *   - Never emits fake YYYY-12-31 placeholder dates (converts to releaseWindow or "يُعلن لاحقاً")
+ *   - Converts IGDB month/quarter/year release_dates into natural Arabic releaseWindow values
+ *   - Automatically drops non-game web entries (no platforms + URL in description, or excluded IDs)
  *   - Stores date-only releaseDate ("YYYY-MM-DD") to prevent UTC -1 day shifts across timezones
- *   - Supports releaseWindow ("ربيع 2027", "2028", etc.) when only a season/year is officially announced
- *   - Tags DLC/Expansions (isDlc: true) and Early Access (isEarlyAccess: true)
+ *   - Deduplicates cleanly across IGDB + RAWG + supplemental entries by normalized title
  *
  * Output: src/data/liveCache.json & public/data/liveCache.json
  */
@@ -29,26 +29,36 @@ const PUBLIC_OUT_FILE = path.join(ROOT, 'public', 'data', 'liveCache.json');
 const DETAILS_CACHE_FILE = path.join(ROOT, 'src', 'data', 'gameDetailsCache.json');
 
 const HEADERS = {
-  'User-Agent': 'MuheetGames/1.1 (Arabic global game release calendar)',
+  'User-Agent': 'MuheetGames/1.2 (Arabic global game release calendar)',
   Accept: 'application/json',
 };
 
-// Explicitly excluded canceled/delisted titles or non-game web entries returned by RAWG
+// Explicitly excluded canceled/delisted titles or non-game entries
 const EXCLUDED_GAME_IDS = new Set([
   'rawg-490430', // Prince of Persia: The Sands of Time Remake — canceled by Ubisoft (Jan 2026)
   'rawg-264720', // Gerenimot — online drawing website (not a video game release)
 ]);
 
-// Explicitly verified DLC / Expansion IDs (in addition to automatic title/IGDB category checks)
+const EXCLUDED_TITLE_KEYS = new Set([
+  'princeofpersiathesandsoftimeremake',
+  'gerenimot',
+]);
+
+// Explicitly verified DLC / Expansion IDs (in addition to automatic IGDB game_type & title checks)
 const DLC_GAME_IDS = new Set([
   'rawg-1021186', // Forza Horizon 6: Racers Paradise — official expansion DLC
   'rawg-1021183', // Resident Evil Requiem: Echoes of Spencer — official story DLC expansion
   'rawg-1018013', // The Witcher 3: Songs of the Past — official CD Projekt Red expansion DLC
 ]);
 
-// Verified official overrides for titles where RAWG lags behind official announcements
-const VERIFIED_OVERRIDES = {
-  // Official announcement: https://www.witchbrook.com/release-date/ (Jan 28, 2027)
+const DLC_TITLE_KEYS = new Set([
+  'forzahorizon6racersparadise',
+  'residentevilrequiemechoesofspencer',
+  'thewitcher3songsofthepast',
+]);
+
+// Verified official overrides keyed by normalized title OR record ID
+const VERIFIED_OVERRIDES_BY_ID = {
   'rawg-482919': {
     releaseDate: '2027-01-28',
     tba: false,
@@ -56,67 +66,56 @@ const VERIFIED_OVERRIDES = {
     developers: ['Chucklefish', 'Robotality'],
     publishers: ['Chucklefish'],
   },
-  // Official announcement (Gematsu): Jan 21, 2027 on PS5, Xbox Series X|S, Switch 2, PC
   'rawg-1021124': {
     releaseDate: '2027-01-21',
     tba: false,
     platforms: ['PS5', 'Xbox', 'Switch 2', 'PC'],
   },
-  // Official Steam / Revolution Software announcement: Jan 21, 2027
   'rawg-1021412': {
     releaseDate: '2027-01-21',
     tba: false,
     platforms: ['PC', 'PS5', 'Xbox', 'Switch', 'Switch 2'],
   },
-  // Official announcement (Gematsu): delayed to Jan 20, 2027
   'rawg-973370': {
     releaseDate: '2027-01-20',
     tba: false,
   },
-  // Official announcement (Gematsu): Jan 27, 2027 on PC and PS5
   'rawg-1021086': {
     title: 'Prison of Husks',
     releaseDate: '2027-01-27',
     tba: false,
     platforms: ['PC', 'PS5'],
   },
-  // Official Nine Dots Studio announcement (Gematsu): Early Access Feb 8, 2027 on PC
   'rawg-1011366': {
     releaseDate: '2027-02-08',
     tba: false,
     isEarlyAccess: true,
     platforms: ['PC'],
   },
-  // Official announcement (Gematsu / Sony): Spring 2027 (no exact day yet — do NOT show fake May 31)
   'rawg-1009837': {
     releaseDate: null,
     tba: true,
     releaseWindow: 'ربيع 2027',
   },
-  // Official delay report (GameSpot): pushed to 2028
   'rawg-1015411': {
     releaseDate: null,
     tba: true,
     releaseWindow: '2028',
   },
-  // Nintendo Switch 2 exclusive
   'rawg-1019941': {
     platforms: ['Switch 2'],
     developers: ['MercurySteam', 'Nintendo EPD'],
     publishers: ['Nintendo'],
   },
-  // Marvelous confirmed platforms
   'rawg-1019940': {
     platforms: ['Switch 2', 'PS5', 'Xbox', 'PC'],
     developers: ['Marvelous'],
     publishers: ['Marvelous'],
   },
-  // Bandai Namco confirmed platforms
   'rawg-1019803': {
     platforms: ['PS5', 'Xbox', 'PC'],
     publishers: ['Bandai Namco Entertainment'],
   },
-  // Creative Assembly / SEGA confirmed platforms (no exact date yet)
   'rawg-1018092': {
     releaseDate: null,
     tba: true,
@@ -124,7 +123,6 @@ const VERIFIED_OVERRIDES = {
     developers: ['Creative Assembly'],
     publishers: ['SEGA'],
   },
-  // CD Projekt Red / Fool's Theory official expansion (2027 window)
   'rawg-1018013': {
     isDlc: true,
     releaseDate: null,
@@ -134,14 +132,12 @@ const VERIFIED_OVERRIDES = {
     developers: ['CD Projekt Red', "Fool's Theory"],
     publishers: ['CD Projekt Red'],
   },
-  // Official expansion details (Xbox / Forza)
   'rawg-1021186': {
     isDlc: true,
     releaseDate: '2027-01-21',
     tba: false,
     platforms: ['PS5', 'Xbox', 'PC'],
   },
-  // Official Capcom story DLC expansion details (PlayStation / Steam)
   'rawg-1021183': {
     isDlc: true,
     releaseDate: '2027-03-19',
@@ -152,42 +148,74 @@ const VERIFIED_OVERRIDES = {
     descriptionAr:
       'إضافة قصصية رسمية للعبة Resident Evil Requiem تدور أحداثها في شتاء عام 2021، حيث تنطلق فرقة Hound Wolf Squad بقيادة كريس ريدفيلد في مهمة خطيرة للعثور على مؤسس شركة Umbrella، أوزويل سبنسر، واستخراجه.',
   },
-  // Developer credit missing on RAWG
   'rawg-994083': {
     developers: ['Naked Rain'],
     publishers: ['NetEase Games'],
   },
 };
 
-// Verified official upcoming games NOT yet indexed on RAWG
-const SUPPLEMENTAL_GAMES = [
-  {
-    id: 'official-armatus',
-    rawgId: null,
-    title: 'Armatus',
-    cover:
-      'https://store-images.s-microsoft.com/image/apps.22864.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.5f48bc6d-4e6e-4dd4-b62b-b8fa3ec03e12',
-    screenshots: [
-      'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/9273afc1ee6845814d91c0ae5d5d6a395818da37/ss_9273afc1ee6845814d91c0ae5d5d6a395818da37.600x338.jpg?t=1797452818',
-      'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/479ee77b88dc661aa1bee08dad33aa1a10618254/ss_479ee77b88dc661aa1bee08dad33aa1a10618254.600x338.jpg?t=1797452818',
-      'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/92438df3b039548077090512cfd25f69d4f3e8cb/ss_92438df3b039548077090512cfd25f69d4f3e8cb.600x338.jpg?t=1797452818',
-    ],
-    genre: 'تصويب • أكشن',
-    developers: ['Counterplay Games'],
-    publishers: ['Fictions'],
-    releaseDate: '2027-01-07',
+// Title-level official overrides applied regardless of source (IGDB or RAWG)
+const VERIFIED_OVERRIDES_BY_TITLE = {
+  witchbrook: {
+    releaseDate: '2027-01-28',
     releaseWindow: null,
     tba: false,
-    isDlc: false,
-    isEarlyAccess: false,
-    platforms: ['PS5', 'Xbox', 'PC', 'Switch 2'],
-    rating: null,
-    descriptionAr:
-      'لعبة تصويب وأكشن من منظور الشخص الثالث بأسلوب «روغلايت»، تدور في باريس مدمّرة تجتاحها الوحوش. تتولى فيها دور محارب خارق مسلّح بقدرات سماوية وترسانة نارية في رحلة للوصول إلى بوابة خفية تنقذ ما تبقى من البشرية.',
+    platforms: ['PC', 'PS5', 'Xbox', 'Switch', 'Switch 2'],
   },
-];
+  panzerdragoonzweiremake: {
+    releaseDate: '2027-01-21',
+    releaseWindow: null,
+    tba: false,
+    platforms: ['PS5', 'Xbox', 'Switch 2', 'PC'],
+  },
+  panzerdragooniizweiremake: {
+    releaseDate: '2027-01-21',
+    releaseWindow: null,
+    tba: false,
+    platforms: ['PS5', 'Xbox', 'Switch 2', 'PC'],
+  },
+  brokenswordthesmokingmirrorreforged: {
+    releaseDate: '2027-01-21',
+    releaseWindow: null,
+    tba: false,
+    platforms: ['PC', 'PS5', 'Xbox', 'Switch', 'Switch 2'],
+  },
+  usualjune: {
+    releaseDate: '2027-01-20',
+    releaseWindow: null,
+    tba: false,
+  },
+  prisonofhusks: {
+    releaseDate: '2027-01-27',
+    releaseWindow: null,
+    tba: false,
+    platforms: ['PC', 'PS5'],
+  },
+  outward2: {
+    releaseDate: '2027-02-08',
+    releaseWindow: null,
+    tba: false,
+    isEarlyAccess: true,
+  },
+  dabalandofwaterscar: {
+    releaseDate: null,
+    tba: true,
+    releaseWindow: 'ربيع 2027',
+  },
+  tombraidercatalyst: {
+    releaseDate: null,
+    tba: true,
+    releaseWindow: '2028',
+  },
+  metroidravenous: {
+    platforms: ['Switch 2'],
+  },
+  ananta: {
+    developers: ['Naked Rain'],
+    publishers: ['NetEase Games'],
+  },
+};
 
-// Clean, natural Arabic translation polish for known awkward machine-translated phrases
 const TEXT_POLISH_RULES = [
   [/Panzer Dragoon Zwei:\s*Remake DEMO\s*متاح هنا\s*/gi, ''],
   [/لعبة إطلاق نار كلاسيكية على السكك الحديدية/g, 'لعبة تصويب موجهة المسار كلاسيكية'],
@@ -228,12 +256,11 @@ const IGDB_PLATFORM_MAP = {
   34: 'Android',
 };
 
-// Comprehensive Modern Standard Arabic genre mapping — zero English leaks!
 const GENRE_AR = {
   Action: 'أكشن',
   Adventure: 'مغامرة',
   RPG: 'تقمص أدوار',
-  "Role-playing (RPG)": 'تقمص أدوار',
+  'Role-playing (RPG)': 'تقمص أدوار',
   Shooter: 'تصويب',
   Strategy: 'استراتيجية',
   'Real Time Strategy (RTS)': 'استراتيجية فورية',
@@ -269,7 +296,26 @@ const GENRE_AR = {
   'Open World': 'عالم مفتوح',
   "Hack and slash/Beat 'em up": 'قتال سريع',
   Tactical: 'تكتيكية',
+  'Point-and-click': 'تأشير ونقر',
+  Quiz: 'مسابقات',
+  'Quiz/Trivia': 'أسئلة ومعلومات',
+  Pinball: 'بينبول',
 };
+
+const MONTHS_AR = [
+  'يناير',
+  'فبراير',
+  'مارس',
+  'أبريل',
+  'مايو',
+  'يونيو',
+  'يوليو',
+  'أغسطس',
+  'سبتمبر',
+  'أكتوبر',
+  'نوفمبر',
+  'ديسمبر',
+];
 
 function loadEnv() {
   const envPath = path.join(ROOT, '.env');
@@ -305,7 +351,7 @@ function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-async function fetchJson(url, options = {}, timeoutMs = 18000) {
+async function fetchJson(url, options = {}, timeoutMs = 20000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -340,15 +386,18 @@ function addDaysToDateStr(dateStr, days) {
   return d.toISOString().slice(0, 10);
 }
 
+function normalizeTitleKey(title = '') {
+  return String(title || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+}
+
 function normalizeDateOnly(raw) {
   if (!raw) return null;
   const match = String(raw).match(/^(\d{4}-\d{2}-\d{2})/);
   return match ? match[1] : null;
 }
 
-/**
- * Automatically rejects common store/database year-end placeholder dates (YYYY-12-31).
- */
 function isPlaceholderDate(dateOnly) {
   return Boolean(dateOnly && dateOnly.endsWith('-12-31'));
 }
@@ -356,7 +405,6 @@ function isPlaceholderDate(dateOnly) {
 function formatGameTitle(raw = '') {
   const name = String(raw || '').trim();
   if (!name) return name;
-  // Convert fully lowercase or ALL-CAPS titles (preserve short acronyms like POLYARIS? Keep <= 8 chars uppercase unless multi-word)
   if (/^[a-z0-9\s:'\-!&.,]+$/.test(name) && name === name.toLowerCase()) {
     return name.replace(/\b([a-z])/g, (ch) => ch.toUpperCase());
   }
@@ -396,6 +444,26 @@ function isLikelyNonGameEntry(title = '', rawDesc = '', platforms = []) {
   return false;
 }
 
+function humanWindowToArabic(human = '') {
+  const h = String(human || '').trim();
+  if (!h || /^TBD$/i.test(h)) return null;
+  let m = h.match(/^Q([1-4])\s+(\d{4})$/i);
+  if (m) {
+    const qMap = { 1: 'الربع الأول', 2: 'الربع الثاني', 3: 'الربع الثالث', 4: 'الربع الرابع' };
+    return `${qMap[m[1]]} ${m[2]}`;
+  }
+  m = h.match(/^(\d{4})$/);
+  if (m) return m[1];
+  m = h.match(/^([A-Za-z]+)\s+(\d{4})$/);
+  if (m) {
+    const idx = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'].indexOf(
+      m[1].slice(0, 3).toLowerCase()
+    );
+    if (idx !== -1) return `${MONTHS_AR[idx]} ${m[2]}`;
+  }
+  return null;
+}
+
 async function translateToArabic(text = '') {
   const clean = String(text || '').replace(/\s+/g, ' ').trim();
   if (!clean) return '';
@@ -403,7 +471,7 @@ async function translateToArabic(text = '') {
     return polishArabicText(clean);
   }
   const truncated =
-    clean.length > 1200 ? `${clean.slice(0, clean.lastIndexOf('.', 1200) + 1 || 1200)}` : clean;
+    clean.length > 1000 ? `${clean.slice(0, clean.lastIndexOf('.', 1000) + 1 || 1000)}` : clean;
   try {
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=${encodeURIComponent(truncated)}`;
     const json = await fetchJson(url, {}, 15000);
@@ -413,6 +481,32 @@ async function translateToArabic(text = '') {
     console.warn('  ! Translation skipped:', err.message);
     return '';
   }
+}
+
+async function translateBatchWithCache(items, detailsCache, limit = 160) {
+  let translatedCount = 0;
+  for (const item of items) {
+    if (item.descriptionAr && item.descriptionAr !== 'لم يُنشر وصف رسمي لهذه اللعبة بعد.') continue;
+    if (!item._rawSummary) continue;
+    const cached = detailsCache[item._cacheKey];
+    if (cached?.descriptionAr) {
+      item.descriptionAr = polishArabicText(cached.descriptionAr);
+      continue;
+    }
+    if (translatedCount >= limit) continue;
+    const ar = await translateToArabic(item._rawSummary);
+    if (ar) {
+      item.descriptionAr = ar;
+      detailsCache[item._cacheKey] = {
+        ...(cached || {}),
+        descriptionAr: ar,
+        fetchedAt: new Date().toISOString(),
+      };
+      translatedCount += 1;
+      await sleep(70);
+    }
+  }
+  return translatedCount;
 }
 
 async function fetchAllPages(baseUrl, maxPages = 3) {
@@ -490,16 +584,48 @@ async function fetchAndCacheDetail(apiKey, rawgId, cache) {
   }
 }
 
-/**
- * Optional IGDB integration (Twitch Developer Credentials).
- * Activated automatically whenever IGDB_CLIENT_ID and IGDB_CLIENT_SECRET are set.
- */
+function resolveIgdbDates(row, today) {
+  const rds = Array.isArray(row.release_dates) ? row.release_dates : [];
+  // Prefer exact-day upcoming dates (date_format === 0) that are not Dec 31 placeholders
+  const exactUpcoming = rds
+    .filter((rd) => rd.date && rd.date_format === 0)
+    .map((rd) => new Date(rd.date * 1000).toISOString().slice(0, 10))
+    .filter((d) => d >= today && !isPlaceholderDate(d))
+    .sort();
+
+  if (exactUpcoming.length > 0) {
+    return { releaseDate: exactUpcoming[0], releaseWindow: null };
+  }
+
+  // Otherwise map coarse precision (Month / Quarter / Year) into natural Arabic releaseWindow
+  const coarse = rds
+    .filter((rd) => rd.human && rd.date_format !== 0 && rd.date_format !== 7)
+    .map((rd) => humanWindowToArabic(rd.human))
+    .filter(Boolean);
+
+  if (coarse.length > 0) {
+    return { releaseDate: null, releaseWindow: coarse[0] };
+  }
+
+  // Fallback to first_release_date year if it's Dec 31 placeholder (e.g. 2027-12-31 -> "2027")
+  if (row.first_release_date) {
+    const frd = new Date(row.first_release_date * 1000).toISOString().slice(0, 10);
+    if (isPlaceholderDate(frd)) {
+      return { releaseDate: null, releaseWindow: frd.slice(0, 4) };
+    }
+    if (frd >= today) {
+      return { releaseDate: frd, releaseWindow: null };
+    }
+  }
+  return { releaseDate: null, releaseWindow: null };
+}
+
 async function fetchIgdbUpcomingGames(today, endWindow, detailsCache) {
   const clientId = process.env.IGDB_CLIENT_ID;
   const clientSecret = process.env.IGDB_CLIENT_SECRET;
   if (!clientId || !clientSecret) return [];
 
-  console.log('  🎮 IGDB credentials detected — fetching verified upcoming releases from IGDB...');
+  console.log('  🎮 IGDB credentials active — querying IGDB global release calendar...');
   try {
     const tokenRes = await fetchJson(
       `https://id.twitch.tv/oauth2/token?client_id=${encodeURIComponent(clientId)}&client_secret=${encodeURIComponent(clientSecret)}&grant_type=client_credentials`,
@@ -508,44 +634,63 @@ async function fetchIgdbUpcomingGames(today, endWindow, detailsCache) {
     const accessToken = tokenRes?.access_token;
     if (!accessToken) throw new Error('No Twitch access token returned');
 
+    const headers = {
+      'Client-ID': clientId,
+      Authorization: `Bearer ${accessToken}`,
+      Accept: 'application/json',
+      'Content-Type': 'text/plain',
+    };
+
     const startEpoch = Math.floor(Date.parse(`${today}T00:00:00+03:00`) / 1000);
+    const soonEndEpoch = Math.floor(Date.parse(`${addDaysToDateStr(today, 90)}T23:59:59+03:00`) / 1000);
     const endEpoch = Math.floor(Date.parse(`${endWindow}T23:59:59+03:00`) / 1000);
+    const fields =
+      'fields id,name,summary,game_type,hypes,first_release_date,release_dates.date,release_dates.date_format,release_dates.human,platforms,genres.name,involved_companies.developer,involved_companies.publisher,involved_companies.company.name,cover.image_id,screenshots.image_id,aggregated_rating;';
+    const platFilter = 'platforms = (167,48,169,49,6,130,508,39,34)';
 
-    const body = `
-      fields id,name,summary,category,first_release_date,release_dates.date,release_dates.date_format,platforms,genres.name,involved_companies.developer,involved_companies.publisher,involved_companies.company.name,cover.image_id,screenshots.image_id,aggregated_rating;
-      where first_release_date >= ${startEpoch} & first_release_date <= ${endEpoch} & cover != null;
-      sort first_release_date asc;
-      limit 250;
-    `;
+    const q = async (body) => {
+      const r = await fetchJson('https://api.igdb.com/v4/games', { method: 'POST', headers, body });
+      await sleep(260); // IGDB limit: 4 req/sec
+      return Array.isArray(r) ? r : [];
+    };
 
-    const rows = await fetchJson('https://api.igdb.com/v4/games', {
-      method: 'POST',
-      headers: {
-        'Client-ID': clientId,
-        Authorization: `Bearer ${accessToken}`,
-        Accept: 'application/json',
-        'Content-Type': 'text/plain',
-      },
-      body,
-    });
+    // 1. Top 120 most hyped upcoming games across 2027-2028
+    const hypedRows = await q(
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${endEpoch} & cover != null & ${platFilter}; sort hypes desc; limit 120;`
+    );
 
+    // 2. Soonest 90 days console/PC/Switch 2 games with exact hype signal (captures Armatus, Danganronpa 2x2, Tropico 7, etc.)
+    const soonRows = await q(
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${soonEndEpoch} & cover != null & platforms = (167,48,169,49,130,508) & hypes >= 0; sort first_release_date asc; limit 100;`
+    );
+
+    // 3. Dedicated mobile upcoming pass (iOS / Android)
+    const mobileRows = await q(
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${endEpoch} & cover != null & platforms = (39,34) & hypes >= 1; sort hypes desc; limit 40;`
+    );
+    const mobileSoonRows = await q(
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${soonEndEpoch} & cover != null & platforms = (39,34) & release_dates.date_format = 0; sort first_release_date asc; limit 30;`
+    );
+
+    const seen = new Set();
     const out = [];
-    for (const row of rows || []) {
-      if (!row?.id || !row?.name || !row?.cover?.image_id) continue;
-      const exactRelease = (row.release_dates || []).find((rd) => rd.date && rd.date_format === 0);
-      const epoch = exactRelease?.date || null;
-      const dateStr = epoch ? new Date(epoch * 1000).toISOString().slice(0, 10) : null;
-      const safeDate = dateStr && !isPlaceholderDate(dateStr) ? dateStr : null;
+    for (const row of [...hypedRows, ...soonRows, ...mobileRows, ...mobileSoonRows]) {
+      if (!row?.id || !row?.name || !row?.cover?.image_id || seen.has(row.id)) continue;
+      seen.add(row.id);
+
+      const title = formatGameTitle(row.name);
+      const tKey = normalizeTitleKey(title);
+      if (EXCLUDED_TITLE_KEYS.has(tKey)) continue;
+
       const platforms = [...new Set((row.platforms || []).map((pid) => IGDB_PLATFORM_MAP[pid]).filter(Boolean))];
       if (!platforms.length) continue;
 
-      const cacheKey = `igdb-${row.id}`;
-      let descAr = detailsCache[cacheKey]?.descriptionAr;
-      if (descAr === undefined && row.summary) {
-        descAr = await translateToArabic(row.summary);
-        detailsCache[cacheKey] = { descriptionAr: descAr, fetchedAt: new Date().toISOString() };
-        await sleep(80);
-      }
+      const override = VERIFIED_OVERRIDES_BY_TITLE[tKey] || {};
+      const resolved = resolveIgdbDates(row, today);
+      const releaseDate =
+        override.releaseDate !== undefined ? normalizeDateOnly(override.releaseDate) : resolved.releaseDate;
+      const releaseWindow =
+        override.releaseWindow !== undefined ? override.releaseWindow : resolved.releaseWindow;
 
       const developers = (row.involved_companies || [])
         .filter((c) => c.developer && c.company?.name)
@@ -554,29 +699,39 @@ async function fetchIgdbUpcomingGames(today, endWindow, detailsCache) {
         .filter((c) => c.publisher && c.company?.name)
         .map((c) => c.company.name);
 
+      const cacheKey = `igdb-${row.id}`;
+      const cachedDesc = detailsCache[cacheKey]?.descriptionAr;
+
       out.push({
         id: `igdb-${row.id}`,
         rawgId: null,
         igdbId: row.id,
-        title: formatGameTitle(row.name),
-        cover: `https://images.igdb.com/igdb/image/upload/t_cover_big/${row.cover.image_id}.jpg`,
+        title,
+        cover: `https://images.igdb.com/igdb/image/upload/t_cover_big_2x/${row.cover.image_id}.jpg`,
         screenshots: (row.screenshots || [])
           .slice(0, 6)
           .map((s) => `https://images.igdb.com/igdb/image/upload/t_screenshot_med/${s.image_id}.jpg`),
         genre: mapGenresToArabic(row.genres || []),
-        developers: [...new Set(developers)],
-        publishers: [...new Set(publishers)],
-        releaseDate: safeDate,
-        releaseWindow: null,
-        tba: !safeDate,
-        isDlc: row.category === 1 || row.category === 2 || isLikelyDlcTitle(row.name),
-        isEarlyAccess: false,
-        platforms,
+        developers: override.developers || [...new Set(developers)],
+        publishers: override.publishers || [...new Set(publishers)],
+        releaseDate,
+        releaseWindow,
+        tba: !releaseDate,
+        isDlc:
+          override.isDlc !== undefined
+            ? override.isDlc
+            : row.game_type === 1 || row.game_type === 2 || DLC_TITLE_KEYS.has(tKey) || isLikelyDlcTitle(title),
+        isEarlyAccess: Boolean(override.isEarlyAccess),
+        platforms: override.platforms ? [...new Set(override.platforms)] : platforms,
         rating: row.aggregated_rating ? Math.round(row.aggregated_rating) : null,
-        descriptionAr: polishArabicText(descAr || '') || 'لم يُنشر وصف رسمي لهذه اللعبة بعد.',
+        hypes: row.hypes || 0,
+        descriptionAr: cachedDesc ? polishArabicText(cachedDesc) : '',
+        _rawSummary: String(row.summary || '').trim(),
+        _cacheKey: cacheKey,
       });
     }
-    console.log(`  ✓ IGDB contributed ${out.length} upcoming games`);
+
+    console.log(`  ✓ Collected ${out.length} curated upcoming games from IGDB`);
     return out;
   } catch (err) {
     console.warn(`  ! IGDB sync skipped: ${err.message}`);
@@ -584,20 +739,7 @@ async function fetchIgdbUpcomingGames(today, endWindow, detailsCache) {
   }
 }
 
-async function main() {
-  loadEnv();
-  const apiKey = process.env.RAWG_API_KEY;
-  if (!apiKey) {
-    console.error('❌ RAWG_API_KEY is missing. Add it to .env locally or GitHub Secrets.');
-    process.exit(1);
-  }
-
-  console.log('🌊 Starting Muheet Games (Global Release Calendar) sync...');
-  const detailsCache = loadDetailsCache();
-
-  const today = getRiyadhTodayDateStr();
-  const endWindow = addDaysToDateStr(today, 730);
-
+async function fetchRawgGames(apiKey, today, endWindow, detailsCache) {
   const byAdded = await fetchAllPages(
     `https://api.rawg.io/api/games?key=${encodeURIComponent(apiKey)}&dates=${today},${endWindow}&ordering=-added&page_size=40`,
     3
@@ -611,7 +753,7 @@ async function main() {
     1
   );
 
-  const overrideRawgIds = Object.keys(VERIFIED_OVERRIDES)
+  const overrideRawgIds = Object.keys(VERIFIED_OVERRIDES_BY_ID)
     .filter((id) => id.startsWith('rawg-'))
     .map((id) => Number(id.replace('rawg-', '')))
     .filter(Boolean);
@@ -636,22 +778,17 @@ async function main() {
       }
       await sleep(160);
     } catch (err) {
-      console.warn(`  ! Override game ${rawgId} fetch failed: ${err.message}`);
+      console.warn(`  ! Override RAWG ${rawgId} fetch failed: ${err.message}`);
     }
   }
 
-  console.log(`  ✓ Collected ${rawList.length} upcoming candidate entries from RAWG`);
-
   const games = [];
-  let detailFetched = 0;
-
   for (const g of rawList) {
     const id = `rawg-${g.id}`;
     if (EXCLUDED_GAME_IDS.has(id)) continue;
 
-    const override = VERIFIED_OVERRIDES[id] || {};
+    const idOverride = VERIFIED_OVERRIDES_BY_ID[id] || {};
     const detail = await fetchAndCacheDetail(apiKey, g.id, detailsCache);
-    detailFetched += 1;
 
     const rawPlatforms = [
       ...new Set(
@@ -660,19 +797,22 @@ async function main() {
           .filter(Boolean)
       ),
     ];
+    const title = formatGameTitle(idOverride.title || g.name);
+    const tKey = normalizeTitleKey(title);
+    if (EXCLUDED_TITLE_KEYS.has(tKey)) continue;
+
+    const titleOverride = VERIFIED_OVERRIDES_BY_TITLE[tKey] || {};
+    const override = { ...titleOverride, ...idOverride };
     const platforms = override.platforms ? [...new Set(override.platforms)] : rawPlatforms;
 
-    const title = formatGameTitle(override.title || g.name);
     if (
       !override.title &&
       !override.platforms &&
       isLikelyNonGameEntry(title, detail.rawDescriptionSample || detail.descriptionAr, platforms)
     ) {
-      console.log(`  – Skipped non-game entry: ${title} (${id})`);
       continue;
     }
 
-    // Strict date hygiene: reject YYYY-12-31 placeholders automatically unless explicitly overridden
     const isTba = override.tba !== undefined ? override.tba : Boolean(g.tba || detail.tba);
     let releaseDate = null;
     if (override.releaseDate !== undefined) {
@@ -681,7 +821,6 @@ async function main() {
       const candidate = normalizeDateOnly(detail.released || g.released);
       releaseDate = candidate && !isPlaceholderDate(candidate) ? candidate : null;
     }
-
     if (releaseDate && releaseDate < today) continue;
 
     let screenshots = (g.short_screenshots || [])
@@ -689,7 +828,6 @@ async function main() {
       .filter((u) => u && u !== g.background_image)
       .slice(0, 6);
 
-    // Backfill screenshots from /games/{id}/screenshots (e.g. Witchbrook) when list response omits them
     if (screenshots.length === 0) {
       if (!detail.screenshotsFetched) {
         const fetched = await fetchRawgScreenshots(apiKey, g.id, g.background_image);
@@ -703,66 +841,124 @@ async function main() {
 
     const genre = override.genre || mapGenresToArabic(g.genres || []);
     const isDlc =
-      override.isDlc !== undefined ? override.isDlc : DLC_GAME_IDS.has(id) || isLikelyDlcTitle(title);
-    const isEarlyAccess = Boolean(override.isEarlyAccess);
-
-    const developers = override.developers || detail.developers || [];
-    const publishers = override.publishers || detail.publishers || [];
-    const rawDescriptionAr = override.descriptionAr || polishArabicText(detail.descriptionAr || '');
-    const descriptionAr =
-      rawDescriptionAr ||
-      (isEarlyAccess
-        ? `لعبة ${genre} قادمة بنسخة الوصول المبكر على ${platforms.length ? platforms.join('، ') : 'أجهزة الألعاب'}.`
-        : 'لم يُنشر وصف رسمي لهذه اللعبة بعد.');
+      override.isDlc !== undefined
+        ? override.isDlc
+        : DLC_GAME_IDS.has(id) || DLC_TITLE_KEYS.has(tKey) || isLikelyDlcTitle(title);
 
     games.push({
       id,
       rawgId: g.id,
+      igdbId: null,
       title,
       cover: g.background_image,
       screenshots,
       genre,
-      developers,
-      publishers,
+      developers: override.developers || detail.developers || [],
+      publishers: override.publishers || detail.publishers || [],
       releaseDate,
       releaseWindow: override.releaseWindow || null,
       tba: !releaseDate,
       isDlc,
-      isEarlyAccess,
+      isEarlyAccess: Boolean(override.isEarlyAccess),
       platforms,
       rating: g.metacritic || null,
-      descriptionAr,
+      hypes: 0,
+      descriptionAr: polishArabicText(override.descriptionAr || detail.descriptionAr || ''),
     });
 
-    await sleep(100);
+    await sleep(90);
   }
 
-  // Optional IGDB expansion (auto-merges by normalized title without duplicating RAWG entries)
-  const igdbGames = await fetchIgdbUpcomingGames(today, endWindow, detailsCache);
-  const existingKeys = new Set(games.map((x) => x.title.toLowerCase().replace(/[^a-z0-9]/g, '')));
-  for (const ig of igdbGames) {
-    const key = ig.title.toLowerCase().replace(/[^a-z0-9]/g, '');
-    if (existingKeys.has(key)) continue;
-    existingKeys.add(key);
-    games.push(ig);
+  console.log(`  ✓ Collected ${games.length} verified games from RAWG`);
+  return games;
+}
+
+function mergeGames(primary, secondary) {
+  const byKey = new Map();
+  for (const g of primary) {
+    byKey.set(normalizeTitleKey(g.title), g);
+  }
+  for (const g of secondary) {
+    const key = normalizeTitleKey(g.title);
+    if (!byKey.has(key)) {
+      byKey.set(key, g);
+      continue;
+    }
+    // Enrich existing record with any missing details from the secondary source
+    const existing = byKey.get(key);
+    if (g.rawgId && !existing.rawgId) existing.rawgId = g.rawgId;
+    if (g.igdbId && !existing.igdbId) existing.igdbId = g.igdbId;
+    if (!existing.developers?.length && g.developers?.length) existing.developers = g.developers;
+    if (!existing.publishers?.length && g.publishers?.length) existing.publishers = g.publishers;
+    if (!existing.screenshots?.length && g.screenshots?.length) existing.screenshots = g.screenshots;
+    if (!existing.descriptionAr && g.descriptionAr) existing.descriptionAr = g.descriptionAr;
+    if (!existing.releaseDate && g.releaseDate) {
+      existing.releaseDate = g.releaseDate;
+      existing.tba = false;
+    }
+    if (!existing.releaseDate && !existing.releaseWindow && g.releaseWindow) {
+      existing.releaseWindow = g.releaseWindow;
+    }
+    if (g.isDlc) existing.isDlc = true;
+    if (g.isEarlyAccess) existing.isEarlyAccess = true;
+    if (g.platforms?.length) {
+      existing.platforms = [...new Set([...existing.platforms, ...g.platforms])];
+    }
+  }
+  return [...byKey.values()];
+}
+
+async function main() {
+  loadEnv();
+  const rawgKey = process.env.RAWG_API_KEY;
+  if (!rawgKey) {
+    console.error('❌ RAWG_API_KEY is missing. Add it to .env locally or GitHub Secrets.');
+    process.exit(1);
   }
 
-  // Append verified official games not yet indexed on RAWG/IGDB (e.g. Armatus)
-  for (const supp of SUPPLEMENTAL_GAMES) {
-    if (supp.releaseDate && supp.releaseDate < today) continue;
-    const key = supp.title.toLowerCase().replace(/[^a-z0-9]/g, '');
-    if (existingKeys.has(key)) continue;
-    existingKeys.add(key);
-    games.push(supp);
+  console.log('🌊 Starting Muheet Games (IGDB + RAWG Global Calendar) sync...');
+  const detailsCache = loadDetailsCache();
+
+  const today = getRiyadhTodayDateStr();
+  const endWindow = addDaysToDateStr(today, 730);
+
+  const [igdbGames, rawgGames] = await Promise.all([
+    fetchIgdbUpcomingGames(today, endWindow, detailsCache),
+    fetchRawgGames(rawgKey, today, endWindow, detailsCache),
+  ]);
+
+  // Prefer IGDB as primary source (cleaner precision & broader platforms), enriched by RAWG
+  const merged = mergeGames(igdbGames, rawgGames);
+
+  // Translate any newly added IGDB summaries not yet cached (up to 180 per sync run)
+  const translated = await translateBatchWithCache(merged, detailsCache, 180);
+  if (translated > 0) {
+    console.log(`  ✓ Translated ${translated} new game descriptions to Arabic`);
   }
 
-  // Sort strictly chronologically: confirmed upcoming dates soonest-first, then releaseWindow, then TBA
+  // Strip internal fields & ensure honest fallback descriptions
+  const games = merged
+    .map(({ _rawSummary, _cacheKey, hypes, ...clean }) => ({
+      ...clean,
+      descriptionAr:
+        polishArabicText(clean.descriptionAr || '') ||
+        (clean.isEarlyAccess
+          ? `لعبة ${clean.genre} قادمة بنسخة الوصول المبكر على ${clean.platforms.length ? clean.platforms.join('، ') : 'أجهزة الألعاب'}.`
+          : 'لم يُنشر وصف رسمي لهذه اللعبة بعد.'),
+    }))
+    // Re-apply explicit ID/title exclusions safely
+    .filter((g) => !EXCLUDED_GAME_IDS.has(g.id) && !EXCLUDED_TITLE_KEYS.has(normalizeTitleKey(g.title)));
+
+  // Sort strictly chronologically: confirmed exact dates soonest-first, then releaseWindow, then TBA
   games.sort((a, b) => {
     if (a.releaseDate && !b.releaseDate) return -1;
     if (!a.releaseDate && b.releaseDate) return 1;
     if (!a.releaseDate && !b.releaseDate) {
       if (a.releaseWindow && !b.releaseWindow) return -1;
       if (!a.releaseWindow && b.releaseWindow) return 1;
+      if (a.releaseWindow && b.releaseWindow && a.releaseWindow !== b.releaseWindow) {
+        return a.releaseWindow.localeCompare(b.releaseWindow, 'ar');
+      }
       return a.title.localeCompare(b.title);
     }
     return a.releaseDate.localeCompare(b.releaseDate) || a.title.localeCompare(b.title);
@@ -770,7 +966,7 @@ async function main() {
 
   saveDetailsCache(detailsCache);
 
-  const sources = igdbGames.length > 0 ? ['RAWG.io', 'IGDB'] : ['RAWG.io'];
+  const sources = igdbGames.length > 0 ? ['IGDB', 'RAWG.io'] : ['RAWG.io'];
   const payload = {
     updatedAt: new Date().toISOString(),
     source: sources.join(' + '),
@@ -785,7 +981,7 @@ async function main() {
   fs.mkdirSync(path.dirname(PUBLIC_OUT_FILE), { recursive: true });
   fs.writeFileSync(PUBLIC_OUT_FILE, serialized, 'utf8');
 
-  console.log(`✅ Saved ${games.length} verified global games (${sources.join(' + ')}, processed ${detailFetched} RAWG details)`);
+  console.log(`✅ Saved ${games.length} verified global games (${sources.join(' + ')}) to liveCache.json`);
 }
 
 main().catch((err) => {
