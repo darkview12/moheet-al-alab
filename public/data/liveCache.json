@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T12:31:28.059Z",
+  "updatedAt": "2026-12-30T23:15:53.801Z",
   "source": "IGDB + RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 318,
+  "totalGames": 322,
   "games": [
     {
       "id": "arcanadea-gleam-gatherers",
@@ -485,6 +485,40 @@
       "descriptionAr": "تجربة غامرة مليئة بالإثارة مع نظام مهارات مبتكر يسمح لك بصياغة شجرة المهارات الخاصة بك. أطلق العنان للإمكانات الحقيقية لشخصيتك، مما يوفر لك تجربة دائمة التطور."
     },
     {
+      "id": "super-smoothie",
+      "rawgId": null,
+      "igdbId": 439461,
+      "title": "Super Smoothie",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3r0.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tm1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tm3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tm4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tm5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tm6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tm2.jpg"
+      ],
+      "genre": "ألغاز • آركيد",
+      "developers": [
+        "Leuvsion"
+      ],
+      "publishers": [
+        "Leuvsion"
+      ],
+      "releaseDate": "2027-01-13",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "iOS"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=sAZyHQg6fjg",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "13z-the-zodiac-trials",
       "rawgId": null,
       "igdbId": 301031,
@@ -746,7 +780,7 @@
     },
     {
       "id": "ananta",
-      "rawgId": 994083,
+      "rawgId": null,
       "igdbId": 262712,
       "title": "Ananta",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw7e.jpg",
@@ -782,7 +816,7 @@
         "انانتا",
         "أنانتا"
       ],
-      "descriptionAr": "كانت ANANTA تُعرف سابقًا باسم Project Mugen، وهي لعبة تقمص أدوار حضرية مجانية في عالم مفتوح تدور أحداثها في مدينة Nova. يصبح اللاعبون القائد الجديد لفريق عمل خاص، ويتنقلون بين الشخصيات والأدوار المختلفة، ويحاربون التهديدات الخفية، ويستكشفون بحرية مدينة حية مليئة بالأنشطة والمركبات والأحداث غير المتوقعة. سيتم إطلاقها عالميًا في 15 يناير 2027 لأجهزة الكمبيوتر الشخصية وPlayStation 5 وiOS وAndroid."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "fit-boxing-touken-ranbu-shutsujin-exercise-honmaru",
@@ -851,7 +885,7 @@
     },
     {
       "id": "stranger-than-heaven",
-      "rawgId": 1018094,
+      "rawgId": null,
       "igdbId": 325599,
       "title": "Stranger Than Heaven",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobu6l.jpg",
@@ -883,7 +917,7 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=-hihuPFku9I",
       "searchAliases": [],
-      "descriptionAr": "قصة ملحمية مليئة بالإثارة والمغامرة مدتها خمسون عامًا، تدور أحداثها حول رجال ليس لديهم مكان يذهبون إليه، ويكافحون بشدة للعثور على منزل. استخدم العنف الشديد للبقاء على قيد الحياة، واستخدم المواهب الموسيقية لتزدهر كرجل استعراض عبر خمس مدن وعصور في اليابان الحديثة."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "tankrat",
@@ -1020,40 +1054,6 @@
       "descriptionAr": "Curse of the Crimson Stag هي لعبة إثارة وغموض يحركه قصة تستكشف فيه خطًا غير واضح بين الأحداث الخارقة للطبيعة والمأساة الماضية. اكتشف السبب الذي أدى إلى التخلي عن فندق Whiteroot Hotel الفاخر. تحكي الأسطورة المحلية عن روح غاضبة تعرف باسم الأيل القرمزي..."
     },
     {
-      "id": "polyaris",
-      "rawgId": 1021515,
-      "igdbId": null,
-      "title": "POLYARIS",
-      "cover": "https://media.rawg.io/media/screenshots/0f2/0f2a47d0445fef1b82a6b0e42e602d66.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/005/0054349d6c344b42a60e4fec5ebc6d58.jpg",
-        "https://media.rawg.io/media/screenshots/0e5/0e50800778ae2b32bc3f05d5c0d48fcf.jpg",
-        "https://media.rawg.io/media/screenshots/8e3/8e3c6a3577467892e9bb6235bedcc95f.jpg",
-        "https://media.rawg.io/media/screenshots/2fa/2fa8974b8b06da690f489bc03f8a81ca.jpg",
-        "https://media.rawg.io/media/screenshots/8f7/8f7bff5432389f43302720548d184ec2.jpg",
-        "https://media.rawg.io/media/screenshots/db9/db998040b94b61ba954fd94d453cbb4b.jpg"
-      ],
-      "genre": "ألعاب فيديو",
-      "developers": [
-        "Magic Pie"
-      ],
-      "publishers": [
-        "Magic Pie"
-      ],
-      "releaseDate": "2027-01-18",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [],
-      "descriptionAr": "نداء القطب الشمالي. أنت مستكشف ومهندس قطبي وجد نفسه في المكان الخطأ في الوقت الخطأ، في مكان ما في أقصى الشمال، على طول الحدود بين النرويج وروسيا. تنفجر قنبلة نووية، لكن وجودك في القطب الشمالي في ذلك الوقت يجنبك التأثير المباشر. تحطمت طائرتك، ولكن بفعل القدر، ستنجو. تم فقدان كل الاتصال بالعالم الخارجي، واختفى الأشخاص الذين كانوا يعيشون في مكان قريب في ظروف غامضة. الآن كل ما لديك هو جهاز راديو، والأنهار الجليدية الذائبة، والغموض الذي ينتظر الكشف عنه. ميزات اللعبة: وضعان للعبة: وضع البقاء على قيد الحياة الذي لا نهاية له ووضع القصة. نظام تزلج فريد من نوعه لعبور الحياة البرية في القطب الشمالي. آليات شاملة للبقاء على قيد الحياة في فصل الشتاء: إدارة درجة حرارة جسمك، واختيار الملابس المناسبة، وتتبع الجوع والعطش، واستخدام النار للبقاء دافئًا، وطهي الطعام، والتكيف مع الطقس المتغير ودورات النهار والليل. صيد السمك. الملاحة بالقارب لاستكشاف الممرات المائية المتجمدة."
-    },
-    {
       "id": "catfinity",
       "rawgId": null,
       "igdbId": 436281,
@@ -1089,7 +1089,7 @@
     },
     {
       "id": "shutter-story",
-      "rawgId": 1021136,
+      "rawgId": null,
       "igdbId": 358396,
       "title": "Shutter Story",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjhp.jpg",
@@ -1119,80 +1119,11 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=5lZ2lQvdoag",
       "searchAliases": [],
-      "descriptionAr": "صديقك المفضل إيلي مقتنع بأن عائلته مسكونة بالأشباح. في البداية أنت لا تصدقه. ولكن بعد ذلك يظهر لك الصور. يرفض والدا إيلي الأمر باعتباره خيالًا مفرطًا. فهو يحتاج إلى أدلة أوضح. كمحرر صور ناشئ، هذا هو المكان الذي تدخل فيه. الجدران لها عيون... ووجوه استخدم أحدث برامج SpectralAware™ 2.1 لتحليل صور عائلة Eli ومقاطع الفيديو المنزلية. اضبط التعرض والتباين والضوضاء، واستخدم مرشحات مختلفة للكشف عن الأهوال المختبئة على مرأى من الجميع. الاختيارات لها عواقب بمساعدة دليل مفصل، قم بتصنيف النتائج التي توصلت إليها إلى فئات مختلفة - الظهورات، وSimulacra، والأضواء الغريبة، والكيانات الشيطانية، والمزيد. من المهم أن تقوم بالأمر بشكل صحيح، لأن الأخطاء لها عواقب - فمصير إيلي وعائلته يعتمد على إجاباتك. الرعب الوراثي قم بتجميع تاريخ العائلة معًا - وإذا كنت ملتزمًا - السبب الحقيقي وراء المطاردة، الموروثة والمنتقلة من جيل إلى جيل."
-    },
-    {
-      "id": "titan-quest-2",
-      "rawgId": 469645,
-      "igdbId": null,
-      "title": "Titan Quest 2",
-      "cover": "https://media.rawg.io/media/games/233/233b58ed99520a1e0b19109f7263f011.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/0e6/0e62ae82b8bb9524154c9ef967b20262.jpg",
-        "https://media.rawg.io/media/screenshots/d07/d07f6c9fcc50635dfa184f74acc3722e.jpg",
-        "https://media.rawg.io/media/screenshots/4f2/4f2f8d17f18f6ab9227bf055d222b7fc.jpg"
-      ],
-      "genre": "أكشن • تقمص أدوار",
-      "developers": [
-        "Grimlore Games"
-      ],
-      "publishers": [
-        "THQ Nordic"
-      ],
-      "releaseDate": "2027-01-19",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "PS5",
-        "Xbox"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [
-        "تيتان كويست"
-      ],
-      "descriptionAr": "نيميسيس، إلهة الانتقام، خرجت عن السيطرة. إنها تفسد خيوط القدر وتعاقب كل من يعارضها. احمل سلاحك، وحارب إلى جانب الآلهة، وغيّر المصير نفسه في لعبة Titan Quest 2، وهي لعبة تقمص أدوار مستوحاة من الأساطير اليونانية."
-    },
-    {
-      "id": "pry-into-the-void",
-      "rawgId": 1021123,
-      "igdbId": null,
-      "title": "Pry Into the Void",
-      "cover": "https://media.rawg.io/media/screenshots/e54/e5469001913de40130f5f76100baa5bf.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/4e9/4e99085e35c3ff06b6a100f22f4ea17c.jpg",
-        "https://media.rawg.io/media/screenshots/8b8/8b851aadd40dd67138d386cb47b9ee3f.jpg",
-        "https://media.rawg.io/media/screenshots/a4f/a4fd21cfa8d67db4947b8abfe0a204cb.jpg",
-        "https://media.rawg.io/media/screenshots/819/819afa7649624862acad6cc890bba2c8.jpg",
-        "https://media.rawg.io/media/screenshots/084/084c86ad6d90ebd881c7aedf837201f1.jpg",
-        "https://media.rawg.io/media/screenshots/59f/59fed7187f399b9e58c9fb7a09092330.jpg"
-      ],
-      "genre": "ألعاب فيديو",
-      "developers": [
-        "Ernest Placido"
-      ],
-      "publishers": [
-        "DANGEN Entertainment"
-      ],
-      "releaseDate": "2027-01-20",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [],
-      "descriptionAr": "اقتحم قلوب الوحوش والناس في لعبة تقمص الأدوار القاتمة هذه التي تهدف إلى ترويض الوحوش. العالم يموت. بصفتك جوزيف، الشاب الشاب المنجذب إلى أعماق الفراغ، يجب عليك النزول إلى هاوية متحللة لمواجهة القوة الوحشية التي تستنزف كل أشكال الحياة من العالم. مسلحًا بالقدرة على اختراق قلوب الوحوش، ستتمكن من تجنيد حلفاء أقوياء من خلال الكشف عن مخاوفهم ورغباتهم وقناعاتهم - ليس من خلال القوة وحدها، ولكن من خلال الفهم. ولكل روح قصة. كل خيار له عواقب. استكشف قصة متفرعة تشكلها معضلات أخلاقية صعبة تتحدى معتقدات جوزيف ومعتقداتك. في عالم حيث القليل من الخير أو الشر محض، إلى أي مدى أنت على استعداد للذهاب للوصول إلى الجزء السفلي من الفراغ؟ المميزات قم بتجنيد الوحوش من خلال المحادثة من خلال التفاوض مع أرواحهم ومواجهة المعضلات الأخلاقية الفريدة بدلاً من هزيمتهم ببساطة. أتقن القتال الاستراتيجي القائم على الأدوار المستوحى من ألعاب تقمص الأدوار الكلاسيكية لترويض الوحوش."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "usual-june",
-      "rawgId": 973370,
+      "rawgId": null,
       "igdbId": 279615,
       "title": "Usual June",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9e.jpg",
@@ -1222,7 +1153,7 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=oV7bBBnZSbs",
       "searchAliases": [],
-      "descriptionAr": "كان من المفترض أن تكون عطلة صيفية هادئة: العمل في وظائف غريبة، والتسكع مع أصدقائها الجدد، والتحدث مع الأشباح. بدلاً من ذلك، تقوم جون بالتحقيق في أحلك أسرار Fen Harbour، ومحاربة المخلوقات الطيفية، وإلغاء كارثة الزمكان قبل أن ينهار الوجود نفسه ويصبح كل شيء هادئًا إلى الأبد. اتبع جون وأصدقائها الجدد (أحياء وموتى) وهم يحققون في التاريخ السري للمدينة الممتد لقرن من الزمان، ويستكشفون سلسلة متواصلة متعددة الأبعاد، ويستردون أنفسهم في المقبرة، ويدافعون عن أنفسهم ضد الوحوش الضخمة القادمة من خارج نطاق شاحب، ويصرفون أسئلة والديهم حول ما يفعلونه بعد التخرج. Usual June هي لعبة مغامرات وحركة من منظور الشخص الثالث مع قتال محموم ومرن وطاقم بارع وقصة مؤامرة أصلية تتسم بنفس القدر من الرعب والمضحك واللطيف."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "arizona-sunshine",
@@ -1262,7 +1193,7 @@
     },
     {
       "id": "broken-sword-the-smoking-mirror-reforged",
-      "rawgId": 1021412,
+      "rawgId": null,
       "igdbId": 372335,
       "title": "Broken Sword: The Smoking Mirror - Reforged",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbvm.jpg",
@@ -1295,7 +1226,7 @@
         "السيف المكسور",
         "ريماستر"
       ],
-      "descriptionAr": "انطلق في مغامرة غير عادية في \"Broken Sword - The Smoking Mirror: Reforged\"، وهي نسخة محسنة على نطاق واسع من النسخة الأصلية الكلاسيكية الحائزة على جوائز متعددة. أثناء التحقيق في عصابة مخدرات لا تعرف الرحمة، يصادف الصحفي \"نيكو كولارد\" بشكل غير متوقع قطعة أثرية قديمة. لا يمكنها أن تعرف أن حجر السج المنحوت بشكل مزخرف سيقودها ورفيقها المغامر جورج ستوبارت، إلى مغامرة غامضة من المؤامرات والخداع، حيث يجب عليهم التغلب على القوى القوية والخصوم الذين لن يتوقفوا عند أي شيء لتحقيق طموحاتهم الشريرة. تم اكتشاف العذاب والإرهاب، وطقوس التضحية، والمذبحة الدموية تحت ستار من غموض المايا. الاختطاف والكنز المسروق وعلم الفلك وبارون المخدرات القاتل هي أقل ما يقلق الثنائي، حيث تهدد القوى الإلهية بإبادة البشرية! تعتبر الأعصاب والمكر والمكر ضرورية للتغلب على هذه المغامرة الجذابة، والتي من المؤكد أنها ستتركك بعقل مبهج وقلب نابض."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "calx",
@@ -1336,7 +1267,7 @@
     },
     {
       "id": "crystals-of-irm",
-      "rawgId": 1020761,
+      "rawgId": null,
       "igdbId": 177742,
       "title": "Crystals of Irm",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co63vd.jpg",
@@ -1365,11 +1296,11 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=dk8sGY6tWzA",
       "searchAliases": [],
-      "descriptionAr": "العرض التوضيحي لـ Crystals Of Irm متاح هنا Crystals Of Irm هو تعريف لعبة تقمص الأدوار للمدرسة القديمة. يجمع هذا النهج بين عناصر Dungeon Crawler من وقت طويل منسي مع خريطة Overworld الكلاسيكية لاستكشاف ما تعرفه من الأساطير مثل Ultima. يتم تقريب ذلك بنظام قتالي يسهل تعلمه ولكن يصعب إتقانه. استكشف مع أبطالك الثلاثة عالم Irm وقم بزيارة العديد من مناطق البلاد، وتعمق في الزنزانات أكثر من أي شخص آخر وواجه الوحوش القاتمة بالأسفل! اليوم، فقط الأساطير تحيط ببلورات إيرم. البلورة الحمراء للجبال - كانت ذات يوم نارًا كبيرة. البلورة الزرقاء - كانت ذات يوم رمزًا للمعرفة في الأكاديمية الأبدية. والكريستال الأخضر كان ذات يوم شفيعًا للغابات التي لا نهاية لها. لقد اختفوا جميعًا من العالم لفترة طويلة جدًا. ولكن هناك أسطورة تقول أنه سيتم لم شملهم. لذلك ربما لم يضيعوا إلى الأبد..."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "forza-horizon-6-racers-paradise",
-      "rawgId": 1021186,
+      "rawgId": null,
       "igdbId": 422303,
       "title": "Forza Horizon 6: Racers Paradise",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxcx.jpg",
@@ -1403,7 +1334,7 @@
       "searchAliases": [
         "فورزا"
       ],
-      "descriptionAr": "اكتشف أوكيناوا، جنة المتسابقين الاستوائية في احتفال مبهج بالضوء والسرعة. أثبت نفسك في سباقات خروج المغلوب المثيرة واربح مكانك في قمة أربعة مشاهد سباقات متنوعة لتحصل على الحق في تحدي Tae-jun Kinjo، \"أسطورة الجنوب\" الذي لم يهزم، في حملة جديدة تمامًا. أضئ شوارع أوكيناوا بـ 10 سيارات جديدة استثنائية، بما في ذلك سيارة فيراري SF90 XX Stradale موديل 2024 المذهلة. تتطلب لعبة Forza Horizon 6، وتُباع بشكل منفصل."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "halloween-hellweave",
@@ -1514,7 +1445,7 @@
     },
     {
       "id": "lelu",
-      "rawgId": 1020693,
+      "rawgId": null,
       "igdbId": 321877,
       "title": "Lelu",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99zu.jpg",
@@ -1527,9 +1458,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuemt.jpg"
       ],
       "genre": "ألغاز • مغامرة",
-      "developers": [
-        "jamierowan"
-      ],
+      "developers": [],
       "publishers": [
         "Super Rare Originals"
       ],
@@ -1546,11 +1475,11 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=sucnl2p8o-M",
       "searchAliases": [],
-      "descriptionAr": "حرك معداتك لمغامرة آسرة أحادية اللون حيث تلعب بشخصية Lelu، وهي لعبة صغيرة ولكنها مصممة على شكل الساعة والتي اكتسبت وعيًا ووجدت طعمًا للحرية! انتقل عبر مصنع الألعاب، وهو برج متاهة مليء بالألغاز والفخاخ التي نصبها حارس المصنع غريب الأطوار. استخدم ذكائك وخفة الحركة للتغلب على التحديات، بدءًا من الأحزمة الناقلة والدوائر الكهربية وحتى الألعاب الواعية والعملاقة الشاهقة. أثناء تعمقك في العالم، اكتشف القدرات المخفية لمساعدتك في سعيك، إلى جانب مجموعة متنوعة من الأسرار والألعاب الأخرى التي تشاركك رغبتك في الحرية. هل ستجد طريقك إلى المخرج بعيد المنال، أم أنك ستكون مجرد لعبة أخرى على الرف؟ المميزات حارب الألعاب الواعية وعمالقة الساعة العملاقين اكتشف مجموعة متنوعة من القدرات الفريدة لمساعدتك في مهمتك قم بحل الألغاز وتغلب على العقبات الغادرة في مصنع ألعاب مهجور"
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "panzer-dragoon-zwei-remake",
-      "rawgId": 1021124,
+      "rawgId": null,
       "igdbId": 113351,
       "title": "Panzer Dragoon Zwei: Remake",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawdi.jpg",
@@ -1589,7 +1518,7 @@
         "بانزر دراقون",
         "ريميك"
       ],
-      "descriptionAr": "تقمص دور جان جاك لوندي، الفارس الشاب الذي ينطلق مع رفيقه الاستثنائي - تنين يُدعى Lagi - في رحلة خطيرة مليئة بالمعارك والاكتشافات وأسرار الحضارات القديمة. تظل طريقة اللعب لعبة تصويب موجهة المسار كلاسيكية - قتال سريع الوتيرة حيث تضرب الأعداء باستخدام كل من مسدس Lundi وأشعة الليزر المدمرة من Lagi. مع وجود الهجوم الهائج تحت تصرفك، حتى أصعب المواجهات قد تتحول لصالحك. الميزات الرئيسية: مقدمة السلسلة: تدور أحداث القصة قبل 20 عامًا من أحداث أول لعبة Panzer Dragoon. تطور التنين: يعتمد نمو Lagi على أسلوب لعبك وأدائك القتالي. التصويب الديناميكي موجه المسار: حركة سريعة ومواجهات مكثفة ومعارك زعماء ملحمية. المسارات المتفرعة: مسارات متعددة على المستويات تزيد من إمكانية إعادة اللعب. هجوم هائج: أطلق العنان لقوة مدمرة لقلب مجرى المعركة."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "talaka",
@@ -1728,40 +1657,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=ClEpt-toow8",
       "searchAliases": [],
       "descriptionAr": "انطلق في لعبة تقمص أدوار تعتمد على الخيال العلمي Roguelike Turn-Based مع قتال تكتيكي. كن قائدًا لسفينة شحن، وقم بتسليم البضائع عبر الفضاء السحيق، وإدارة طاقمك، وترقية سفينتك، ومحاربة السفن الحربية الفضائية، وبناء سمعتك. كل يوم يجلب مغامرة جديدة. الفضاء لا يظهر أي رحمة."
-    },
-    {
-      "id": "ardenfall",
-      "rawgId": 1021137,
-      "igdbId": null,
-      "title": "Ardenfall",
-      "cover": "https://media.rawg.io/media/screenshots/4fb/4fb4ae883cad00b1dedc94f965dbfd4a.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/e22/e229569fa4933034cd2d4c7c4a3dbdfc.jpg",
-        "https://media.rawg.io/media/screenshots/850/85097ea149c3fa66ab0cf3a0cc450f4e.jpg",
-        "https://media.rawg.io/media/screenshots/32e/32e3c27e91dc57454a96fbbd8f5480ac.jpg",
-        "https://media.rawg.io/media/screenshots/b85/b8502840d26ea3d8689f398f694bb4d4.jpg",
-        "https://media.rawg.io/media/screenshots/7b0/7b0f6ab755edfa65ec435d2191ec47a8.jpg",
-        "https://media.rawg.io/media/screenshots/42c/42c10aa17c98c96771ec73e3eca2146a.jpg"
-      ],
-      "genre": "ألعاب فيديو",
-      "developers": [
-        "Spellcast Studios"
-      ],
-      "publishers": [
-        "Spellcast Studios"
-      ],
-      "releaseDate": "2027-01-24",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [],
-      "descriptionAr": "Ardenfall هي لعبة تقمص الأدوار وعالم مفتوح وغامرة تدور أحداثها في عالم غريب لا يرحم. العب بشخصية المسافر، وهو شخص غريب ليس له أصدقاء ولا أعداء. انغمس في شفرات اللهب والصقيع الغامضة، وقم بتحضير الجرعات لتأخذك إلى السماء، وسيطر على عالم بلا قواعد. كن حذرًا - يمكن ذبح أي كائن حي في هذا العالم، وليس بدون عواقب. استكشف الأراضي الغريبة والمذهلة تتميز جزيرة Ardenfall بمناظر طبيعية متنوعة من السهول العاصفة والأراضي الرطبة المغمورة بالمياه والآثار القديمة والكهوف المتعرجة. أثناء استكشافك للعالم المفتوح المدمج والأبراج المحصنة المظلمة العميقة، ستكتشف أسرارًا لا حصر لها ووحوشًا خطيرة وشخصيات مثيرة للاهتمام. ضع بصمتك على عالم متغير عندما تكمل المهام وتساعد الفصائل المختلفة، ستؤثر قراراتك على عالم Ardenfall. سوف تتغير اقتصاديات المناطق حسب تأرجح نصلك، وسوف يتذكر المواطنون قراراتك."
     },
     {
       "id": "street-fighter-6-year-4-tifa",
@@ -1933,7 +1828,7 @@
     },
     {
       "id": "prison-of-husks",
-      "rawgId": 1021086,
+      "rawgId": null,
       "igdbId": 269682,
       "title": "Prison of Husks",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3yw.jpg",
@@ -1963,7 +1858,7 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=iM2eYA0GO-g",
       "searchAliases": [],
-      "descriptionAr": "ابحث عن حبيبك. استيقظ في ليسيان - الحياة الآخرة السماوية التي رسمتها يد قلب نقي. لقد وجدت روحك وعاءها الجديد هنا، ولكن كل ما تبقى من حولك هو منظر طبيعي مهجور ينهار الآن تحت قدميك. ما الذي جعل رسامها يستريح؟ أين حبك؟ كسر القلوب، إصلاح القلوب. تحدي مجموعة متنوعة من الأعداء الأشرار، بدءًا من الدمى الماكرة وحتى الوحوش المصبوغة المتحللة. رغباتهم التي لم تتحقق لا تزال قائمة، ولكن يجب أن تجد العزم. أثناء اجتيازك لهذا العالم، يمكنك مساعدة النفوس الطيبة في تهدئة قلوبهم المؤلمة. ومع ذلك، ليس الجميع صديقك. ليسيان مليئة بالرؤساء المحبوبين الذين تحولوا إلى رغبة لا تنتهي. فستان مناسب للمناسبة أشعل الشعلة بداخلك من خلال المشاركة في القتال. قم بتغذية الأدرينالين الخاص بك لتعزيز الأضرار التي لحقت بك. تصدى للهجمات بتوقيت دقيق للعثور على الفتحات الخاصة بك. يقدم العالم ترسانة من المعدات لاكتشافها وتجربتها. سواء كان الأمر يتعلق بالمسدسات أو السحر، قم بضبط دميتك من الشفرة إلى البروش."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "rockbeasts",
@@ -2076,42 +1971,8 @@
       "descriptionAr": "ارجع إلى عالم القصص، أو ادخله للمرة الأولى، في لعبة تقمص أدوار حيث تحدد اختياراتك المغامرة، ويتبع الراوي الساخر كل انتصاراتك وكوارثك، وستجمع بين السيوف والشعوذة والقوى المرنة القائمة على البطاقات للعثور على طريق البطل الذي سينقذ العالم!"
     },
     {
-      "id": "eyes-of-the-elderwood",
-      "rawgId": 1021122,
-      "igdbId": null,
-      "title": "Eyes Of The ElderWood",
-      "cover": "https://media.rawg.io/media/screenshots/81a/81a992ae945ab3b8a3ab6dd08973a70d.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/a19/a1931a619dd56fe622ae17f0f7c2771b.jpg",
-        "https://media.rawg.io/media/screenshots/d13/d13c040ab57907398570141c8d7060c1.jpg",
-        "https://media.rawg.io/media/screenshots/917/9175dd87e559c6137043397b1640bac1.jpg",
-        "https://media.rawg.io/media/screenshots/5e9/5e9ce05bf5c4ff683b6c751b5e9df1dd.jpg",
-        "https://media.rawg.io/media/screenshots/018/0186773c7bbfb2048e97f0e2f79b64e7.jpg",
-        "https://media.rawg.io/media/screenshots/cbd/cbd816205090a4f3f58fca49be60a24a.jpg"
-      ],
-      "genre": "ألعاب فيديو",
-      "developers": [
-        "Virtual Sanctuary"
-      ],
-      "publishers": [
-        "Forever Entertainment"
-      ],
-      "releaseDate": "2027-01-28",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [],
-      "descriptionAr": "يتوفر الإصدار التجريبي من Eyes Of The ElderWood هنا Eyes Of The ElderWood هي لعبة رعب ومغامرة من منظور الشخص الأول مستوحاة من الفولكلور الكاشوبى. بالاعتماد على الأساطير والمعتقدات والطقوس الإقليمية، تستكشف اللعبة عالمًا لم تختفي فيه القصص القديمة تمامًا. بينما تستكشف الأماكن التي شكلتها الخرافات والتقاليد المنسية، يبدأ الفولكلور في اتخاذ شكل أكثر حرفية وخطورة. يجمع القتال بين السحر والأسلحة النارية، مما يسمح لك بالتكيف مع المواقف المختلفة. يتم رسم التعويذات يدويًا ويمكن استخدامها أثناء القتال وعند التفاعل مع البيئة. يمكنهم الكشف عن العناصر المخفية أو التلاعب بالأشياء أو إضعاف التهديدات الخارقة للطبيعة. لمزيد من المواجهات المباشرة، يوفر المسدس طريقة تقليدية للرد. يصبح استخدام كلتا الأداتين معًا أمرًا ضروريًا حيث يتفاعل الأعداء بشكل مختلف مع الأسلحة السحرية والمادية. تأتي المخلوقات التي تواجهها من المعتقدات والأساطير والأساطير المحلية الكاشوبية. كل شيطان له مظهره وسلوكه وخلفيته الدرامية."
-    },
-    {
       "id": "fate-extra-record",
-      "rawgId": 964145,
+      "rawgId": null,
       "igdbId": 142911,
       "title": "Fate/Extra Record",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctkz.jpg",
@@ -2146,7 +2007,7 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=pDwHvFIzFZA",
       "searchAliases": [],
-      "descriptionAr": "Fate/EXTRA Record هو تاريخ الحرب التي خاضها السحرة المعاصرون الذين يراهنون بوجودهم على الروابط التي يشكلونها والرغبات التي يحملونها. تتكشف هذه القصة العاطفية بأسلوب فني أنيق مُعاد تصوره ونظام معركة استراتيجي جديد. أول لعبة تقمص أدوار حقيقية في سلسلة Fate تولد من جديد! معلومات إضافية: طبعة جديدة من 2010s Fate/Extra على PSP بواسطة TYPE-MOON studio BB، تم الإعلان عنها في الأصل في عام 2020. ستتميز طريقة اللعب بتغييرات كبيرة، من بينها استبدال ميكانيكي Rock-Paper-Scissor الأصلي بأوامر عمل تستهلك AP. تم إعادة تصميم الرسومات بالكامل من البداية. ستعود العديد من الشخصيات من Fate/Extra الأصلية، مثل Sabre وArcher وCaster وRider وHakuno Kishinami (كل من الأبطال الذكور والإناث) وTohsaka Rin وMatou Shinji وRani VIII."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "i-want-to-play-the-villain",
@@ -2187,7 +2048,7 @@
     },
     {
       "id": "metroid-ravenous",
-      "rawgId": 1019941,
+      "rawgId": null,
       "igdbId": 408719,
       "title": "Metroid Ravenous",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvge.jpg",
@@ -2372,7 +2233,7 @@
     },
     {
       "id": "until-dawn-2",
-      "rawgId": 1018058,
+      "rawgId": null,
       "igdbId": 404058,
       "title": "Until Dawn 2",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvjf.jpg",
@@ -2406,7 +2267,7 @@
         "أنتيل داون",
         "حتى الفجر"
       ],
-      "descriptionAr": "\"هل أنت مستعد للموت من أجل الإعجابات؟ انضم إلى فريق من صائدي الأشباح الطموحين وهم يطاردون هدفهم الفيروسي التالي في جزيرة نائية تطاردها قصة امرأة مرعبة عن شيء أكثر قتامة بكثير مما تفاوضوا عليه. عندما تبدأ الحكاية في الظهور بطرق مرعبة، سيتطلب البقاء على قيد الحياة أكثر من مجرد إشارة قوية للخروج من الجزيرة على قيد الحياة. حياتهم بين يديك. اجعل كل خيار مهمًا."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "virtual-encore",
@@ -2711,7 +2572,7 @@
     },
     {
       "id": "metro-2039",
-      "rawgId": 1017176,
+      "rawgId": null,
       "igdbId": 398225,
       "title": "Metro 2039",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxor.jpg",
@@ -2869,40 +2730,6 @@
         "الفضائي"
       ],
       "descriptionAr": "إنهم هنا هي قصة رعب من منظور الشخص الأول تدور أحداثها حول صحفي شهد عملية اختطاف كائن فضائي في مزرعة Grayswood. استكشف المنطقة مسلحًا بمصباح يدوي. التقط صورًا للأدلة على وجود كائنات فضائية واكتشف الحقيقة المرعبة."
-    },
-    {
-      "id": "outward-2",
-      "rawgId": 1011366,
-      "igdbId": null,
-      "title": "Outward 2",
-      "cover": "https://media.rawg.io/media/screenshots/4f5/4f5af616d4835a604ec324a25d78095d.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/759/759c2bb98668bffe1b46c85fd612f1ad.jpg",
-        "https://media.rawg.io/media/screenshots/2b0/2b0c66994bc576a8f249fe9f6ba488e4.jpg",
-        "https://media.rawg.io/media/screenshots/d3f/d3f3fc6976f10d941970532a6ac1862c.jpg"
-      ],
-      "genre": "مغامرة • أكشن",
-      "developers": [
-        "Nine Dots Studio"
-      ],
-      "publishers": [
-        "Nine Dots Publishing"
-      ],
-      "releaseDate": "2027-02-08",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": true,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [
-        "اوتوارد",
-        "أوتوارد"
-      ],
-      "descriptionAr": "Outward 2 هي لعبة تقمص الأدوار مليئة بالتحديات وتحتوي على عناصر البقاء على قيد الحياة، وتركز على تجربة واقعية. ليس هناك إمساك باليد، ولا مواجهات متدرجة، ولا بركات إلهية تجعلك تتفوق على أعدائك. تناول وجبتك، وتحقق من خريطتك، واحمل حقيبة ظهرك: تنتظرك مغامرة مجزية لا ترحم. لقد صممنا Outward 2 لتكون المحاكاة النهائية لحياة المغامر. إنه يقدم رحلة إنسانية معقولة ومترابطة وعميقة تكتمل بكل الصعوبات التي تصاحبها. لكن لا تقلق: سيكون لديك كل الأدوات التي تحتاجها للتغلب على التحدي. عالم تهديد أوراي هو أكثر من مجرد مناظر طبيعية خلابة. إنه عالم محفوف بالمخاطر حيث لا يجرؤ معظم الناس أبدًا على ترك أمان جدران مسقط رأسهم. عندما تختار الخروج إلى هناك، كن مستعدًا: يمكن أن يكون الجوع والعطش والإرهاق والطقس القاسي مميتًا تمامًا مثل المخلوقات التي تجوب البراري. أنت مجرد إنسان، تكافح من أجل البقاء رغم الصعاب."
     },
     {
       "id": "rideshare-stimulator",
@@ -3191,7 +3018,7 @@
     },
     {
       "id": "tomb-raider-legacy-of-atlantis",
-      "rawgId": 1015421,
+      "rawgId": null,
       "igdbId": 381235,
       "title": "Tomb Raider: Legacy of Atlantis",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1kg.jpg",
@@ -3229,7 +3056,7 @@
         "لارا كروفت",
         "غزاة القبور"
       ],
-      "descriptionAr": "استمتع بتجربة إعادة تصور مذهلة لمغامرة Lara Croft الأولى لاكتشاف أسرار Atlantis المفقودة من خلال صور مذهلة وأسلوب لعب حديث ومفاجآت جديدة تكرم روح اللعبة الأصلية."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "wake-up",
@@ -3443,7 +3270,7 @@
     },
     {
       "id": "persona-4-revival",
-      "rawgId": 1015575,
+      "rawgId": null,
       "igdbId": 348210,
       "title": "Persona 4 Revival",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7iu.jpg",
@@ -3603,7 +3430,7 @@
     },
     {
       "id": "fable",
-      "rawgId": 471026,
+      "rawgId": null,
       "igdbId": 92550,
       "title": "Fable",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
@@ -3637,7 +3464,7 @@
       "searchAliases": [
         "فيبل"
       ],
-      "descriptionAr": "استكشف أرض المخلوقات الخيالية والأماكن الرائعة. ماذا يعني أن تكون بطلاً؟ حسنًا، في أرض ألبيون الخيالية، الأمر متروك لك تمامًا. مع وجود تهديد مظلم يلوح في الأفق، ستغير اختياراتك ألبيون إلى الأبد."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "atelier-karia-the-night-kingdom-the-guide-of-memories",
@@ -3965,7 +3792,7 @@
     },
     {
       "id": "eternal-anima",
-      "rawgId": 1019940,
+      "rawgId": null,
       "igdbId": 417174,
       "title": "Eternal Anima",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzon.jpg",
@@ -4076,7 +3903,7 @@
     },
     {
       "id": "trine-6-together-in-time",
-      "rawgId": 1018106,
+      "rawgId": null,
       "igdbId": 404741,
       "title": "Trine 6: Together in Time",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6o3.jpg",
@@ -4116,7 +3943,7 @@
     },
     {
       "id": "wo-long-2-wings-of-ember",
-      "rawgId": 1021532,
+      "rawgId": null,
       "igdbId": 405070,
       "title": "Wo Long 2: Wings of Ember",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
@@ -4149,11 +3976,11 @@
         "وو لونغ",
         "وو لونج"
       ],
-      "descriptionAr": "ولد من لهيب الحرب، طائر الفينيق يصعد. لعبة تقمص الأدوار والحركة والفانتازيا المظلمة للممالك الثلاث من Team NINJA. مارس الفنون القتالية الصينية البهلوانية واغزو ساحات القتال الشاسعة في الممالك الثلاث، حيث يقف الجنرالات الأقوياء والشياطين في طريقك."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "gundam-rogue-orbit",
-      "rawgId": 1019803,
+      "rawgId": null,
       "igdbId": 404690,
       "title": "Gundam Rogue Orbit",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ls.jpg",
@@ -4193,7 +4020,7 @@
     },
     {
       "id": "clutch",
-      "rawgId": 1018060,
+      "rawgId": null,
       "igdbId": 403990,
       "title": "Clutch",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqa.jpg",
@@ -4404,7 +4231,7 @@
     },
     {
       "id": "trainwatch",
-      "rawgId": 1020431,
+      "rawgId": null,
       "igdbId": 355613,
       "title": "Trainwatch",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa51x.jpg",
@@ -4435,7 +4262,7 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=2xKQPN5qmH4",
       "searchAliases": [],
-      "descriptionAr": "تعرف على تروي، حارس البوابة الجديد عند معبر سكة حديد مهجور في مكان مجهول، والذي يحاول يائسًا إنقاذ زواجه. من المفترض أن تكون المهمة بسيطة: قضاء شهر واحد في البرج، والسيطرة على بوابة العبور، والبقاء رصينًا، وأثبت لزوجته أنه قادر على التغيير. بينما تبقيك جداول القطارات والمهمات اليومية في الداخل، هناك شيء ينتظرك في الضباب خلف المعبر. سيكون كشف الغموض ومساعدة تروي في إصلاح حياته أصعب مما تعتقد. Trainwatch عبارة عن لعبة رعب نفسي جديدة لإدارة الوقت من شركة Harvester Games، المطور الفردي الشهير الذي ابتكر ألعاب The Cat Lady وDownfall وLorelai وBurnhouse Lane. تحقق من الجدول الزمني. أنزل البوابات، وشاهد مرور القطار، ثم ارفعها مرة أخرى. عمل حارس البوابة بسيط ومتكرر وممل تقريبًا - إلى أن تجعلك كل مهمة، وكل مكالمة غريبة، وكل خطوة في الضباب تتساءل عما هو مهم حقًا. تعلم الروتين، واحترم الساعة، ولكن الأهم من ذلك هو الوفاء بوعدك بالاتصال بزوجتك كل يوم."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "category-connections",
@@ -4613,6 +4440,35 @@
       "descriptionAr": "Talos Principle 3 هو الفصل الأخير من سلسلة ألغاز منظور الشخص الأول المثيرة للتفكير، حيث يأخذك في رحلة كونية عبر أكثر من اثني عشر عالمًا ويختبر عقلك بتحديات جديدة تمامًا."
     },
     {
+      "id": "blinkino-fishing",
+      "rawgId": null,
+      "igdbId": 439785,
+      "title": "Blinkino Fishing",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3lh.jpg",
+      "screenshots": [],
+      "genre": "تقمص أدوار • محاكاة",
+      "developers": [
+        "FunRoot Technology"
+      ],
+      "publishers": [
+        "FunRoot Technology"
+      ],
+      "releaseDate": "2027-03-18",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Android",
+        "PC",
+        "iOS"
+      ],
+      "rating": null,
+      "trailerUrl": null,
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "earth-defense-force-6-2-invaders-from-another-world",
       "rawgId": null,
       "igdbId": 414910,
@@ -4756,7 +4612,7 @@
     },
     {
       "id": "resident-evil-requiem-echoes-of-spencer",
-      "rawgId": 1021183,
+      "rawgId": null,
       "igdbId": 434476,
       "title": "Resident Evil Requiem: Echoes of Spencer",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cz.jpg",
@@ -4871,7 +4727,7 @@
     },
     {
       "id": "mr-records",
-      "rawgId": 1021345,
+      "rawgId": null,
       "igdbId": 404712,
       "title": "Mr. Records",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mf.jpg",
@@ -4905,46 +4761,7 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=4fVut9TBncY",
       "searchAliases": [],
-      "descriptionAr": "السيد. RECORDS هي مغامرة راقية حيث ينقلك كل الفينيل إلى عالم من الذكريات والعاطفة، حيث ستقفز وتنزلق وتتحرك عبر المناظر الطبيعية المخدرة في الوقت المناسب مع الموسيقى.​ إلى جانب كلبه المخلص Buzz، يرحب جورج بمجموعة ملونة من الشخصيات في متجر التسجيلات الخاص به كل يوم. ومع فتح سجلات جديدة، تعمل كل عملية بيع على تعميق علاقته بالعملاء، والكشف عن القصص الصادقة، والكشف عن دروس الحياة المهمة، وتكوين صداقات دائمة على طول الطريق. عندما تُغلق المصاريع ويغلق المتجر ليلاً، تعود السجلات إلى الحياة. يتحول كل مسار إلى رحلة إيقاعية قابلة للتشغيل من خلال خيال جورج. بعض الأغاني سوف تجعلك تبتسم. والبعض الآخر سوف يصل إلى عمق أكبر في اللحظة التي تسقط فيها الإبرة، مما يذكرك بأنه لم يفت الأوان أبدًا لبدء الحياة أخيرًا."
-    },
-    {
-      "id": "the-expanse-osiris-reborn",
-      "rawgId": 1004517,
-      "igdbId": 347869,
-      "title": "The Expanse: Osiris Reborn",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaez.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf2.jpg"
-      ],
-      "genre": "تصويب • تقمص أدوار",
-      "developers": [
-        "Owlcat Games"
-      ],
-      "publishers": [
-        "Owlcat Games"
-      ],
-      "releaseDate": "2027-03-27",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "rating": null,
-      "trailerUrl": "https://www.youtube.com/watch?v=pIQifuOTTe8",
-      "searchAliases": [
-        "ذا اكسبانس",
-        "ذا إكسبانس"
-      ],
-      "descriptionAr": "The Expanse: Osiris Reborn هي لعبة RPG أكشن من منظور الشخص الثالث تدور أحداثها في عالم The Expanse. أنت لست بطلاً، بل مرتزق بسيط وجد نفسه في المكان الخطأ في الوقت الخطأ. قم بتجميع فريق، واخترق شبكة الأكاذيب واترك بصمتك على تاريخ النظام الشمسي."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "toxic-crusaders",
@@ -5060,7 +4877,7 @@
     },
     {
       "id": "exodus",
-      "rawgId": 973389,
+      "rawgId": null,
       "igdbId": 279621,
       "title": "Exodus",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaott.jpg",
@@ -5097,7 +4914,7 @@
     },
     {
       "id": "final-fantasy-vii-revelation",
-      "rawgId": 1018090,
+      "rawgId": null,
       "igdbId": 404721,
       "title": "Final Fantasy VII Revelation",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocbgb.jpg",
@@ -5134,7 +4951,7 @@
         "فاينل فانتازي",
         "الخيال النهائي"
       ],
-      "descriptionAr": "لقد بدأت المعركة النهائية لتقرير مصير العالم. انطلق إلى السماء، وحدد مسارك، وقف مع رفاقك ضد Sephiroth للمرة الأخيرة. كوكب واسع ينتظر. كل شيء يؤدي هنا."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "mega-man-dual-override",
@@ -5289,7 +5106,7 @@
     },
     {
       "id": "lords-of-the-fallen-2",
-      "rawgId": 1008979,
+      "rawgId": null,
       "igdbId": 318503,
       "title": "Lords of the Fallen II",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc2z.jpg",
@@ -5329,7 +5146,7 @@
     },
     {
       "id": "god-of-war-laufey",
-      "rawgId": 1018045,
+      "rawgId": null,
       "igdbId": 404063,
       "title": "God of War Laufey",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5rc.jpg",
@@ -5438,37 +5255,6 @@
         "السرب 42"
       ],
       "descriptionAr": "العب دور طيار قتالي مبتدئ في البحرية UEE في مغامرة سينمائية ملحمية للاعب واحد تدور أحداثها في عالم Star Citizen. قاتل في النجوم ووجهًا لوجه بينما تنتقل بسلاسة بين القتال الجوي والقتال البري. قم بالخدمة على متن سفينة حربية ضخمة ضخمة تابعة للبحرية حيث تتفاعل شخصيتك المخصصة وتبني علاقات مع طاقم حي يتنفس. يجلب التقاط الأداء المتطور مشاعر وحياة غير مسبوقة لبعض الممثلين المفضلين لديك. تعمل لعبة Squadron 42، المدعومة بواسطة StarEngine، على الارتقاء برسومات الألعاب ودقتها إلى المستوى التالي."
-    },
-    {
-      "id": "parking-in-tight-spaces",
-      "rawgId": 1020244,
-      "igdbId": null,
-      "title": "Parking in Tight Spaces",
-      "cover": "https://media.rawg.io/media/screenshots/070/070c093ee4228b5672a301e0b8b760e5.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/13d/13d36d64479e4c874b4b0d7a5bf28a8e.jpg",
-        "https://media.rawg.io/media/screenshots/b98/b98c43788049b9b5b9e61aacbebc7a80.jpg",
-        "https://media.rawg.io/media/screenshots/226/226aa7ae803eed9cc01e5ccebbae9fd3.jpg",
-        "https://media.rawg.io/media/screenshots/128/128c99f346d1f3353e27ecbd39bd9a85.jpg",
-        "https://media.rawg.io/media/screenshots/cbc/cbce7f86c73af62393b7c577f87a8b10.jpg"
-      ],
-      "genre": "محاكاة • ألغاز",
-      "developers": [],
-      "publishers": [
-        "PlayWay S.A"
-      ],
-      "releaseDate": "2027-08-15",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [],
-      "descriptionAr": "اختبر مهاراتك في لعبة وقوف السيارات المريحة هذه! ركن السيارات والمقطورات والحافلات في أماكن ضيقة. كل مستوى يعزز دقتك وتحكمك - هل يمكنك إتقان كل نقطة صعبة؟"
     },
     {
       "id": "showa-american-story",
@@ -5795,7 +5581,7 @@
     },
     {
       "id": "clockwork-revolution",
-      "rawgId": 962150,
+      "rawgId": null,
       "igdbId": 252840,
       "title": "Clockwork Revolution",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwq.jpg",
@@ -5829,7 +5615,7 @@
         "كلوك وورك",
         "ثورة الساعة"
       ],
-      "descriptionAr": "Clockwork Revolution هي لعبة تقمص أدوار من منظور الشخص الأول تعمل بنظام Steampunk. بعد أن عثرت على اختراع مذهل يسمح لك بالسفر إلى الماضي، تكتشف أن المدينة التي تسميها وطنك - مدينة أفالون النابضة بالحياة التي تعمل بالطاقة البخارية - قد تم تصميمها بعناية من خلال تغيير الأحداث التاريخية. من خلال العودة إلى اللحظات الرئيسية، سيكون لتفاعلاتك واختياراتك تأثير الفراشة على العالم العميق الذي يحركه السرد وشخصيات Avalon، مما يتسبب في تغييرهم والتفاعل بطرق غير مسبوقة."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "crazy-taxi-world-tour",
@@ -6359,7 +6145,7 @@
     },
     {
       "id": "judas",
-      "rawgId": 892899,
+      "rawgId": null,
       "igdbId": 228527,
       "title": "Judas",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coacvh.jpg",
@@ -6394,7 +6180,7 @@
         "جوداس",
         "يهوذا"
       ],
-      "descriptionAr": "مركبة فضائية متحللة. خطة هروب يائسة. أنت يهوذا الغامض والمضطرب. أملك الوحيد للبقاء على قيد الحياة هو عقد أو كسر التحالفات مع أسوأ أعدائك. هل ستعملون معًا لإصلاح ما كسرتموه أم ستتركونه ليحترق؟"
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "kemuri",
@@ -6433,7 +6219,7 @@
     },
     {
       "id": "kena-scars-of-kosmora",
-      "rawgId": 1015972,
+      "rawgId": null,
       "igdbId": 389419,
       "title": "Kena: Scars of Kosmora",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobny5.jpg",
@@ -6466,7 +6252,7 @@
       "searchAliases": [
         "كينا"
       ],
-      "descriptionAr": "في كينا: ندوب كوسمورا، كينا أكبر سنًا وتشتهر بأنها مرشدة روحية. على أمل العثور على إجابات للمعاناة التي تحملتها طوال حياتها، تسافر كينا إلى جزيرة كوسمورا الغامضة. موطن لثقافات ومناطق متميزة، كوسمورا مليئة بالأسرار المدفونة من الماضي المأساوي."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "lego-skylines",
@@ -7843,7 +7629,7 @@
     },
     {
       "id": "the-witcher-3-songs-of-the-past",
-      "rawgId": 1018013,
+      "rawgId": null,
       "igdbId": 403150,
       "title": "The Witcher 3: Songs of the Past",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4hk.jpg",
@@ -7885,7 +7671,7 @@
     },
     {
       "id": "the-wolf-among-us-2",
-      "rawgId": 51432,
+      "rawgId": null,
       "igdbId": 51523,
       "title": "The Wolf Among Us 2",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ha1.jpg",
@@ -7913,8 +7699,7 @@
         "Switch 2",
         "PC",
         "PS5",
-        "Switch",
-        "PS4"
+        "Switch"
       ],
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=t3TYzxVG3h8",
@@ -8268,37 +8053,77 @@
       "descriptionAr": "أربعة شينوبي يتربصون في الظلام. صامت كالظلال، يتسابق خلال الليل. لإكمال مهمتهم المميتة، يتقنون فنونهم - الاختباء، والحفاظ على الأرواح، والخداع - أثناء مغامرتهم نحو الموت أو الخلاص. تهرب من المطاردة المتواصلة للصيادين الخالدين، ولن يتم إنجاز مهمتهم إلا من خلال العودة أحياء."
     },
     {
-      "id": "tomb-raider-catalyst",
-      "rawgId": 1015411,
-      "igdbId": null,
-      "title": "Tomb Raider: Catalyst",
-      "cover": "https://media.rawg.io/media/screenshots/4c2/4c23a1f571e1569c518da6c1da1be6d2.jpg",
+      "id": "a-game-about-breaking-a-cube",
+      "rawgId": null,
+      "igdbId": 379511,
+      "title": "A Game About Breaking A Cube",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9ah.jpg",
       "screenshots": [
-        "https://media.rawg.io/media/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10kro.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krl.jpg"
       ],
-      "genre": "مغامرة • أكشن",
+      "genre": "محاكاة • مغامرة",
       "developers": [
-        "Crystal Dynamics"
+        "Imago Games"
       ],
-      "publishers": [],
+      "publishers": [
+        "Gamersky Games",
+        "Feardemic"
+      ],
       "releaseDate": null,
-      "releaseWindow": "2028",
+      "releaseWindow": "الربع الأول 2027",
       "tba": true,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
+        "Xbox",
         "PC",
         "PS5",
-        "Xbox"
+        "Switch"
       ],
       "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [
-        "تومب رايدر",
-        "لارا كروفت",
-        "غزاة القبور"
+      "trailerUrl": "https://www.youtube.com/watch?v=KUiYUFKrCyU",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "barkour",
+      "rawgId": null,
+      "igdbId": 313588,
+      "title": "Barkour",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakr2.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopk.jpg"
       ],
-      "descriptionAr": "يمثل Tomb Raider: Catalyst اتجاهًا جريئًا للمسلسل حيث تشرع Lara Croft في مغامرة جديدة عبر شمال الهند. تدور أحداث لعبة Tomb Raider: Catalyst في أعقاب كارثة أسطورية أطلقت العنان للأسرار القديمة وأيقظت القوى الغامضة التي تحرسها. عندما ينزل صائدو الكنوز الأكثر شهرة من جميع أنحاء العالم إلى المنطقة، تسابق لارا للكشف عن الحقيقة المدفونة تحت المناظر الطبيعية المكسورة وإيقاف أولئك الذين قد يستخدمون قوتها لتحقيق مكاسبهم الخاصة. بينما يصطدم العالم القديم بالحاضر، يجب على لارا أن تقرر بمن تثق من بين المنافسين والحلفاء لمنع وقوع كارثة وحماية سر يمكن أن يعيد تشكيل المستقبل. مدعومًا بمحرك Unreal Engine 5، يقدم Tomb Raider: Catalyst أكبر عالم Tomb Raider حتى الآن حيث ستجتاز لارا مناظر طبيعية مليئة بالأسرار، وتتعمق في المقابر المفقودة المليئة بالألغاز المعقدة، وتحل الألغاز القديمة باستخدام تألقها الذي لا مثيل له وتقنيات المغامرة المخصصة الغنية."
+      "genre": "منصات • مغامرة",
+      "developers": [
+        "Varsav Game Studios"
+      ],
+      "publishers": [
+        "Varsav Game Studios"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=Jvwe5vGOfnc",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "becrowned",
@@ -8336,6 +8161,115 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Er73I15tbls",
       "searchAliases": [],
       "descriptionAr": "رعب البقاء السريالي في عالم يقف بين الواقع والأحلام. اكتشف كل ألغاز العالم المظلم، واهرب من مخاوفك، واستكشف العالم المرعب حيث لم تعد النار مشتعلة."
+    },
+    {
+      "id": "bestiario",
+      "rawgId": null,
+      "igdbId": 296847,
+      "title": "Bestiario",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4qp.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11qw1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11qw2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11qw3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11qw4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11qw0.jpg"
+      ],
+      "genre": "قتال • تقمص أدوار",
+      "developers": [
+        "Wiggin Industries"
+      ],
+      "publishers": [
+        "Wiggin Industries"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=cddmTt1d5Jg",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "car-mechanic-simulator-2027",
+      "rawgId": null,
+      "igdbId": 395388,
+      "title": "Car Mechanic Simulator 2027",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod73e.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r7j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r7i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r7l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r85.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r80.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r7o.jpg"
+      ],
+      "genre": "سباقات • محاكاة",
+      "developers": [
+        "Red Dot Games"
+      ],
+      "publishers": [
+        "PlayWay"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=2XxtqwFcxD0",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "crypts-of-carith",
+      "rawgId": null,
+      "igdbId": 387528,
+      "title": "Crypts of Carith",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cock6p.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16396.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16394.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16399.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1639a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16395.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16393.jpg"
+      ],
+      "genre": "تقمص أدوار • استراتيجية",
+      "developers": [
+        "EverMoore Studios"
+      ],
+      "publishers": [
+        "EverMoore Studios"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=i4tZelAKylo",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "game-of-thrones-war-for-westeros",
@@ -8414,6 +8348,42 @@
       "descriptionAr": "Humanity Echo هي لعبة تقمص أدوار تكتيكية تعتمد على الأدوار وتدور أحداثها في الأحياء الفقيرة في ميناء أوديسا الصدئ، 2044. أنت تلعب دور مهندس - وليس جنديًا - باستخدام التخريب والتلاعب بالبيئة والذكاء الخام للتغلب على آلة الشركة. في هذا العالم ذو التقنية العالية والمنخفض الحياة، يحمل كل انفجار وزنًا ماديًا وكل طلقة تترك بصمة صوتية فريدة من نوعها."
     },
     {
+      "id": "moonlight-pale",
+      "rawgId": null,
+      "igdbId": 404436,
+      "title": "Moonlight Pale",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6bt.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mso.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [],
+      "publishers": [
+        "LightWitch"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=-4jtENDKriU",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "nekome-nazi-hunter",
       "rawgId": null,
       "igdbId": 388249,
@@ -8450,6 +8420,42 @@
       "descriptionAr": "Nekome: Nazi Hunter هي لعبة قتالية حركية بلاعب واحد ومن منظور شخص ثالث، حيث تلعب دور Vano Nastasu، وهو شاب من الروما ينهكه الحزن بعد القتل الوحشي لعائلته على يد الجنود النازيين. تتبع اللعبة تحول فانو من مطارد إلى صياد بينما يشرع في رحلة شخصية عنيفة للانتقام عبر أوروبا التي مزقتها الحرب. Nekome: يقترب النازي هانتر من الحرب العالمية الثانية من المنظور الشخصي لفانو وهو ينتقم من جرائم القتل السادية. ستستكشف طرق العدو، وتخطط لهجومك، وتضرب بدقة في مزيج من القتال الخفي والوحشي عن قرب. اللعبة مستوحاة من سينما Grindhouse وتتميز بقتال عميق مع حركات نهائية راسخة، تجتمع معًا في سيمفونية من العنف حيث تحمل كل مواجهة عواقب دائمة."
     },
     {
+      "id": "nine-rounds-rapid",
+      "rawgId": null,
+      "igdbId": 238718,
+      "title": "Nine Rounds Rapid",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coak4h.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scleqk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scleqq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scleqz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scler3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scler0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scleqy.jpg"
+      ],
+      "genre": "تصويب • مغامرة",
+      "developers": [
+        "South Westerly Games"
+      ],
+      "publishers": [
+        "South Westerly Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=4cQDXkJjg2U",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "out-of-words",
       "rawgId": null,
       "igdbId": 347645,
@@ -8484,6 +8490,194 @@
       "trailerUrl": "https://www.youtube.com/watch?v=HSzA43ZQJ3Q",
       "searchAliases": [],
       "descriptionAr": "ابحث عن أصواتك المفقودة في مغامرة منصة تعاونية. استكشف مع صديق، عبر الأنظمة الأساسية عبر الإنترنت أو اللعب التعاوني على الأريكة، عالم Vokabulantis البري والملون مثل Kurt وKarla في قصة عن المرة الأولى التي أمسكوا فيها بأيديهم - حيث تم صنع كل ما تراه يدويًا."
+    },
+    {
+      "id": "pepper-the-giant-purple-dog",
+      "rawgId": null,
+      "igdbId": 386897,
+      "title": "Pepper the Giant Purple Dog",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8kb.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11g5z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11g5w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11g5y.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11g61.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11g63.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11g64.jpg"
+      ],
+      "genre": "ألغاز • محاكاة",
+      "developers": [
+        "Silvercity Sharks"
+      ],
+      "publishers": [
+        "Feardemic",
+        "Silvercity Sharks"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=IUIdvpGprqU",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "remothered-broken-porcelain-remastered",
+      "rawgId": null,
+      "igdbId": 409008,
+      "title": "Remothered: Broken Porcelain Remastered",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccre.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465o.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465m.jpg"
+      ],
+      "genre": "ألغاز • مغامرة",
+      "developers": [
+        "Stormind Games"
+      ],
+      "publishers": [
+        "Stormind Games",
+        "Soft Source"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=EXvrVgazMW8",
+      "searchAliases": [
+        "ريماستر"
+      ],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "remothered-tormented-fathers-remastered",
+      "rawgId": null,
+      "igdbId": 409009,
+      "title": "Remothered: Tormented Fathers Remastered",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccrg.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465x.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465y.jpg"
+      ],
+      "genre": "ألغاز • مغامرة",
+      "developers": [
+        "Stormind Games"
+      ],
+      "publishers": [
+        "Stormind Games",
+        "Soft Source"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=oJ9BX1OlI9Y",
+      "searchAliases": [
+        "ريماستر"
+      ],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "shadows-of-chroma-tower",
+      "rawgId": null,
+      "igdbId": 304944,
+      "title": "Shadows of Chroma Tower",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocl4k.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14g6x.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14g6u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14g6w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14g6t.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14g6s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14g6p.jpg"
+      ],
+      "genre": "تقمص أدوار • ألعاب مستقلة",
+      "developers": [
+        "Double Dash Studios"
+      ],
+      "publishers": [
+        "Double Dash Studios"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=OoIHNBLF8aM",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "simulacro",
+      "rawgId": null,
+      "igdbId": 285795,
+      "title": "Simulacro",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co82n2.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgtf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgtj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgtm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgto.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgtp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgtq.jpg"
+      ],
+      "genre": "ألغاز • مغامرة",
+      "developers": [
+        "The Philosophical School of Games"
+      ],
+      "publishers": [
+        "QUByte Interactive",
+        "The Philosophical School of Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=PuRa53hjxvc",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "slashzero",
@@ -8555,6 +8749,37 @@
       "trailerUrl": "https://www.youtube.com/watch?v=yw7Z_IFnlMA",
       "searchAliases": [],
       "descriptionAr": "قم بقيادة المتمردين الشجعان في لعبة تقمص أدوار خيالية مظلمة تعتمد على تبادل الأدوار حيث تشكل القرارات التكتيكية وبناء الفرق الإستراتيجية كل معركة ضد Void الذي يلتهم العالم."
+    },
+    {
+      "id": "winds-of-viridia",
+      "rawgId": null,
+      "igdbId": 426338,
+      "title": "Winds of Viridia",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8yv.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc168ij.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc168ig.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc168ii.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc168ih.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc168if.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc168ik.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [],
+      "publishers": [],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2",
+        "PC"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=-bglDsNiXj0",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "chronoscript-the-endless-end",
@@ -9067,6 +9292,45 @@
       "descriptionAr": "Silent Planet هي لعبة تمرير جانبية ذات حركة مظلمة تركز على الاستكشاف ومتجذرة في الرعب الكوني. استكشف الممرات الخانقة لمجمع ضخم تحت الأرض مليء ببقايا الرعب التكنولوجي والبيولوجي الذي خلقته حضارة ميتة."
     },
     {
+      "id": "the-expanse-osiris-reborn",
+      "rawgId": null,
+      "igdbId": 347869,
+      "title": "The Expanse: Osiris Reborn",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaez.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf2.jpg"
+      ],
+      "genre": "تصويب • تقمص أدوار",
+      "developers": [
+        "Owlcat Games"
+      ],
+      "publishers": [
+        "Owlcat Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الثاني 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=pIQifuOTTe8",
+      "searchAliases": [
+        "ذا اكسبانس",
+        "ذا إكسبانس"
+      ],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "totopia",
       "rawgId": null,
       "igdbId": 399234,
@@ -9222,7 +9486,7 @@
     },
     {
       "id": "resident-evil-veronica",
-      "rawgId": 1018093,
+      "rawgId": null,
       "igdbId": 404673,
       "title": "Resident Evil Veronica",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsoe.jpg",
@@ -9260,7 +9524,7 @@
         "رزدنت ايفل",
         "الشر المقيم"
       ],
-      "descriptionAr": "Resident Evil Veronica هي نسخة جديدة من Resident Evil Code: Veronica التي صدرت عام 2000. في عام 2027، يجتمع الجنون والمكائد والحب والكراهية ليخلقوا مدخلاً جديدًا مخيفًا في رعب البقاء."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "sondro-gomez-a-sunova-story",
@@ -9368,35 +9632,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=pyS909TVyQY",
       "searchAliases": [],
       "descriptionAr": "The God Slayer هي لعبة تقمص الأدوار وحركة عالم مفتوح تتميز بنظام لعب غامر للغاية وتجربة قصة، مما يسمح للاعبين بتعزيز قدراتهم من خلال المعارك واستكشاف العالم بهدف نهائي هو هزيمة الأعداء وإنقاذ العالم."
-    },
-    {
-      "id": "daba-land-of-water-scar",
-      "rawgId": 1009837,
-      "igdbId": null,
-      "title": "Daba: Land of Water Scar",
-      "cover": "https://media.rawg.io/media/screenshots/dd4/dd48c3927a02fcae0ca1a6aa82593df3.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/420/420bad7e6324682c008915cf47ecf2b7.jpg",
-        "https://media.rawg.io/media/screenshots/407/40707be67ac9efb011679bce57042c45.jpg"
-      ],
-      "genre": "أكشن • تقمص أدوار",
-      "developers": [
-        "Dark Star"
-      ],
-      "publishers": [],
-      "releaseDate": null,
-      "releaseWindow": "ربيع 2027",
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "PS5"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [],
-      "descriptionAr": "Daba: Land of Water Scar هي مغامرة حركة جميلة تشبه الأرواح تحكي قصة دمية ذات مظهر بشري تستكشف مدينة Guge القديمة خلال نهاية العالم الوشيكة. من خلال خوض معركة مع مجموعة من الأعداء المرعبين، سيكشف قصة هذا العالم المدمر وقصة نفسه. Daba: Land of Water Scar هو عنوان جديد من Dark Star. يحكي قصة دمية من الطين تشبه الإنسان. عندما يكون العالم على وشك الانهيار، تتتبع الدمية مكان وجود شظايا المياه داخل المدينة القديمة، وطوال رحلتها لهزيمة الأعداء والبحث عن إجابات، تكشف قصة العالم والنفس. تتميز اللعبة بمناظر طبيعية مختلفة بما في ذلك الآثار المهجورة والمدينة القديمة الرائعة والسجن الكئيب والوادي المتصدع الشاسع وحقل الثلج الممتد والغابة القاتلة والمدينة العائمة. المستويات غير الخطية مترابطة ومتميزة ومعقدة."
     },
     {
       "id": "007-first-light-crown-of-aleph",
@@ -9647,43 +9882,6 @@
       "descriptionAr": "Kiipluu هي مغامرة تسلل فاضحة تجري أحداثها في عالم وحشي من العصر الحجري الحديث. كل لقاء هو لغز بقاء متوتر. ادرس طرق الدوريات واستخدم العشب الطويل والظلال والصوت والتضاريس لتظل مخفيًا. نصب الفخاخ، أو اضرب من الكمين، أو انزلق دون أن تراه. يمكن أن يصبح اكتشافك قاتلاً بسرعة. عندما تفشل عملية التخفي، يكون القتال سريعًا ووحشيًا ولا يرحم. الأسلحة بدائية. الإصابات مهمة. لا توجد انتصارات سهلة. على طول الطريق، تطارد Kiipluu رحلات روحية تشبه الحلم ورؤى والده، وهو صياد أسطوري يلوح ظله على كل خيار. قراراتك تشكل من ينجو ومن يضيع ونوع الشخص الذي سيصبح عليه Kiipluu. هذه قصة الخوف والبقاء على قيد الحياة والنشأة في عالم يريدك ميتًا."
     },
     {
-      "id": "no-rest-for-the-wicked",
-      "rawgId": 973539,
-      "igdbId": null,
-      "title": "No Rest for the Wicked",
-      "cover": "https://media.rawg.io/media/games/209/209e902168fcde856bd22a1bda90013e.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/c21/c21a854e58eed45d7558c6b922b83b9f.jpg",
-        "https://media.rawg.io/media/screenshots/dd0/dd03305884ce85fa36ddf8ca7c61c0d9.jpg",
-        "https://media.rawg.io/media/screenshots/c06/c064f7a551e29637372f1f7627a8b67a.jpg",
-        "https://media.rawg.io/media/screenshots/28f/28f46f113ff942455173ce20e48c96fa.jpg",
-        "https://media.rawg.io/media/screenshots/6b3/6b3439b897b335ec9d7f09dd60f46e5c.jpg"
-      ],
-      "genre": "مغامرة • أكشن",
-      "developers": [
-        "Moon Studios"
-      ],
-      "publishers": [
-        "Private Division"
-      ],
-      "releaseDate": null,
-      "releaseWindow": "مارس 2027",
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "PS5",
-        "Xbox"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [
-        "نو ريست فور ذا ويكد"
-      ],
-      "descriptionAr": "من Moon Studios، يأتي مطورو Ori and the Blind Forest وOri and the Will of the Wisps الحائزين على جوائز، No Rest for the Wicked، وهي لعبة تقمص أدوار أكشن دقيقة وعميقة تهدف إلى إعادة اختراع هذا النوع. العام 841 - وفاة الملك هارول. مع تردد أصداء خبر وفاته في جميع أنحاء المملكة، انتقل التاج إلى ابنه المتغطرس ماغنوس. والأسوأ من ذلك أن الوباء، وهو طاعون غير مقدس لم يسبق له مثيل منذ ألف عام، قد عاد. إنه يجتاح الأرض ويفسد كل شيء وكل شخص يلمسه. مادريجال سيلين، شخصية طموحة بلا رحمة في الكنيسة، ترى في الوباء فرصة لإثبات نفسها في نظر إلهها. تتلاقى هذه القوات في منطقة إيسولا ساكرا الراكدة، حيث تتقاتل الجماعات المتمردة والحكومة الإقليمية من أجل السيطرة وسط أنقاض الجزيرة المتهالكة. أنت Cerim – عضو في مجموعة من المحاربين المقدسين الغامضين المشبعين بقوى رائعة وأقسموا على هزيمة الوباء بأي ثمن."
-    },
-    {
       "id": "haunted-paws",
       "rawgId": null,
       "igdbId": 302983,
@@ -9822,40 +10020,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=oSZfXRznJRc",
       "searchAliases": [],
       "descriptionAr": "Gold Defenders هي لعبة زاحف/حفلة في الزنزانة، حيث يقوم اللاعبون بجمع الذهب وحماية عربة صغيرة أثناء اجتيازهم بيئات مختلفة. يتميز Gold Defenders بآليات بسيطة تسهل على اللاعبين التقاطها. يمكن للاعبين اللعب منفردين أو مع الأصدقاء."
-    },
-    {
-      "id": "alien-isolation-2",
-      "rawgId": 1018092,
-      "igdbId": null,
-      "title": "Alien: Isolation 2",
-      "cover": "https://media.rawg.io/media/screenshots/002/002bbf2bd221182361a9440741a827ba.jpg",
-      "screenshots": [],
-      "genre": "مغامرة • أكشن",
-      "developers": [
-        "Creative Assembly"
-      ],
-      "publishers": [
-        "SEGA"
-      ],
-      "releaseDate": null,
-      "releaseWindow": null,
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "PS5",
-        "Xbox",
-        "Switch 2"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [
-        "الين",
-        "ايلين",
-        "الفضائي"
-      ],
-      "descriptionAr": "عندما يكتشف فريق بحث حطامًا غامضًا لمركبة فضائية على كوكب استعماري بعيد، يقرر أحد أعضائه التحقيق فيه مهما حدث. لا أحد مستعد للرعب الذي حل فجأة بمستوطنة الفريق. لا يوجد مكان آمن. وهكذا يبدأ صراع يائس من أجل البقاء والهروب، حيث يتتبع مخلوق مميت كل خطوة يقوم بها الباحث."
     },
     {
       "id": "aura-farmers",
