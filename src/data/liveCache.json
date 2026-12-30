@@ -1,35 +1,9 @@
 {
-  "updatedAt": "2026-12-30T09:28:16.668Z",
+  "updatedAt": "2026-12-30T10:03:15.963Z",
   "source": "IGDB + RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 254,
+  "totalGames": 318,
   "games": [
-    {
-      "id": "beautiful-sakura-fitness-club-2",
-      "rawgId": null,
-      "igdbId": 439593,
-      "title": "Beautiful Sakura: Fitness Club 2",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3cr.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tyk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tym.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17tyl.jpg"
-      ],
-      "genre": "رواية بصرية",
-      "developers": [],
-      "publishers": [],
-      "releaseDate": "2026-12-30",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "Xbox",
-        "PC"
-      ],
-      "rating": null,
-      "descriptionAr": "العب مكان Kaito في Beautiful Sakura: Fitness Club 2، وهي رواية مرئية عن الصداقة وإيجاد مكانك في صالة الألعاب الرياضية. بين عمليات الإحماء والمجموعة الأخيرة، هناك وقت للحديث. اتبع Kaito خلال جلسات التدريب واللحظات الهادئة مع زملائه في النادي حيث تصبح الوجوه المألوفة أصدقاء. من خلال الحوار والرسوم التوضيحية الأصلية، تتكشف قصتهم عن تمرين واحد في كل مرة."
-    },
     {
       "id": "arcanadea-gleam-gatherers",
       "rawgId": null,
@@ -1008,38 +982,6 @@
       "descriptionAr": "نداء القطب الشمالي. أنت مستكشف ومهندس قطبي وجد نفسه في المكان الخطأ في الوقت الخطأ، في مكان ما في أقصى الشمال، على طول الحدود بين النرويج وروسيا. تنفجر قنبلة نووية، لكن وجودك في القطب الشمالي في ذلك الوقت يجنبك التأثير المباشر. تحطمت طائرتك، ولكن بفعل القدر، ستنجو. تم فقدان كل الاتصال بالعالم الخارجي، واختفى الأشخاص الذين كانوا يعيشون في مكان قريب في ظروف غامضة. الآن كل ما لديك هو جهاز راديو، والأنهار الجليدية الذائبة، والغموض الذي ينتظر الكشف عنه. ميزات اللعبة: وضعان للعبة: وضع البقاء على قيد الحياة الذي لا نهاية له ووضع القصة. نظام تزلج فريد من نوعه لعبور الحياة البرية في القطب الشمالي. آليات شاملة للبقاء على قيد الحياة في فصل الشتاء: إدارة درجة حرارة جسمك، واختيار الملابس المناسبة، وتتبع الجوع والعطش، واستخدام النار للبقاء دافئًا، وطهي الطعام، والتكيف مع الطقس المتغير ودورات النهار والليل. صيد السمك. الملاحة بالقارب لاستكشاف الممرات المائية المتجمدة."
     },
     {
-      "id": "shutter-story",
-      "rawgId": 1021136,
-      "igdbId": null,
-      "title": "Shutter Story",
-      "cover": "https://media.rawg.io/media/screenshots/a7d/a7d86f23da1614e11b6736e831f3e5dc.jpg",
-      "screenshots": [
-        "https://media.rawg.io/media/screenshots/dbf/dbfe6fd00a70a4c12ad85e16250efb94.jpg",
-        "https://media.rawg.io/media/screenshots/d71/d713616ebe6f2c9bc5dbe29d08546402.jpg",
-        "https://media.rawg.io/media/screenshots/8ad/8ad5fecae8f570abc68099fd5de7a176.jpg",
-        "https://media.rawg.io/media/screenshots/cd6/cd66ce6769eb3e8b01995e675b54531a.jpg",
-        "https://media.rawg.io/media/screenshots/5b5/5b5622bb17b83a7911c2ec64e9135d26.jpg",
-        "https://media.rawg.io/media/screenshots/998/99839f5626c02fb8eec9140f91a802ff.jpg"
-      ],
-      "genre": "ألعاب فيديو",
-      "developers": [
-        "Frostwood Interactive"
-      ],
-      "publishers": [
-        "Frostwood Interactive"
-      ],
-      "releaseDate": "2027-01-18",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "descriptionAr": "صديقك المفضل إيلي مقتنع بأن عائلته مسكونة بالأشباح. في البداية أنت لا تصدقه. ولكن بعد ذلك يظهر لك الصور. يرفض والدا إيلي الأمر باعتباره خيالًا مفرطًا. فهو يحتاج إلى أدلة أوضح. كمحرر صور ناشئ، هذا هو المكان الذي تدخل فيه. الجدران لها عيون... ووجوه استخدم أحدث برامج SpectralAware™ 2.1 لتحليل صور عائلة Eli ومقاطع الفيديو المنزلية. اضبط التعرض والتباين والضوضاء، واستخدم مرشحات مختلفة للكشف عن الأهوال المختبئة على مرأى من الجميع. الاختيارات لها عواقب بمساعدة دليل مفصل، قم بتصنيف النتائج التي توصلت إليها إلى فئات مختلفة - الظهورات، ومحاكاة المحاكاة، والأضواء الغريبة، والكيانات الشيطانية، والمزيد. من المهم أن تقوم بالأمر بشكل صحيح، لأن الأخطاء لها عواقب - فمصير إيلي وعائلته يعتمد على إجاباتك. الرعب الوراثي قم بتجميع تاريخ العائلة معًا - وإذا كنت ملتزمًا - السبب الحقيقي وراء المطاردة، الموروثة والمنتقلة من جيل إلى جيل."
-    },
-    {
       "id": "catfinity",
       "rawgId": null,
       "igdbId": 436281,
@@ -1070,6 +1012,38 @@
       ],
       "rating": null,
       "descriptionAr": "Catfinity عبارة عن لعبة آر بي جي مريحة للقطط خاملة من فن البكسل تحتوي على 21 سلالة و35 وظيفة للقطط وزنزانة لخمس قطط وحفلات مداهمة وحانة وحدائق وحيوانات المزرعة التي تربيها قططك وتركبها في معارك World Boss المشتركة وصيد الأسماك و322 وحشًا متطورًا."
+    },
+    {
+      "id": "shutter-story",
+      "rawgId": 1021136,
+      "igdbId": 358396,
+      "title": "Shutter Story",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjhp.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyay9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyaya.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyayb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyayc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyayd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyaye.jpg"
+      ],
+      "genre": "محاكاة • مغامرة",
+      "developers": [
+        "Frostwood Interactive"
+      ],
+      "publishers": [
+        "Frostwood Interactive"
+      ],
+      "releaseDate": "2027-01-19",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "صديقك المفضل إيلي مقتنع بأن عائلته مسكونة بالأشباح. في البداية أنت لا تصدقه. ولكن بعد ذلك يظهر لك الصور. يرفض والدا إيلي الأمر باعتباره خيالًا مفرطًا. فهو يحتاج إلى أدلة أوضح. كمحرر صور ناشئ، هذا هو المكان الذي تدخل فيه. الجدران لها عيون... ووجوه استخدم أحدث برامج SpectralAware™ 2.1 لتحليل صور عائلة Eli ومقاطع الفيديو المنزلية. اضبط التعرض والتباين والضوضاء، وقم بتطبيق مرشحات مختلفة للكشف عن الأهوال المختبئة على مرأى من الجميع. الاختيارات لها عواقب بمساعدة دليل مفصل، قم بتصنيف النتائج التي توصلت إليها إلى فئات مختلفة - الظهورات، ومحاكاة المحاكاة، والأضواء الغريبة، والكيانات الشيطانية، والمزيد. من المهم أن تقوم بالأمر بشكل صحيح، لأن الأخطاء لها عواقب - فمصير إيلي وعائلته يعتمد على إجاباتك. الرعب الوراثي قم بتجميع تاريخ العائلة معًا - وإذا كنت ملتزمًا - السبب الحقيقي وراء المطاردة، الموروثة والمنتقلة من جيل إلى جيل."
     },
     {
       "id": "titan-quest-2",
@@ -1229,7 +1203,7 @@
         "Switch 2"
       ],
       "rating": null,
-      "descriptionAr": "انطلق في مغامرة غير عادية في \"Broken Sword - The Smoking Mirror: Reforged\"، وهي نسخة محسنة على نطاق واسع من النسخة الأصلية الكلاسيكية الحائزة على جوائز متعددة. أثناء التحقيق في عصابة مخدرات قاسية، يصادف الصحفي \"نيكو كولارد\" بشكل غير متوقع قطعة أثرية قديمة. لا يمكنها أن تعرف أن حجر السج المنحوت بشكل مزخرف سيقودها ورفيقها المغامر جورج ستوبارت، إلى مغامرة غامضة من المؤامرات والخداع، حيث يجب عليهم التغلب على القوى القوية والخصوم الذين لن يتوقفوا عند أي شيء لتحقيق طموحاتهم الشريرة. تم اكتشاف العذاب والإرهاب، وطقوس التضحية، والمذبحة الدموية تحت ستار من غموض المايا. الاختطاف والكنز المسروق وعلم الفلك وبارون المخدرات القاتل هي أقل ما يقلق الثنائي، حيث تهدد القوى الإلهية بإبادة البشرية! تعتبر الأعصاب والمكر والمكر ضرورية للتغلب على هذه المغامرة الجذابة، والتي من المؤكد أنها ستتركك بعقل مبهج وقلب نابض."
+      "descriptionAr": "انطلق في مغامرة غير عادية في \"Broken Sword - The Smoking Mirror: Reforged\"، وهي نسخة محسنة على نطاق واسع من النسخة الأصلية الكلاسيكية الحائزة على جوائز متعددة. أثناء التحقيق في عصابة مخدرات قاسية، يصادف الصحفي نيكو كولارد بشكل غير متوقع قطعة أثرية قديمة. لا يمكنها أن تعرف أن حجر السج المنحوت بشكل مزخرف سيقودها ورفيقها المغامر جورج ستوبارت، إلى مغامرة غامضة من المؤامرات والخداع، حيث يجب عليهم التغلب على القوى القوية والخصوم الذين لن يتوقفوا عند أي شيء لتحقيق طموحاتهم الشريرة. تم اكتشاف العذاب والإرهاب، وطقوس التضحية، والمذبحة الدموية تحت ستار من غموض المايا. الاختطاف والكنز المسروق وعلم الفلك وبارون المخدرات القاتل هي أقل ما يقلق الثنائي، حيث تهدد القوى الإلهية بإبادة البشرية! تعتبر الأعصاب والمكر والمكر ضرورية للتغلب على هذه المغامرة الجذابة، والتي من المؤكد أنها ستتركك بعقل مبهج وقلب نابض."
     },
     {
       "id": "calx",
@@ -1891,6 +1865,73 @@
       "descriptionAr": "قم بقيادة مجموعة من الأشخاص غير الأسوياء في رحلة على متن السفينة الدوارة نحو النجومية في عصر MTV وأناشيد موسيقى الروك وقصات الشعر السيئة. ROCKBEASTS هي لعبة إدارة تعتمد على القصة وتلعب الأدوار، وتضعك في مكانة مدير فرقة روك صاعدة. مدير فرقة Rock 'n' Roll: تتمتع هذه الفرقة بإمكانيات حقيقية، ولكنها تحتاج إلى مساعدتك للارتقاء بها. يمكن أن تُحدث نغماتهم ثورة في صناعة الموسيقى وتعيد تعريف الأنواع - ولكن ما فائدة الأغنية الرائعة إذا لم يسمعها أحد؟ إنها وظيفتك أن تحصل على صفقة قياسية لعملائك وتتفاوض على الشروط نيابةً عنهم. هل ستساعدهم في النضال من أجل حريتهم الإبداعية، أم ستبيعهم لكبار الشخصيات في الصناعة؟ القهوة والسجائر على الإفطار: الجنس والمخدرات والروك أند رول لا يمكنها أن تصل بك إلى هذا الحد. يجب على شخص ما التأكد من أن الفرقة في حالة جيدة للعب الحفلة التالية. هذا هو المكان الذي أتيت فيه."
     },
     {
+      "id": "diss-diss-discussion",
+      "rawgId": null,
+      "igdbId": 415444,
+      "title": "Diss Diss Discussion",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs5c.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14y25.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14y26.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14y27.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14y28.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14y29.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14y2a.jpg"
+      ],
+      "genre": "مغامرة • رواية بصرية",
+      "developers": [
+        "Frontwing"
+      ],
+      "publishers": [
+        "Frontwing",
+        "Frontwing USA"
+      ],
+      "releaseDate": "2027-01-28",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "عندما تكافح رئيسة مجلس الطلاب ساكوراي لجعل الزي الرسمي اختياريًا، تعارضها هياما (لأن ساكوراي سينباي يبدو جيدًا جدًا فيها!) بذكاء لا معنى له. بالكاد تستطيع \"حسومي\" النظر إلى ما يوقعه سحقها... رواية مرئية عن الأشياء الغبية التي نقولها لإنجاز الأمور."
+    },
+    {
+      "id": "ever-after-again-a-stories-adventure",
+      "rawgId": null,
+      "igdbId": 414459,
+      "title": "Ever After Again: A Stories Adventure",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t21.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t22.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t23.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t24.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t25.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Spearhead Games"
+      ],
+      "publishers": [
+        "Spearhead Games"
+      ],
+      "releaseDate": "2027-01-28",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "ارجع إلى عالم القصص، أو ادخله للمرة الأولى، في لعبة تقمص أدوار حيث تحدد اختياراتك المغامرة، ويتبع الراوي الساخر كل انتصاراتك وكوارثك، وستجمع بين السيوف والشعوذة والقوى المرنة القائمة على البطاقات للعثور على طريق البطل الذي سينقذ العالم!"
+    },
+    {
       "id": "eyes-of-the-elderwood",
       "rawgId": 1021122,
       "igdbId": null,
@@ -2197,6 +2238,40 @@
       "descriptionAr": "\"هل أنت مستعد للموت من أجل الإعجابات؟ انضم إلى فريق من صائدي الأشباح الطموحين وهم يطاردون هدفهم الفيروسي التالي في جزيرة نائية تطاردها قصة امرأة مرعبة عن شيء أكثر قتامة بكثير مما ساوموا عليه. عندما تبدأ الحكاية في الظهور بطرق مرعبة، سيتطلب البقاء على قيد الحياة أكثر من مجرد إشارة قوية للخروج من الجزيرة على قيد الحياة. حياتهم بين يديك. اجعل كل خيار مهمًا."
     },
     {
+      "id": "virtual-encore",
+      "rawgId": null,
+      "igdbId": 415363,
+      "title": "Virtual Encore",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs1w.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14xc3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14xc5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14xc4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14xc6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14xc7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14xc8.jpg"
+      ],
+      "genre": "مغامرة • رواية بصرية",
+      "developers": [
+        "Entergram"
+      ],
+      "publishers": [
+        "iMeL",
+        "Entergram"
+      ],
+      "releaseDate": "2027-01-28",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "witchbrook",
       "rawgId": null,
       "igdbId": 67195,
@@ -2232,6 +2307,144 @@
       ],
       "rating": null,
       "descriptionAr": "استمتع بتجربة الإثارة والمزالق في الحياة المدرسية في ويتشبروك! اكتشف عالمًا مذهلاً من فن البكسل متساوي القياس ومليئًا بالسحر والمؤامرة في محاكاة الحياة السحرية للمدرسة والمدينة الغنية بالتفاصيل."
+    },
+    {
+      "id": "five-more-minutes",
+      "rawgId": null,
+      "igdbId": 375218,
+      "title": "Five More Minutes",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0s5.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10212.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1020z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10213.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10214.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10210.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10211.jpg"
+      ],
+      "genre": "استراتيجية • بطاقات وألعاب لوحية",
+      "developers": [
+        "PurpleTurtle"
+      ],
+      "publishers": [
+        "ZUGALU ENTERTAINMENT"
+      ],
+      "releaseDate": "2027-01-29",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "قم ببناء مجموعتك ووضع إستراتيجيات لهزيمة الأعداء أثناء اجتياز عوالم ألعاب الفيديو. اختر من بين 3 أنواع بداية فريدة، وادمجها لإنشاء مجموعات لا يمكن إيقافها! خمس دقائق إضافية هي بمثابة رسالة حب إلى النمو مع الدعم العاطفي من أفضل صديق لنا: ألعاب الفيديو."
+    },
+    {
+      "id": "the-streamer-s-alt-account-labyrinth",
+      "rawgId": null,
+      "igdbId": 379242,
+      "title": "The Streamer's Alt Account Labyrinth",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawls.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10joq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10joo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10jop.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Acacia",
+        "Re,AER"
+      ],
+      "publishers": [
+        "G-MODE Corporation"
+      ],
+      "releaseDate": "2027-01-29",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "تعاون جديد بين Acacia ومطوري Mahou Shoujo no Majo Saiban وG-MODE. استكشف الزنزانات وواجه قصة من العذوبة المرضية والحسابات البديلة وفرقة فتيات تعاني من مشكلات في متاهة الحساب البديل لـ Streamer."
+    },
+    {
+      "id": "foxy-dumplings",
+      "rawgId": null,
+      "igdbId": 386440,
+      "title": "Foxy Dumplings",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwwb.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edk.jpg"
+      ],
+      "genre": "محاكاة • مغامرة",
+      "developers": [
+        "Soft Crunch Games"
+      ],
+      "publishers": [
+        "Soft Crunch Games"
+      ],
+      "releaseDate": "2027-02-01",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "في Foxy Dumplings، ستدير شاحنة الطعام الخاصة بك وستكوّن صداقات على طول الطريق. قم بطهي الزلابية من جميع أنحاء العالم، واعتني بعملائك جيدًا، واكتشف كيف يمكن للوجبة أن تشفي أكثر من مجرد الجوع في لعبة الطهي المريحة هذه. اصعد إلى قمة Foxtagram، طبقًا واحدًا من القلب في كل مرة."
+    },
+    {
+      "id": "elta-defy-all-gods",
+      "rawgId": null,
+      "igdbId": 414942,
+      "title": "Elta: Defy All Gods",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrge.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vfv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vfx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vfy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vfw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vfn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vfo.jpg"
+      ],
+      "genre": "منصات • مغامرة",
+      "developers": [
+        "Afterburner Studios"
+      ],
+      "publishers": [
+        "Focus Entertainment"
+      ],
+      "releaseDate": "2027-02-02",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "شق طريقك للخروج من العوالم الفاسدة جنبًا إلى جنب مع رفيقك الإله التنين في لعبة منصات مليئة بالإثارة والأدرينالين، والتي تمزج بين قتال المشاجرة الحر ومنصة سلسة واستكشاف الخيال العلمي. كن بطلاً لإلهك الساقط، إلتا."
     },
     {
       "id": "tales-of-tuscany",
@@ -2341,6 +2554,116 @@
       "descriptionAr": "METRO 2039 هي لعبة FPS التالية من رواة القصص المشهورين، 4A Games. رحلة إلى القلب المظلم لموسكو ما بعد نهاية العالم في صراع مروع من أجل روح المترو. العام هو 2039. لمدة ربع قرن، ظل آخر الناجين من الحرب النووية عالقين في صراع مرير في أعماق أنفاق المترو أسفل مدينة موسكو المسمومة. الآن، أخيرًا، تم توحيدهم بواسطة زعيم واحد، وهو المتقشف المتعصب المعروف باسم هانتر. لكن هذا ليس سلامًا: يحكم نظام هانتر نوفوريش من خلال الدعاية والخوف، ويخضع السكان باسم حرب جديدة على السطح ضد عدو مظلم ومرعب. في البرية خارج المدينة، تطارد كوابيس اليقظة العنيفة الغريب المنعزل. عندما تجبره أشباح ماضيه على الخروج من المنفى، يجب عليه القيام برحلة مروعة إلى أنقاض موسكو المحطمة، إلى المكان الوحيد الذي أقسم أنه لن يذهب إليه أبدًا. المترو."
     },
     {
+      "id": "muramasa-revenant-blades",
+      "rawgId": null,
+      "igdbId": 405445,
+      "title": "Muramasa: Revenant Blades",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvj5.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qqo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qqj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qqi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qqk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qql.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qqm.jpg"
+      ],
+      "genre": "تقمص أدوار • قتال سريع",
+      "developers": [
+        "Vanillaware"
+      ],
+      "publishers": [
+        "XSEED Games",
+        "Marvelous USA, Inc.",
+        "Marvelous",
+        "Marvelous USA (XSEED)"
+      ],
+      "releaseDate": "2027-02-04",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "تقدم Vanillaware x Marvelous لعبة تقمص الأدوار والحركة على مر العصور. اخترق وشق طريقك عبر عالم من الأرواح المضطربة وشفرات الشياطين. حكايات ستة أبطال أسطوريين من عصر جينروكو الياباني، كل منهم بأسلوبه القتالي الفريد، على وشك أن تتكشف."
+    },
+    {
+      "id": "romancing-saga-3-destinies-united",
+      "rawgId": null,
+      "igdbId": 415836,
+      "title": "Romancing SaGa 3: Destinies United",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvht.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154af.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154ag.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154aa.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154ad.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154a9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154a7.jpg"
+      ],
+      "genre": "تقمص أدوار • تكتيكية",
+      "developers": [
+        "Xeen",
+        "Square Enix Creative Studio 2"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "releaseDate": "2027-02-04",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "استمتع بتجربة طبعة جديدة كاملة من Romancing SaGa 3، والتي تتميز برسومات ثلاثية الأبعاد محققة بالكامل وأنظمة لعب محسنة وترتيبات موسيقية جديدة وتمثيل صوتي والمزيد. اختر من بين ثمانية أبطال مختلفين وابدأ في مغامرة RPG تعتمد على تبادل الأدوار بينما تكتشف مصير طفل القدر."
+    },
+    {
+      "id": "they-are-here-alien-abduction-horror",
+      "rawgId": null,
+      "igdbId": 152446,
+      "title": "They Are Here: Alien Abduction Horror",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46de.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai82.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7x.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7z.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "DEKLAZON"
+      ],
+      "publishers": [
+        "PQube"
+      ],
+      "releaseDate": "2027-02-04",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "إنهم هنا هي قصة رعب من منظور الشخص الأول تدور أحداثها حول صحفي شهد عملية اختطاف كائن فضائي في مزرعة Grayswood. استكشف المنطقة مسلحًا بمصباح يدوي. التقط صورًا للأدلة على وجود كائنات فضائية واكتشف الحقيقة المرعبة."
+    },
+    {
       "id": "outward-2",
       "rawgId": 1011366,
       "igdbId": null,
@@ -2368,6 +2691,173 @@
       ],
       "rating": null,
       "descriptionAr": "Outward 2 هي لعبة تقمص الأدوار مليئة بالتحديات وتحتوي على عناصر البقاء على قيد الحياة، وتركز على تجربة واقعية. ليس هناك إمساك باليد، ولا مواجهات متدرجة، ولا بركات إلهية تجعلك تتفوق على أعدائك. تناول وجبتك، وتحقق من خريطتك، واحمل حقيبة ظهرك: تنتظرك مغامرة مجزية لا ترحم. لقد صممنا Outward 2 لتكون المحاكاة النهائية لحياة المغامر. إنه يقدم رحلة إنسانية معقولة ومترابطة وعميقة تكتمل بكل الصعوبات التي تصاحبها. لكن لا تقلق: سيكون لديك كل الأدوات التي تحتاجها للتغلب على التحدي. عالم تهديد أوراي هو أكثر من مجرد مناظر طبيعية خلابة. إنه عالم محفوف بالمخاطر حيث لا يجرؤ معظم الناس أبدًا على ترك أمان جدران مسقط رأسهم. عندما تختار الخروج إلى هناك، كن مستعدًا: يمكن أن يكون الجوع والعطش والإرهاق والطقس القاسي مميتًا تمامًا مثل المخلوقات التي تجوب البراري. أنت مجرد إنسان، تكافح من أجل البقاء رغم الصعاب."
+    },
+    {
+      "id": "rideshare-stimulator",
+      "rawgId": null,
+      "igdbId": 411819,
+      "title": "Rideshare \"Stimulator\"",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclgq.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq7.jpg"
+      ],
+      "genre": "سباقات • محاكاة",
+      "developers": [
+        "Unigine Holding"
+      ],
+      "publishers": [
+        "Saber Interactive"
+      ],
+      "releaseDate": "2027-02-09",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "أنشئ مشروع مشاركة الرحلات الخاص بك أثناء التنقل في حركة المرور في العالم الحقيقي، وإدارة سيارتك، ونقل مجموعة واسعة من الركاب الفريدين. أتقن قيادة الشوارع، وحافظ على شكل سيارتك، وقم بتوصيل كل رحلة، مهما كانت غريبة."
+    },
+    {
+      "id": "wardens-of-avalon",
+      "rawgId": null,
+      "igdbId": 405146,
+      "title": "Wardens of Avalon",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77w.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pga.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pgb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pgc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pgd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pge.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pgf.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Runes Studio"
+      ],
+      "publishers": [
+        "DotEmu",
+        "The Arcade Crew"
+      ],
+      "releaseDate": "2027-02-09",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "استعد المجد السابق لكاميلوت الفاسد في لعبة Wardens of Avalon، وهي لعبة تقمص أدوار تدور أحداثها في عالم Dark Arthurian. باعتبارك عضوًا جديدًا في Twilight Knights، أسس إقطاعيتك واستكشف واصنع واستعد لمغامرات مثيرة ضد فرسان الطاولة المستديرة الذين سقطوا، بمفردك أو مع الأصدقاء."
+    },
+    {
+      "id": "mouse-p-i-for-hire-the-invincible-trio",
+      "rawgId": null,
+      "igdbId": 401468,
+      "title": "Mouse: P.I. For Hire - The Invincible Trio",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduk4.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13b7x.jpg"
+      ],
+      "genre": "تصويب • مغامرة",
+      "developers": [
+        "Fumi Games"
+      ],
+      "publishers": [
+        "PlaySide"
+      ],
+      "releaseDate": "2027-02-10",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": true,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "تنتظرك مغامرة جديدة تمامًا لـ Jack Pepper في القصة القابلة للتنزيل الأولى لـ MOUSE: P.I. للتأجير…"
+    },
+    {
+      "id": "demi-and-the-fractured-dream",
+      "rawgId": null,
+      "igdbId": 369843,
+      "title": "Demi and the Fractured Dream",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxk3.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczc0z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczc14.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczc10.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczc0v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczc0w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczc0x.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Yarn Owl Studios"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "releaseDate": "2027-02-11",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "في هذه المغامرة المثيرة، العب بشخصية Demi وقم بالمغامرة عبر عالم Somnus الرائع. تم تكليفك بصوت غامض، ويجب عليك تدمير الوحوش الملعونة الأسطورية لإنقاذ العالم. استخدم هجماتك وقدراتك لقتل الأعداء وحل الألغاز وكشف الحقيقة وراء التاريخ القديم."
+    },
+    {
+      "id": "gunny-ascend",
+      "rawgId": null,
+      "igdbId": 347288,
+      "title": "Gunny Ascend",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y1q.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx7ux.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx7uy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx7us.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx7ut.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx7uv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx7uw.jpg"
+      ],
+      "genre": "ألعاب مستقلة",
+      "developers": [
+        "Sunna"
+      ],
+      "publishers": [
+        "Sunna"
+      ],
+      "releaseDate": "2027-02-11",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "مغامرة تكديس الكتل من نوع Roguelite — التكديس والتكيف والهروب! Gunny Ascend هي لعبة ألغاز عالية السرعة حيث تمثل كل كتلة متساقطة فرصة للهروب. قم ببناء عتاد ذكي، وتكيف مع المخاطر المتغيرة باستمرار، وتغلب على جامعي التحف في هذه المغامرة الفوضوية التي تتنقل بين الأبعاد."
     },
     {
       "id": "house-flipper-2-pets",
@@ -2400,6 +2890,42 @@
       ],
       "rating": null,
       "descriptionAr": "House Flipper 2 أصبح صاخبًا! مع العشرات من الحيوانات الأليفة للاختيار من بينها، يمكنك الآن تبني صديقك المفضل الجديد. اسمح لهم بمرافقتك أثناء المهام التي تركز على الحيوانات الأليفة أو استرخي من خلال مداعبتهم مع أصدقائك في الوضع التعاوني!"
+    },
+    {
+      "id": "spyder-agent-8",
+      "rawgId": null,
+      "igdbId": 405412,
+      "title": "Spyder: Agent 8",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8il.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13vnf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13vng.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13vnh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13vni.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13vnj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13vnk.jpg"
+      ],
+      "genre": "ألغاز • مغامرة",
+      "developers": [
+        "Sumo Digital"
+      ],
+      "publishers": [
+        "PQube Games"
+      ],
+      "releaseDate": "2027-02-11",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "أنقذ العالم بشخصية العميل 8، وهو روبوت عنكبوت فائق الجاسوس! زحف عبر الجدران والأسقف والأرضيات، واستخدم الأدوات المدمجة لحل الألغاز البيئية الممتعة في هذه المغامرة الجديدة تمامًا والمناسبة للعائلة من استوديو Sumo Digital الحائز على جائزة BAFTA."
     },
     {
       "id": "tideward",
@@ -2502,6 +3028,69 @@
       "descriptionAr": "Wake Up هي لعبة مغامرات مثيرة ثنائية وثلاثية الأبعاد من إنتاج R16studio. انغمس في عالم مليء بالغموض والألغاز والرعب النفسي والتوتر حيث يكون كل خيار مهمًا. هل أنت مستعد للاستيقاظ والعثور على الحقيقة أم لا."
     },
     {
+      "id": "grainlock-new-rift",
+      "rawgId": null,
+      "igdbId": 432415,
+      "title": "Grainlock: New Rift",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codth0.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701x.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Villano Wild Studio"
+      ],
+      "publishers": [
+        "Villano Wild Studio"
+      ],
+      "releaseDate": "2027-02-15",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "عش مغامرة Kay في Grainlock، وهو ملاذ هادئ حيث كل شيء هادئ. تجول في المناظر الطبيعية الجميلة، واجمع الأصداف البحرية، واجمع الأخشاب، وشارك اللحظات مع أصدقاء جدد؛ نسمة من الهواء المنعش حيث الهدوء هو كل شيء... حتى ينتزعك الواقع من Grainlock ليجعلك تدفع ثمن ما فعلته."
+    },
+    {
+      "id": "yu-gi-oh-tag-force-gx",
+      "rawgId": null,
+      "igdbId": 417178,
+      "title": "Yu-Gi-Oh! Tag Force GX",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvbp.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154ah.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154ai.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154aj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154ak.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154al.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154am.jpg"
+      ],
+      "genre": "تقمص أدوار • استراتيجية",
+      "developers": [],
+      "publishers": [
+        "Konami"
+      ],
+      "releaseDate": "2027-02-16",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2",
+        "PC",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "مبارزة جنبًا إلى جنب مع شريكك وصنع مستقبلك الخاص!"
+    },
+    {
       "id": "among-us-story-on-guard",
       "rawgId": null,
       "igdbId": 404707,
@@ -2535,6 +3124,73 @@
       ],
       "rating": null,
       "descriptionAr": "عش حياتك كعضو في الطاقم في هذه المغامرة السردية الخطيرة عبر الفضاء. باعتبارك حارسًا، فأنت مسؤول عن الأمن على مستوى السفينة وكل شيء على ما يرام. حتى يكون هناك جريمة قتل؟! أثبت براءتك قبل أن يصل المحتال إلى بقية أفراد الطاقم... وأنت."
+    },
+    {
+      "id": "monster-jam-mania",
+      "rawgId": null,
+      "igdbId": 434304,
+      "title": "Monster Jam Mania",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx64.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p4.jpg"
+      ],
+      "genre": "سباقات • رياضة",
+      "developers": [
+        "Milestone"
+      ],
+      "publishers": [
+        "Milestone"
+      ],
+      "releaseDate": "2027-02-18",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "افتح قفل ما يزيد عن 60 شاحنة Monster Jam، واكتشف عائلاتهم الأربعة، وأطلق العنان لقدراتهم المطلقة لتغيير مسار السباق. انطلق بكل ما في وسعك على المسارات البرية، وقم بتنفيذ الأعمال المثيرة المجنونة في الملاعب، وتجول بحرية عبر جزيرة مليئة بالتحديات المثيرة."
+    },
+    {
+      "id": "mr-magpie-s-harmless-card-game",
+      "rawgId": null,
+      "igdbId": 349047,
+      "title": "Mr Magpie's Harmless Card Game",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2t.jpg"
+      ],
+      "genre": "استراتيجية • استراتيجية أدوار",
+      "developers": [
+        "Giant Light Studios"
+      ],
+      "publishers": [
+        "Behaviour Interactive",
+        "Gambit Digital"
+      ],
+      "releaseDate": "2027-02-18",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "لعبة بناء مجموعة البطاقات التي تحظى بحظ سعيد. يقع في الغرف الخلفية للشركات. لعبت ضد دمية زاحف."
     },
     {
       "id": "persona-4-revival",
@@ -2571,6 +3227,117 @@
       "descriptionAr": "من على الهواء؟ تقول الأسطورة أن البث الغامض المعروف باسم \"قناة منتصف الليل\" يظهر فقط في الليالي الممطرة. في اليوم التالي لبثه، تم العثور على جثة في إينابا، وهي بلدة هادئة وسلمية في ريف اليابان دخلت فجأة في حالة من الفوضى. للكشف عن الحقيقة وراء هذه الألغاز المخيفة، قم أنت وأصدقاؤك بتشكيل فريق تحقيق لكشف أسرار قناة منتصف الليل وجرائم القتل الغريبة. بينما تتكشف مغامرتك، تواجه \"الظلال\"، وهي مظاهر مخيفة لذوات الأفراد المظلمة. معًا، توقظان قوة خفية تسمى \"بيرسونا\" وتبدأان في رحلة لمنع المزيد من المآسي بينما تكتشفان الحقيقة وراء الفوضى."
     },
     {
+      "id": "whisk",
+      "rawgId": null,
+      "igdbId": 385020,
+      "title": "Whisk",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9sn.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12cb2.jpg"
+      ],
+      "genre": "منصات • ألعاب مستقلة",
+      "developers": [
+        "Double Dusk"
+      ],
+      "publishers": [
+        "Atari",
+        "Double Dusk",
+        "Shochiku"
+      ],
+      "releaseDate": "2027-02-18",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "Whisk هي لعبة منصات ثنائية اللاعبين تدور حول الحركة والتواصل المشترك. قم بتنسيق القفزات والتسلق والرميات مع شريك للحصول على كل منزل من Dreamcat."
+    },
+    {
+      "id": "final-fantasy-xiv-evercold",
+      "rawgId": null,
+      "igdbId": 399337,
+      "title": "Final Fantasy XIV: Evercold",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockjo.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132d1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132d0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132by.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132bz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132c0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132c1.jpg"
+      ],
+      "genre": "تقمص أدوار",
+      "developers": [
+        "Square Enix Creative Studio 3"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "releaseDate": "2027-02-19",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": true,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "استعد لـ Evercold، حزمة التوسعة السادسة في عالم Final Fantasy XIV Online الذي يتوسع باستمرار."
+    },
+    {
+      "id": "the-road-of-dust-and-sorrow",
+      "rawgId": null,
+      "igdbId": 361053,
+      "title": "The Road of Dust and Sorrow",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3pt.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjx7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjx8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjx9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjxa.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjxb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjxc.jpg"
+      ],
+      "genre": "ألغاز • مغامرة",
+      "developers": [
+        "Painted Black Games"
+      ],
+      "publishers": [
+        "Painted Black Games"
+      ],
+      "releaseDate": "2027-02-19",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "قصة مثيرة تدور حول قصة مع رسومات بيكسل آرت وعناصر رعب البقاء. قصيرة ومكثفة ولا تنسى."
+    },
+    {
       "id": "fable",
       "rawgId": 471026,
       "igdbId": 92550,
@@ -2603,6 +3370,69 @@
       ],
       "rating": null,
       "descriptionAr": "استكشف أرض المخلوقات الخيالية والأماكن الرائعة. ماذا يعني أن تكون بطلاً؟ حسنًا، في أرض ألبيون الخيالية، الأمر متروك لك تمامًا. مع وجود تهديد مظلم يلوح في الأفق، ستغير اختياراتك ألبيون إلى الأبد."
+    },
+    {
+      "id": "atelier-karia-the-night-kingdom-the-guide-of-memories",
+      "rawgId": null,
+      "igdbId": 405457,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1q5.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qro.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "releaseDate": "2027-02-25",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "تحكي Atelier Karia قصة كاريا، التي ليس لديها ذكريات، وهي تواجه ماضيها. تضيف الميزات الجديدة إلى استراتيجية المعارك وعمق الكيمياء. تأخذ العناصر المركبة أدوارًا جديدة أثناء الاستكشاف، ويمكن تناول المكونات للحصول على التأثيرات."
+    },
+    {
+      "id": "hyrule-warriors-age-of-calamity-definitive-edition",
+      "rawgId": null,
+      "igdbId": 417167,
+      "title": "Hyrule Warriors: Age of Calamity - Definitive Edition",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocw1y.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154g9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154ge.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154ga.jpg"
+      ],
+      "genre": "استراتيجية • قتال سريع",
+      "developers": [],
+      "publishers": [
+        "Nintendo"
+      ],
+      "releaseDate": "2027-02-25",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2"
+      ],
+      "rating": null,
+      "descriptionAr": "استمتع بتجربة أحداث Great Calamity مع صور عالية الدقة وأداء أكثر سلاسة على Nintendo Switch 2!"
     },
     {
       "id": "warhammer-40-000-dark-heresy",
@@ -2640,6 +3470,39 @@
       "descriptionAr": "كن مساعدًا لمحاكم التفتيش في لعبة تقمص الأدوار هذه ذات الطابع المظلم والقاتمة والقائمة على الحفلات والقصة. قيادة التحقيقات، وكشف المؤامرات الكبرى، وإتقان القتال التكتيكي، وشن حرب سرية ضد الهرطقة. اتخذ خيارات صعبة كقناة لإرادة الإمبراطور الإلهي."
     },
     {
+      "id": "a-heavy-morning",
+      "rawgId": null,
+      "igdbId": 347840,
+      "title": "A Heavy Morning",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y1a.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa9b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa99.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa9a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa98.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa9c.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa9d.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Saf Interactive"
+      ],
+      "publishers": [
+        "Bright Gambit"
+      ],
+      "releaseDate": "2027-03-02",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "هل تعرف شعور النضال عند النهوض من السرير؟ في لعبة «صباح ثقيل»، ستلعب دور فتاة صغيرة تقاتل بعقلها. هدفك الوحيد؟ اخرج من السرير واذهب إلى العمل في الوقت المحدد."
+    },
+    {
       "id": "state-of-decay-3",
       "rawgId": null,
       "igdbId": 135993,
@@ -2672,12 +3535,154 @@
       "descriptionAr": "اتحدوا من أجل البقاء: ادفعوا وباء الدم لاستعادة موارد الأرض واقتطعوا الحياة في نهاية العالم من الزومبي."
     },
     {
+      "id": "arcane-eats",
+      "rawgId": null,
+      "igdbId": 348268,
+      "title": "Arcane Eats",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y0s.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbd1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbd7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbd2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbd4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbd5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbd3.jpg"
+      ],
+      "genre": "استراتيجية • ألعاب مستقلة",
+      "developers": [
+        "Wonderbelly Games"
+      ],
+      "publishers": [
+        "Skystone Games"
+      ],
+      "releaseDate": "2027-03-03",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "لعبة بناء مجموعة البطاقات بأسلوب روجلايك مع لمسة لذيذة. فكر كطاهي ماهر، واعمل على موازنة الموارد أثناء قيامك بدمج المكونات بشكل استراتيجي لإخضاع الجحافل الجائعة. قم بتجنيد طاقم المطبخ الأسطوري، والارتقاء عبر نقابات الطهي البطولية - قبل أن يلتهمنا الجوع جميعًا!"
+    },
+    {
+      "id": "matcho",
+      "rawgId": null,
+      "igdbId": 196906,
+      "title": "Matcho",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmq6.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgjtb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgjty.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgju1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckb3q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckb3n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckb3o.jpg"
+      ],
+      "genre": "تصويب • ألغاز",
+      "developers": [
+        "FiolaSoft Studio"
+      ],
+      "publishers": [
+        "FiolaSoft Studio"
+      ],
+      "releaseDate": "2027-03-03",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Matcho هي مغامرة روائية من منظور الشخص الأول. حدد الأهداف، وابني السلاسل، ونفذ المجموعات من خلال قتال Match-3 المبتكر في الوقت الفعلي. انضم إلى ماكس وهو يحارب غزوًا فضائيًا، ويكشف الحقيقة وراء مرضه، ويسابق للعثور على علاج قبل أن تقع الأرض تحت سيطرة الفضائيين."
+    },
+    {
+      "id": "acornia-mirror-worlds",
+      "rawgId": null,
+      "igdbId": 414957,
+      "title": "Acornia: Mirror Worlds",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhe.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vko.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkq.jpg"
+      ],
+      "genre": "محاكاة • مغامرة",
+      "developers": [
+        "Splashteam"
+      ],
+      "publishers": [
+        "The Arcade Crew"
+      ],
+      "releaseDate": "2027-03-04",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Acornia: Mirror Worlds هي لعبة مغامرة إدارة الخبز والشجار! قم بإدارة متجرك في أحد الأبعاد، وحارب الأرواح الغاضبة في البعد الآخر. مهارتك الخاصة؟ قم بحشو جيوب خدك التي لا نهاية لها بالحلويات - لتطلق النار على الأعداء أو تطلق النار عليهم!"
+    },
+    {
+      "id": "cassette-beasts-2002",
+      "rawgId": null,
+      "igdbId": 404378,
+      "title": "Cassette Beasts 2002",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77y.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13phx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pi0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13phy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13phz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13phw.jpg"
+      ],
+      "genre": "تقمص أدوار • استراتيجية أدوار",
+      "developers": [
+        "Bytten Studio"
+      ],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "releaseDate": "2027-03-04",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "ارجع مرة أخرى إلى عالم الوحوش في Cassette Beasts 2002، القادمة إلى Xbox Series S | X، وPlayStation 5، وNintendo Switch 2، والكمبيوتر الشخصي! متابعة لجامع المخلوقات الحائز على استحسان النقاد، Cassette Beasts، ستجعل هذه الرحلة الجديدة اللاعبين يندمجون مع أكثر من 240 وحشًا - يمكن دمج أي وحشين في أكثر من 50000 مجموعة، جميعها متحركة بالكامل!"
+    },
+    {
       "id": "eternal-anima",
       "rawgId": 1019940,
-      "igdbId": null,
+      "igdbId": 417174,
       "title": "Eternal Anima",
-      "cover": "https://media.rawg.io/media/screenshots/e43/e43b547155e69d9f3df4c243d238a0a3.jpg",
-      "screenshots": [],
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzon.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gm.jpg"
+      ],
       "genre": "تقمص أدوار",
       "developers": [
         "Marvelous"
@@ -2697,7 +3702,7 @@
         "PC"
       ],
       "rating": null,
-      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+      "descriptionAr": "انطلق في مغامرة عبر العصور في رسالة الحب هذه الموجهة إلى ألعاب JRPG. رحلة بين الماضي والحاضر لكشف الحقيقة وراء التاريخ المفقود. تحكم في مصيرك في القتال القائم على تبادل الأدوار باستخدام Future Sight للتنبؤ بتصرفات العدو وإعادة كتابة المستقبل بشكل استراتيجي."
     },
     {
       "id": "kirby-and-the-world-beyond",
@@ -2730,6 +3735,42 @@
       ],
       "rating": null,
       "descriptionAr": "استعد لاستكشاف World Beyond بحرية باستخدام قدرات النسخ في Kirby وWorld Beyond، أحدث مغامرات Kirby ثلاثية الأبعاد، قادمة إلى Nintendo Switch 2 في ربيع 2027!"
+    },
+    {
+      "id": "next-the-portopia-serial-murder-case",
+      "rawgId": null,
+      "igdbId": 417188,
+      "title": "Next: The Portopia Serial Murder Case",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvbb.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154d8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154d9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154d6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154d7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154da.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154db.jpg"
+      ],
+      "genre": "مغامرة • رواية بصرية",
+      "developers": [
+        "G-MODE Corporation",
+        "Room6",
+        "Game Studio"
+      ],
+      "publishers": [
+        "G-MODE Corporation"
+      ],
+      "releaseDate": "2027-03-04",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2",
+        "PC",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "لقد ولدت \"قضية القتل التسلسلي في بورتوبيا\" الأسطورية من جديد! تحت التوجيه التنفيذي لـ Yuji Horii، يأتي إدخال جديد تمامًا يضم خمسة ملفات تحقيق جديدة تمامًا. تدور أحداث اللعبة في كوبي في الثمانينيات، وقم بإجراء تحقيقاتك جنبًا إلى جنب مع مجموعة جديدة من الشخصيات واكشف الأسرار المخفية وراء القضية."
     },
     {
       "id": "trine-6-together-in-time",
@@ -2868,6 +3909,39 @@
       "descriptionAr": "Clutch هي لعبة سينمائية ذات عالم مفتوح ومليئة بالحركة والقيادة من فريق Maverick Games - بقيادة المدير الإبداعي السابق لـ Forza Horizon، مايك براون، وغيرهم من كبار القادة في السلسلة."
     },
     {
+      "id": "petal-runner",
+      "rawgId": null,
+      "igdbId": 305031,
+      "title": "Petal Runner",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bj0.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsnxq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsny0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsnxu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsnxy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsny2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsnxs.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Nano Park Studios"
+      ],
+      "publishers": [
+        "iam8bit"
+      ],
+      "releaseDate": "2027-03-08",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2",
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "اركب دراجتك وانضم إلى كالي وكيرا أثناء استكشافهما لمدينة Sapphire Valley المشمسة وتدريبهما ليصبحا Petal Runners! قم بإجراء عمليات التسليم، والتعرف على أصدقاء جدد، والعب ألعابًا صغيرة، واكتشف قصة مفيدة لشريحة من الحياة حول النمو والتخلي."
+    },
+    {
       "id": "rockleaf",
       "rawgId": null,
       "igdbId": 434780,
@@ -2936,36 +4010,36 @@
       "descriptionAr": "Grave Seasons عبارة عن محاكاة زراعية غامضة للقتل الخارق. العب كمزارع جديد في Ashenridge بينما تقوم بحصاد المحاصيل والأسماك والمناجم، وتلتقي بسكان المدينة وتقيم علاقات رومانسية معهم، وتبني المجتمع... وربما توقف جرائم القتل."
     },
     {
-      "id": "trainwatch",
-      "rawgId": 1020431,
-      "igdbId": null,
-      "title": "Trainwatch",
-      "cover": "https://media.rawg.io/media/screenshots/d7b/d7b9d1c746c1808c681196631ffaae7a.jpg",
+      "id": "ghost-haunting",
+      "rawgId": null,
+      "igdbId": 360552,
+      "title": "Ghost Haunting",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9iu.jpg",
       "screenshots": [
-        "https://media.rawg.io/media/screenshots/cd6/cd6143b790fd379d1f7e4987ae9a97fb.jpg",
-        "https://media.rawg.io/media/screenshots/a97/a970f09dfc193e0d2013ad6309da6b30.jpg",
-        "https://media.rawg.io/media/screenshots/cfb/cfb4d55a346aa0c2574ced1e387b3930.jpg",
-        "https://media.rawg.io/media/screenshots/142/142aa3c5d6a1c92633cf49ebfde40037.jpg",
-        "https://media.rawg.io/media/screenshots/f22/f2201c780fe1cc5a4720243bab91cb60.jpg",
-        "https://media.rawg.io/media/screenshots/a2c/a2c2404a35fdf1dc4d7e2ab1f1d41191.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjeo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjep.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjeq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjer.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjes.jpg"
       ],
-      "genre": "ألعاب فيديو",
+      "genre": "تأشير ونقر • مغامرة",
       "developers": [
-        "Harvester Games"
+        "Three Headed Monkey Studios"
       ],
       "publishers": [
-        "11 bit studios"
+        "Daedalic Entertainment"
       ],
-      "releaseDate": "2027-03-09",
+      "releaseDate": "2027-03-10",
       "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
-        "PC"
+        "PC",
+        "PS5"
       ],
       "rating": null,
-      "descriptionAr": "تعرف على تروي، حارس البوابة الجديد عند معبر سكة حديد مهجور في مكان مجهول، والذي يحاول يائسًا إنقاذ زواجه. من المفترض أن تكون المهمة بسيطة: قضاء شهر واحد في البرج، والسيطرة على بوابة العبور، والبقاء رصينًا، وإثبات لزوجته أنه قادر على التغيير. بينما تبقيك جداول القطارات والمهمات اليومية في الداخل، هناك شيء ينتظرك في الضباب خلف المعبر. سيكون كشف الغموض ومساعدة تروي في إصلاح حياته أصعب مما تعتقد. Trainwatch عبارة عن لعبة رعب نفسي جديدة لإدارة الوقت من شركة Harvester Games، المطور الفردي الشهير الذي ابتكر ألعاب The Cat Lady وDownfall وLorelai وBurnhouse Lane. تحقق من الجدول الزمني. أنزل البوابات، وشاهد مرور القطار، ثم ارفعها مرة أخرى. عمل حارس البوابة بسيط ومتكرر وممل تقريبًا - إلى أن تجعلك كل مهمة، وكل مكالمة غريبة، وكل خطوة في الضباب تتساءل عما هو مهم حقًا. تعلم الروتين، واحترم الساعة، ولكن الأهم من ذلك هو الوفاء بوعدك بالاتصال بزوجتك كل يوم."
+      "descriptionAr": "GHOST HAUNTING هي مغامرة مرحة ثنائية الأبعاد تعتمد على التوجيه والنقر وبدقة منخفضة بشكل رائع. تحية محبة للمغامرات الرسومية في التسعينيات - مع أفضل ما في ذلك الوقت وراحة اليوم. Grinsemuskelkater مضمون (لا توجد مسؤولية عن الضرر الدائم)!"
     },
     {
       "id": "shadow-of-the-road",
@@ -3000,6 +4074,39 @@
       "descriptionAr": "Shadow of the Road هي لعبة تقمص أدوار تعتمد على القصة وتعتمد على الأدوار، حيث تلتقي اليابان الإقطاعية بالسحر والآلة. قم بتجميع فريقك من مجموعة متنوعة من الشخصيات واختبر مهاراتك ضد أدوات اليوكاي والبخار. شق طريقك الخاص من خلال قصة غامرة وقم بتغيير مصير الإمبراطورية."
     },
     {
+      "id": "trainwatch",
+      "rawgId": 1020431,
+      "igdbId": 355613,
+      "title": "Trainwatch",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa51x.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0ri.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0rk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0rj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0rm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0ro.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0rl.jpg"
+      ],
+      "genre": "محاكاة • مغامرة",
+      "developers": [
+        "Harvester Games"
+      ],
+      "publishers": [
+        "11 bit studios"
+      ],
+      "releaseDate": "2027-03-10",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "تعرف على تروي، حارس البوابة الجديد عند معبر سكة حديد مهجور في مكان مجهول، والذي يحاول يائسًا إنقاذ زواجه. من المفترض أن تكون المهمة بسيطة: قضاء شهر واحد في البرج، والسيطرة على بوابة العبور، والبقاء رصينًا، وإثبات لزوجته أنه قادر على التغيير. بينما تبقيك جداول القطارات والمهمات اليومية في الداخل، هناك شيء ينتظرك في الضباب خلف المعبر. سيكون كشف الغموض ومساعدة تروي في إصلاح حياته أصعب مما تعتقد. Trainwatch عبارة عن لعبة رعب نفسي جديدة لإدارة الوقت من شركة Harvester Games، المطور الفردي الشهير الذي ابتكر ألعاب The Cat Lady وDownfall وLorelai وBurnhouse Lane. تحقق من الجدول الزمني. أنزل البوابات، وشاهد مرور القطار، ثم ارفعها مرة أخرى. عمل حارس البوابة بسيط ومتكرر وممل تقريبًا - إلى أن تجعلك كل مهمة، وكل مكالمة غريبة، وكل خطوة في الضباب تتساءل عما هو مهم حقًا. تعلم الروتين، واحترم الساعة، ولكن الأهم من ذلك هو الوفاء بوعدك بالاتصال بزوجتك كل يوم."
+    },
+    {
       "id": "category-connections",
       "rawgId": null,
       "igdbId": 420902,
@@ -3031,6 +4138,40 @@
       ],
       "rating": null,
       "descriptionAr": "Category Connections هي لعبة ألغاز رائعة حيث يمكنك فرز 3000 شيء إلى 100 فئة. لا مؤقتات، لا ضغوط، مجرد شبكة كبيرة من الأشياء التي يمكنك تنظيمها. مثالية لفترة ما بعد الظهر الممطرة."
+    },
+    {
+      "id": "my-arms-are-longer-now",
+      "rawgId": null,
+      "igdbId": 318887,
+      "title": "My Arms Are Longer Now",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u0b.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu680.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu681.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu682.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu683.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu684.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Toot Games"
+      ],
+      "publishers": [
+        "Jackbox Games"
+      ],
+      "releaseDate": "2027-03-11",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "أنت لص مقزز بذراع طويلة. قم بالتمرير على شكل ثعبان عبر المستويات، أو انسحب مثل سلك مفرغ، أو ارتدي جوربًا لإغراء حارس وحيد - كل ما يتطلبه الأمر لتنفيذ السرقة المثالية!"
     },
     {
       "id": "phase-zero",
@@ -3097,6 +4238,106 @@
       "descriptionAr": "قم بقيادة شاحنة نصف نقل يبلغ وزنها 40 طنًا عبر السهول الساحلية في الجنوب الأمريكي، وقم بإدارة العديد من الوظائف والمقطورات والطرق. قم بتعزيز سمعتك من مبتدئ إلى مالك ومشغل مخضرم، وتفادي الكوارث والمنافسين لتصبح بطل الطريق المفتوح."
     },
     {
+      "id": "the-talos-principle-3",
+      "rawgId": null,
+      "igdbId": 401496,
+      "title": "The Talos Principle III",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod347.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ays.jpg"
+      ],
+      "genre": "ألغاز • مغامرة",
+      "developers": [
+        "Croteam"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "releaseDate": "2027-03-11",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Talos Principle 3 هو الفصل الأخير من سلسلة ألغاز منظور الشخص الأول المثيرة للتفكير، حيث يأخذك في رحلة كونية عبر أكثر من اثني عشر عالمًا ويختبر عقلك بتحديات جديدة تمامًا."
+    },
+    {
+      "id": "earth-defense-force-6-2-invaders-from-another-world",
+      "rawgId": null,
+      "igdbId": 414910,
+      "title": "Earth Defense Force 6.2: Invaders from Another World",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxsl.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vav.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14var.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vas.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vat.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vau.jpg"
+      ],
+      "genre": "تصويب",
+      "developers": [
+        "Sandlot"
+      ],
+      "publishers": [
+        "D3 Publisher"
+      ],
+      "releaseDate": "2027-03-18",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Earth Defense Force 6.2: Invaders from Another World هو الإصدار الأحدث في سلسلة Earth Defense Force، وتحديث مهم للعبة Earth Defense Force 6، التي استحوذت على اهتمام أكثر من مليون لاعب حول العالم. سيتم الارتقاء بجاذبية السلسلة المميزة — الشعور الساحق باليأس والشعور المبهج بهزيمة عدد لا يحصى من الأعداء — إلى المستوى التالي من خلال التطورات الخاصة بـ PS5."
+    },
+    {
+      "id": "the-apothecary-diaries-the-false-imperial-brother",
+      "rawgId": null,
+      "igdbId": 417180,
+      "title": "The Apothecary Diaries: The False Imperial Brother",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv97.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w6.jpg"
+      ],
+      "genre": "ألغاز • مغامرة",
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "releaseDate": "2027-03-18",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "استكشف الألغاز واصنع الطب واكتشف الحقيقة في هذه القصة الجديدة تمامًا من The Apothecary Diaries. استكشف القصر الخلفي والعاصمة لجمع الأدلة واستجواب الشهود، ثم قم بتجميع ما تعلمته في نظريات واستنتاجات لحل الألغاز المثيرة في لعبة المغامرة المترامية الأطراف هذه."
+    },
+    {
       "id": "the-duskbloods",
       "rawgId": null,
       "igdbId": 338104,
@@ -3128,6 +4369,41 @@
       ],
       "rating": null,
       "descriptionAr": "لعبة PvPvE متعددة اللاعبين عبر الإنترنت حيث يتنافس اللاعبون من أجل التفوق فيما بينهم وضد الأعداء الأقوياء. العب بشخصية \"Bloodsworn\"؛ مجموعة تجاوزت القوة البشرية بفضل دمائهم الخاصة، وتلقي بنفسك في معركة عنيفة من أجل \"الدم الأول\" مع اقتراب شفق البشرية. سوف تتدفق دموع القمر لشخص واحد وحده."
+    },
+    {
+      "id": "xplorite",
+      "rawgId": null,
+      "igdbId": 364273,
+      "title": "Xplorite",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6jz.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyuoy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyup2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyup5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyupf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyuph.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyup8.jpg"
+      ],
+      "genre": "منصات • مغامرة",
+      "developers": [
+        "Indie Two Games"
+      ],
+      "publishers": [
+        "Purple Play"
+      ],
+      "releaseDate": "2027-03-18",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "Xplorite عبارة عن لعبة ميترويدفانيا لاستكشاف الحركة ثنائية الأبعاد مرسومة يدويًا ومليئة بالأعداء والأسرار. العب مكان Sy واستكشف أعماق كوكب Nargal بحثًا عن فريق البحث المفقود. سافر عبر مناطق أحيائية مختلفة مليئة بالأعداء والمخاطر وحاول اكتشاف ما يحدث على هذا الكوكب."
     },
     {
       "id": "resident-evil-requiem-echoes-of-spencer",
@@ -3165,33 +4441,106 @@
       "descriptionAr": "إضافة قصصية رسمية للعبة Resident Evil Requiem تدور أحداثها في شتاء عام 2021، حيث تنطلق فرقة Hound Wolf Squad بقيادة كريس ريدفيلد في مهمة خطيرة للعثور على مؤسس شركة Umbrella، أوزويل سبنسر، واستخراجه."
     },
     {
-      "id": "mr-records",
-      "rawgId": 1021345,
-      "igdbId": null,
-      "title": "Mr. Records",
-      "cover": "https://media.rawg.io/media/screenshots/15a/15ab5f2136b8faa2ce29bafe3d2014b5.jpg",
+      "id": "baptiste",
+      "rawgId": null,
+      "igdbId": 332314,
+      "title": "Baptiste",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9fi5.jpg",
       "screenshots": [
-        "https://media.rawg.io/media/screenshots/811/8118cb9f39520dca95e5b2bbc4f1ec3a.jpg",
-        "https://media.rawg.io/media/screenshots/5ae/5ae429c03fa287b090b295429ac1c8e4.jpg",
-        "https://media.rawg.io/media/screenshots/f47/f47b7fc24e184852ba578df15d812f89.jpg",
-        "https://media.rawg.io/media/screenshots/66e/66e33d010b9da478e795a94f370bb7fe.jpg",
-        "https://media.rawg.io/media/screenshots/c05/c052934e4160695398538e3d7c5efbf9.jpg",
-        "https://media.rawg.io/media/screenshots/5a1/5a14066774ed1ff4367f5b3a6ed3b70a.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvghu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvghs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvghr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvght.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvghv.jpg"
       ],
-      "genre": "ألعاب فيديو",
+      "genre": "مغامرة • ألعاب مستقلة",
       "developers": [
-        "Glee-Cheese Studio"
+        "Digital Dreams",
+        "Firenut Games"
       ],
       "publishers": [
-        "Wired Productions"
+        "Firenut Games"
       ],
-      "releaseDate": "2027-03-24",
+      "releaseDate": "2027-03-25",
       "releaseWindow": null,
       "tba": false,
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
-        "PC"
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "انغمس في تجربة مباشرة ستجعلك تشعر بكل قشعريرة كما لو كانت حقيقية. الخط الفاصل بين اللعبة والواقع يصبح أكثر ضبابية مع كل خطوة تتخذها. استكشف قصرًا حيث ينتظرك الرعب في كل ظل. ستسحبك الدبلجة الرائعة والمسار الصوتي إلى أعماق الكابوس. سيصبح الظلام عدوك الأكثر رعبًا، وسيضع شجاعتك على المحك في كل زاوية. العب بشخصية توم، الشاب الذي لا يزال يعاني من المأساة. بعد فقدان والده، يرافق والدته سارة في ما ينبغي أن يكون بداية جديدة. لكن أشباح الماضي تهدد باستهلاكه. هل يمكنك السيطرة على حصار شياطينه الداخلية؟ قم بفك الأسرار الشنيعة التي تخفي كل لوح أرضي وكل صدع على الجدران. سيكشف كل اكتشاف عن قصة من الألم والرعب التي يصعب تصديقها. انغمس في عالم حيث يتعايش الجمال والرعب في رقصة مروعة."
+    },
+    {
+      "id": "gungrave-g-o-r-e-blood-heat",
+      "rawgId": null,
+      "igdbId": 370130,
+      "title": "Gungrave G.O.R.E: Blood Heat",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaohu.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgq9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqk.jpg"
+      ],
+      "genre": "قتال • تصويب",
+      "developers": [
+        "Iggymob"
+      ],
+      "publishers": [
+        "Iggymob"
+      ],
+      "releaseDate": "2027-03-25",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Gungrave G.O.R.E: Blood Heat هي لعبة حركة من منظور الشخص الثالث تعيد صياغة Gungrave G.O.R.E برسومات محدثة وأنظمة قتال منقحة ومواجهات مُعاد تصميمها. يتحكم اللاعبون في Grave، وهو حامل السلاح الذي تم إحياؤه والذي يقاتل جحافل من الأعداء باستخدام مزيج من اللعب بالأسلحة النارية والهجمات من مسافة قريبة والقتال القائم على التحرير والسرد. تركز اللعبة على الحركة سريعة الوتيرة والمعارك واسعة النطاق وأسلوب \"الباليه الرصاصي\" المميز للسلسلة."
+    },
+    {
+      "id": "mr-records",
+      "rawgId": 1021345,
+      "igdbId": 404712,
+      "title": "Mr. Records",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mf.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nru.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nry.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrz.jpg"
+      ],
+      "genre": "منصات • مغامرة",
+      "developers": [
+        "Glee-Cheese Studio"
+      ],
+      "publishers": [
+        "Wired Productions",
+        "Gamersky Games"
+      ],
+      "releaseDate": "2027-03-25",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
       ],
       "rating": null,
       "descriptionAr": "السيد. RECORDS هي مغامرة راقية حيث ينقلك كل الفينيل إلى عالم من الذكريات والعاطفة، حيث ستقفز وتنزلق وتتحرك عبر المناظر الطبيعية المخدرة في الوقت المناسب مع الموسيقى.​ إلى جانب كلبه المخلص Buzz، يرحب جورج بمجموعة ملونة من الشخصيات في متجر التسجيلات الخاص به كل يوم. ومع فتح سجلات جديدة، تعمل كل عملية بيع على تعميق علاقته بالعملاء، والكشف عن القصص الصادقة، والكشف عن دروس الحياة المهمة، وتكوين صداقات دائمة على طول الطريق. عندما تُغلق المصاريع ويغلق المتجر ليلاً، تعود السجلات إلى الحياة. يتحول كل مسار إلى رحلة إيقاعية قابلة للتشغيل من خلال خيال جورج. بعض الأغاني سوف تجعلك تبتسم. والبعض الآخر سوف يصل إلى عمق أكبر في اللحظة التي تسقط فيها الإبرة، مما يذكرك بأنه لم يفت الأوان أبدًا لبدء الحياة أخيرًا."
@@ -3229,6 +4578,43 @@
       ],
       "rating": null,
       "descriptionAr": "The Expanse: Osiris Reborn هي لعبة RPG أكشن من منظور الشخص الثالث تدور أحداثها في عالم The Expanse. أنت لست بطلاً، بل مرتزق بسيط وجد نفسه في المكان الخطأ في الوقت الخطأ. قم بتجميع فريق، واخترق شبكة الأكاذيب واترك بصمتك على تاريخ النظام الشمسي."
+    },
+    {
+      "id": "toxic-crusaders",
+      "rawgId": null,
+      "igdbId": 252349,
+      "title": "Toxic Crusaders",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzcj.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv29.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2f.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2a.jpg"
+      ],
+      "genre": "قتال سريع • مغامرة",
+      "developers": [
+        "Retroware"
+      ],
+      "publishers": [
+        "Retroware",
+        "Screenwave Media"
+      ],
+      "releaseDate": "2027-04-01",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "يعود The Toxic Crusaders في لعبة جديدة كليًا ومليئة بالإثارة للتغلب على لاعب واحد إلى أربعة لاعبين! احصل على ممسحتك وتنورتك القصيرة وموقفك، واستعد لتنظيف شوارع ترومافيل المزعجة، كل واحد من المجرمين المشعين في كل مرة!"
     },
     {
       "id": "erosion",
@@ -3356,11 +4742,10 @@
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
+        "PS5",
         "Xbox",
         "Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
+        "PC"
       ],
       "rating": null,
       "descriptionAr": "لقد بدأت المعركة النهائية لتقرير مصير العالم. انطلق إلى السماء، وحدد مسارك، وقف مع رفاقك ضد Sephiroth للمرة الأخيرة. كوكب واسع ينتظر. كل شيء يؤدي هنا."
@@ -3601,6 +4986,38 @@
       ],
       "rating": null,
       "descriptionAr": "Back 4 Blood 2 هي لعبة إطلاق نار تعاونية مليئة بالإثارة من منظور الشخص الأول. أنشئ منظفًا مخصصًا بعتاد مخصص، واكبح جماح الحشد بقدرات قتالية فريدة وقابلة للتكيف، وساعد المجتمع على استعادة السيطرة على Ridden."
+    },
+    {
+      "id": "squadron-42",
+      "rawgId": null,
+      "igdbId": 19128,
+      "title": "Squadron 42",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3pg.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvgzk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvgzo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwx5x.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwx5t.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvgzn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwx5n.jpg"
+      ],
+      "genre": "تصويب • محاكاة",
+      "developers": [
+        "Cloud Imperium Games Corporation"
+      ],
+      "publishers": [
+        "Cloud Imperium Games Corporation"
+      ],
+      "releaseDate": "2027-06-30",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "العب دور طيار قتالي مبتدئ في البحرية UEE في مغامرة سينمائية ملحمية للاعب واحد تدور أحداثها في عالم Star Citizen. قاتل في النجوم ووجهًا لوجه بينما تنتقل بسلاسة بين القتال الجوي والقتال البري. قم بالخدمة على متن سفينة حربية ضخمة ضخمة تابعة للبحرية حيث تتفاعل شخصيتك المخصصة وتبني علاقات مع طاقم حي يتنفس. يجلب التقاط الأداء المتطور مشاعر وحياة غير مسبوقة لبعض الممثلين المفضلين لديك. تعمل لعبة Squadron 42، المدعومة بواسطة StarEngine، على الارتقاء برسومات الألعاب ودقتها إلى المستوى التالي."
     },
     {
       "id": "parking-in-tight-spaces",
@@ -3868,6 +5285,41 @@
       "descriptionAr": "أنت عقعق بجناح واحد، وقطيع مفقود، وهاجس غير صحي بنجم ساقط. اسرق الحلي اللامعة، وتسبب الفوضى، وألصق منقارك في مكان لا ينتمي إليه."
     },
     {
+      "id": "bel-s-fanfare",
+      "rawgId": null,
+      "igdbId": 385696,
+      "title": "Bel's Fanfare",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobak5.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf6.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Chibig"
+      ],
+      "publishers": [
+        "Chibig"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "Bel's Fanfare هي لعبة تقمص أدوار تتميز باستكشاف عميق وغني وقتال معبر. ستلعب دور Bel، منظف الهالة الجديد للسفينة الفاخرة The Witch of the Sea."
+    },
+    {
       "id": "bloodstained-the-scarlet-engagement",
       "rawgId": null,
       "igdbId": 347120,
@@ -3932,7 +5384,7 @@
         "PC"
       ],
       "rating": null,
-      "descriptionAr": "Clockwork Revolution هي لعبة تقمص الأدوار من منظور الشخص الأول التي تعمل بنظام Steampunk. بعد أن عثرت على اختراع مذهل يسمح لك بالسفر إلى الماضي، تكتشف أن المدينة التي تسميها وطنك - مدينة أفالون النابضة بالحياة التي تعمل بالطاقة البخارية - قد تم تصميمها بعناية من خلال تغيير الأحداث التاريخية. من خلال العودة إلى اللحظات الرئيسية، سيكون لتفاعلاتك واختياراتك تأثير الفراشة على العالم العميق الذي يحركه السرد وشخصيات Avalon، مما يتسبب في تغييرهم والتفاعل بطرق غير مسبوقة."
+      "descriptionAr": "Clockwork Revolution هي لعبة تقمص أدوار من منظور الشخص الأول تعمل بنظام Steampunk. بعد أن عثرت على اختراع مذهل يسمح لك بالسفر إلى الماضي، تكتشف أن المدينة التي تسميها وطنك - مدينة أفالون النابضة بالحياة التي تعمل بالطاقة البخارية - قد تم تصميمها بعناية من خلال تغيير الأحداث التاريخية. من خلال العودة إلى اللحظات الرئيسية، سيكون لتفاعلاتك واختياراتك تأثير الفراشة على العالم العميق الذي يحركه السرد وشخصيات Avalon، مما يتسبب في تغييرهم والتفاعل بطرق غير مسبوقة."
     },
     {
       "id": "crazy-taxi-world-tour",
@@ -4126,6 +5578,72 @@
       "descriptionAr": "Enginefall هي لعبة إطلاق نار يقودها اللاعب وتدور أحداثها في قطارات عملاقة بعد نهاية العالم. ابدأ في ذيل الطائرة بمفردك أو مع الأصدقاء بينما تقوم بالتنقيب والتصنيع والبناء في طريقك إلى الدرجة الأولى. استولي على سيارة ذات معدات أفضل بالسيارة، واهرب مع الغنائم ذات القيمة العالية لترقية منزلك الشخصي على القضبان."
     },
     {
+      "id": "exterminauts",
+      "rawgId": null,
+      "igdbId": 414975,
+      "title": "Exterminauts",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhq.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vow.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vp0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vp1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vox.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14voy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vot.jpg"
+      ],
+      "genre": "تصويب • مغامرة",
+      "developers": [
+        "Behaviour Interactive"
+      ],
+      "publishers": [
+        "Level Infinite"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Exterminauts هي لعبة إطلاق نار تعاونية من منظور شخص ثالث في وضع لاعب ضد البيئة (PvE) تستخدم أدوات كهربائية مسلحة وأدوات علمية مجنونة لإبادة الآفات الغريبة. احصل على عقود MegaCorp وسط اشتباكات السيطرة على الطاقة، بينما يعطل تعطش الكائنات الفضائية للبلازما متعددة الأشكال الخطط. لكمة في. تنظيف. الحصول على أموال."
+    },
+    {
+      "id": "farsight",
+      "rawgId": null,
+      "igdbId": 403852,
+      "title": "Farsight",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5fv.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kba.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbk.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Studio Noori"
+      ],
+      "publishers": [
+        "Studio Noori"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "هناك خطأ كبير في عينيك. يقوم فحص العين الروتيني بسحبك إلى المنزل داخل الجهاز. احذر. الأرقام الموجودة في الصورة أقرب مما تبدو."
+    },
+    {
       "id": "fate-trigger",
       "rawgId": null,
       "igdbId": 317124,
@@ -4158,6 +5676,39 @@
       ],
       "rating": null,
       "descriptionAr": "Fate Trigger هي لعبة إطلاق نار تكتيكية ثلاثية الأبعاد بأسلوب الرسوم المتحركة، تعتمد على البطل ومدعومة بـ UE5، وهي متاحة عبر منصات متعددة. انغمس في عالم ديناميكي من الجزر العائمة، وكن قناصًا يتمتع بمهارات خاصة غير عادية، وانخرط في مواجهات حياة أو موت مثيرة ومذهلة!"
+    },
+    {
+      "id": "hack-95",
+      "rawgId": null,
+      "igdbId": 405079,
+      "title": "Hack '95",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc73l.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7o.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7l.jpg"
+      ],
+      "genre": "ألعاب مستقلة",
+      "developers": [
+        "Village Studio"
+      ],
+      "publishers": [
+        "Village Studio",
+        "PQube"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "السفر عبر الزمن إلى عام 1995 في رحلة اختراق الكمبيوتر المعتمدة على البطاقة. قم بالقضاء على شركة ناشئة في مجال التكنولوجيا الشريرة ووكالة حكومية غامضة لتصبح إلهًا للمهووسين والمهووسين بالفضاء الإلكتروني. كل ذلك أثناء تلقي المساعدة من كلب افتراضي منفلت."
     },
     {
       "id": "hello-sunshine",
@@ -4258,6 +5809,41 @@
       ],
       "rating": null,
       "descriptionAr": "أطلق العنان لغرائز البقاء لديك. ادخل إلى المدينة الشريرة وواجه الرعب المتزايد واكتشف الحقيقة المقلقة وراء انحدار المدينة إلى الجنون. هل أنت مستعد لمواجهة أعمق مخاوفك؟"
+    },
+    {
+      "id": "inkblood",
+      "rawgId": null,
+      "igdbId": 380440,
+      "title": "Inkblood",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coay9l.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10oxl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10oxk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10oxn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10oxo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10oxp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10oxm.jpg"
+      ],
+      "genre": "تأشير ونقر • ألغاز",
+      "developers": [
+        "Hey Bird!"
+      ],
+      "publishers": [
+        "Critical Reflex"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "أنت محقق يتتبع أثر الموت. هناك طائفة دينية تعمل، وقد اختفى سلفك، وتتأرجح المنطقة على حافة الفوضى. العثور على الحقيقة. دعم محاكم التفتيش. لا تفشل."
     },
     {
       "id": "intergalactic-the-heretic-prophet",
@@ -4723,6 +6309,108 @@
       "descriptionAr": "كل خطوة تقوم بها يتبعها شرطي ضخم. قم بغضبه أو تملقه أو خيبة أمله أو خداعه أو حتى الرومانسية له للهروب في هذه المحاكاة الغامرة الكافكاوية."
     },
     {
+      "id": "monster-hunter-wilds-ascendance",
+      "rawgId": null,
+      "igdbId": 404709,
+      "title": "Monster Hunter Wilds: Ascendance",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6oe.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc141gb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc141gd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc141ge.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc141g7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc141g9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc141gc.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [],
+      "publishers": [
+        "Capcom"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": true,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "تم الإعلان عن التوسعة الضخمة للعبة Monster Hunter Wilds: Ascendance!"
+    },
+    {
+      "id": "moosa-dirty-fate",
+      "rawgId": null,
+      "igdbId": 396026,
+      "title": "Moosa: Dirty Fate",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwx.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8m.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8o.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8q.jpg"
+      ],
+      "genre": "مغامرة",
+      "developers": [
+        "Iggymob"
+      ],
+      "publishers": [
+        "Iggymob"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "MOOSA: Dirty Fate هي لعبة حركة مظلمة مستوحاة من التاريخ الكوري. \"موسا\" معناه الشخص الذي يتقن الفنون القتالية ويعمل في هذا المجال. MOOSA: Dirty Fate هي لعبة حركية مبنية على قصة انتقام MOOSA ومسؤوليتها وطموحها، والتي تتمحور حول كوريا في القرن السابع عشر. واجه الوحوش المرعبة، واكشف الحقيقة وراء المصير الملعون، وقاتل لإنقاذ شعبك."
+    },
+    {
+      "id": "my-time-at-evershine",
+      "rawgId": null,
+      "igdbId": 316012,
+      "title": "My Time at Evershine",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co997d.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv0ao.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv0an.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv0ap.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv0ak.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv0am.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv0al.jpg"
+      ],
+      "genre": "تقمص أدوار • محاكاة",
+      "developers": [
+        "Pathea Games"
+      ],
+      "publishers": [
+        "Pathea Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "كن حاكمًا لمستوطنة جديدة تمامًا على أطراف المدن الحرة، في مواجهة إمبراطورية دوفوس القديرة. قم بتجنيد المستوطنين، وبناء البنية التحتية، وترويض البراري، وقيادة شعبك ليصبحوا حجر الزاوية الجديد للتحالف في لعبة تقمص الأدوار المحاكاة المليئة بالمغامرات!"
+    },
+    {
       "id": "nakwon-last-paradise",
       "rawgId": null,
       "igdbId": 266732,
@@ -4919,6 +6607,39 @@
       "descriptionAr": "Out Fishing هي لعبة صيد رعب من منظور الشخص الأول تدور أحداثها حول بحيرة نائية متدهورة. يلعب اللاعبون دور الصياد الوحيد الذي يحاول كسب لقمة العيش بينما تظهر الذكريات المزعجة والأحداث الخارقة للطبيعة تدريجيًا. من خلال الجمع بين الاستكشاف البطيء والرعب النفسي وحلقة البقاء البسيطة، تطمس اللعبة الخط الفاصل بين العزلة الهادئة والفزع الزاحف."
     },
     {
+      "id": "pok-mon-waves",
+      "rawgId": null,
+      "igdbId": 393104,
+      "title": "Pokémon Waves",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo9j.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fcs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fcx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fct.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fcu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fcv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fcw.jpg"
+      ],
+      "genre": "تقمص أدوار",
+      "developers": [
+        "Game Freak"
+      ],
+      "publishers": [
+        "The Pokémon Company",
+        "Nintendo"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2"
+      ],
+      "rating": null,
+      "descriptionAr": "Pokémon Winds وPokémon Waves هي ألعاب فيديو لعب الأدوار قادمة تم تطويرها بواسطة Game Freak ونشرتها Nintendo وThe Pokémon Company لجهاز Nintendo Switch 2. تم الإعلان عنها في 27 فبراير 2026، في الذكرى الثلاثين للامتياز، وهي الدفعات الأولى في الجيل العاشر من سلسلة ألعاب فيديو Pokémon والأولى المتوفرة حصريًا على Switch 2. ومن المقرر إصدارها في عام 2027."
+    },
+    {
       "id": "pok-mon-winds",
       "rawgId": null,
       "igdbId": 393105,
@@ -5043,6 +6764,38 @@
       ],
       "rating": null,
       "descriptionAr": "أنشئ مجموعتك الخاصة من أحجار النرد القابلة للتخصيص وشق طريقك عبر الزنزانة في لعبة روجلايك هذه التي تعتمد على تبادل الأدوار. قم بالتدحرج وإعادة التدوير وإنشاء مجموعات قوية مستوحاة من لعبة النرد الكلاسيكية Generala. اسحر النرد الخاص بك، وتلاعب بالاحتمالات، واكتشف تصميمات جديدة مع كل جولة."
+    },
+    {
+      "id": "rooted",
+      "rawgId": null,
+      "igdbId": 194616,
+      "title": "Rooted",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4kop.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scg8v8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sciimw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sciimx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sciimz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sciin0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sciimy.jpg"
+      ],
+      "genre": "محاكاة • استراتيجية",
+      "developers": [
+        "Headlight Studio"
+      ],
+      "publishers": [
+        "Headlight Studio"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "في لعبة البقاء الفردية والمتعددة اللاعبين هذه، استكشف عالمًا قديمًا متضخمًا مليئًا بالمخاطر. قم بالإنقاذ، والبناء، والحرفية، والصيد،... وحاول البقاء على قيد الحياة بمفردك أو مع أصدقائك في بيئة ما بعد نهاية العالم المتطورة والرائعة. مدعوم من محرك غير واقعي 5."
     },
     {
       "id": "sea-of-remnants",
@@ -5270,6 +7023,39 @@
       "descriptionAr": "The Bornless هي لعبة إطلاق نار من منظور الشخص الأول (FPS) مليئة بمجموعة متنوعة من أوضاع اللعب. انغمس في أسلوب اللعب التعاوني الذي يصمد فيه الرجل الأخير أو جرّب وضع الشيطان المثير مقابل وضع التلميذ، كل ذلك في عالم مليء بالرعب. يقترن اللاعبون ويشكلون فرقًا، ويستحضرون الشياطين للمساعدة في القتال، ويستخدمون التخطيط الاستراتيجي وإدارة الموارد من أجل البقاء. سواء اخترت أسلوب لعب عدواني أو كنت تفضل أسلوبًا أكثر حذرًا، فالخيار لك. انضم إلى فصيل أو أنشئه واجمع موارد متنوعة لترقية مخبأك الآمن وتحسينه أو تخصيص معداتك لإضفاء مظهر جديد على ترسانتك أثناء خوضك حربًا مع الفصائل الأخرى. ستختبر أيضًا تقاليد عميقة وقصة تتضمن جميع الشخصيات الموجودة في عالم Bornless، والتي سيتم الكشف عنها عندما يكتشف اللاعبون الحقائق."
     },
     {
+      "id": "the-florist",
+      "rawgId": null,
+      "igdbId": 375635,
+      "title": "The Florist",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarv1.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1043d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1043e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1043a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1043b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1043c.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Unclear Games"
+      ],
+      "publishers": [
+        "Unclear Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "تجربة رعب البقاء الكلاسيكية، تدور أحداثها في بلدة مليئة بالزهور القاتلة والجميلة."
+    },
+    {
       "id": "the-free-shepherd",
       "rawgId": null,
       "igdbId": 381202,
@@ -5402,6 +7188,38 @@
       "descriptionAr": "الخوف الحقيقي هو البدائي. انطلق في تجربة رعب البقاء القائمة على المراوغة ضد صيادي الطبيعة المطلقين - الديناصورات. استكشف مرافق الأبحاث المتضخمة والتي تقع في برية خصبة. كن واسع الحيلة أثناء التهرب، والتشتيت، والبقاء على قيد الحياة، وكشف الغموض الموجود في قلب الجزيرة."
     },
     {
+      "id": "the-pines",
+      "rawgId": null,
+      "igdbId": 403885,
+      "title": "The Pines",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5hf.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kh8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kh2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kh4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kh1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kh3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kh7.jpg"
+      ],
+      "genre": "تقمص أدوار",
+      "developers": [
+        "Studio Abattoir"
+      ],
+      "publishers": [
+        "Silver Lining Interactive"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "لعبة تقمص أدوار رعب نفسي حيث يكون لكل خيار عواقب. بعد فشل قضية، يصل المحقق السابق \"إدوارد ووكر\" إلى \"ذا باينز\"، وهو ملاذ منعزل مع معالجين في الموقع ووعد بالسلام. ولكن تحت هذا الهدوء المبني بعناية، هناك شيء خاطئ للغاية."
+    },
+    {
       "id": "the-war-of-the-worlds-siberia",
       "rawgId": null,
       "igdbId": 323955,
@@ -5503,6 +7321,40 @@
       "descriptionAr": "The Wolf Among Us 2 هي لعبة مغامرات رسومية عرضية. إنه تكملة لـ The Wolf Among Us وتدور أحداثه بعد ستة أشهر من أحداث اللعبة الأولى. اتبع Bigby Wolf في قصة جديدة مليئة بشخصيات غير ملونة من القصص الخيالية الشهيرة."
     },
     {
+      "id": "tom-clancy-s-rainbow-6-tactics",
+      "rawgId": null,
+      "igdbId": 414967,
+      "title": "Tom Clancy's Rainbow 6 Tactics",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhl.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vqi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vq6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vqc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vql.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vq4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vq8.jpg"
+      ],
+      "genre": "استراتيجية • استراتيجية أدوار",
+      "developers": [
+        "Ubisoft Paris"
+      ],
+      "publishers": [
+        "Ubisoft Entertainment"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Tom Clancy’s Rainbow Six Tactics هي لعبة تكتيكية تعتمد على تبادل الأدوار تدور أحداثها في عالم R6. قيادة فرق العمليات في معارك متوترة، وتنفيذ خروقات متزامنة، واستغلال التدمير، وكشف المؤامرة."
+    },
+    {
       "id": "vindictus-defying-fate",
       "rawgId": null,
       "igdbId": 289155,
@@ -5601,6 +7453,40 @@
       ],
       "rating": null,
       "descriptionAr": "تستيقظ وتجد نفسك في تررم ضخم. استكشف والتقي بالشخصيات وطوّر هروبك - وعلى طول الطريق، اكتشف أسرار terrarium أيضًا. Vivarium هي لعبة مغامرة تدور حول العثور على المكان الذي تنتمي إليه أثناء البقاء على قيد الحياة في بيئة مألوفة ولكنها غريبة."
+    },
+    {
+      "id": "warhammer-age-of-sigmar-deathmaster",
+      "rawgId": null,
+      "igdbId": 402516,
+      "title": "Warhammer Age of Sigmar: Deathmaster",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3jh.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13f60.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13f61.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13f62.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13f63.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13f64.jpg"
+      ],
+      "genre": "منصات • مغامرة",
+      "developers": [
+        "Old Skull Games"
+      ],
+      "publishers": [
+        "DotEmu"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "العب دور Skaven Assassin المتستر والوحشي في هذه اللعبة الجديدة والمنعشة ولكن الجريئة التي تعتمد على نوع منصات الحركة ثنائية الأبعاد."
     },
     {
       "id": "warlock-dungeons-dragons",
@@ -5725,6 +7611,39 @@
       "descriptionAr": "بداية جديدة لسلسلة Xenoblade قادمة إلى Nintendo Switch 2 في عام 2027."
     },
     {
+      "id": "yakoh-shinobi-ops",
+      "rawgId": null,
+      "igdbId": 389431,
+      "title": "Yakoh: Shinobi Ops",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobign.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11x65.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11x66.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11x67.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11x68.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11x69.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11x6a.jpg"
+      ],
+      "genre": "ألعاب فيديو",
+      "developers": [
+        "ACQUIRE Corp."
+      ],
+      "publishers": [
+        "Shueisha Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "أربعة شينوبي يتربصون في الظلام. صامت كالظلال، يتسابق خلال الليل. لإكمال مهمتهم المميتة، يتقنون فنونهم - الاختباء، والحفاظ على الأرواح، والخداع - أثناء مغامرتهم نحو الموت أو الخلاص. تهرب من المطاردة المتواصلة للصيادين الخالدين، ولن يتم إنجاز مهمتهم إلا من خلال العودة أحياء."
+    },
+    {
       "id": "tomb-raider-catalyst",
       "rawgId": 1015411,
       "igdbId": null,
@@ -5750,6 +7669,41 @@
       ],
       "rating": null,
       "descriptionAr": "يمثل Tomb Raider: Catalyst اتجاهًا جريئًا للمسلسل حيث تشرع Lara Croft في مغامرة جديدة عبر شمال الهند. تدور أحداث لعبة Tomb Raider: Catalyst في أعقاب كارثة أسطورية أطلقت العنان للأسرار القديمة وأيقظت القوى الغامضة التي تحرسها. عندما ينزل صائدو الكنوز الأكثر شهرة من جميع أنحاء العالم إلى المنطقة، تسابق لارا للكشف عن الحقيقة المدفونة تحت المناظر الطبيعية المكسورة وإيقاف أولئك الذين قد يستخدمون قوتها لتحقيق مكاسبهم الخاصة. بينما يصطدم العالم القديم بالحاضر، يجب على لارا أن تقرر بمن تثق من بين المنافسين والحلفاء لمنع وقوع كارثة وحماية سر يمكن أن يعيد تشكيل المستقبل. مدعومًا بمحرك Unreal Engine 5، يقدم Tomb Raider: Catalyst أكبر عالم Tomb Raider حتى الآن حيث ستجتاز لارا مناظر طبيعية مليئة بالأسرار، وتتعمق في المقابر المفقودة المليئة بالألغاز المعقدة، وتحل الألغاز القديمة باستخدام تألقها الذي لا مثيل له وتقنيات المغامرة المخصصة الغنية."
+    },
+    {
+      "id": "becrowned",
+      "rawgId": null,
+      "igdbId": 235901,
+      "title": "Becrowned",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b6o.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd2.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "13th Street Studio"
+      ],
+      "publishers": [
+        "Top Hat Studios"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الأول 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "رعب البقاء السريالي في عالم يقف بين الواقع والأحلام. اكتشف كل ألغاز العالم المظلم، واهرب من مخاوفك، واستكشف العالم المرعب حيث لم تعد النار مشتعلة."
     },
     {
       "id": "game-of-thrones-war-for-westeros",
@@ -6328,6 +8282,41 @@
       "descriptionAr": "لعبة رعب نفسي تلعب فيها دور الوسيط الذي يحقق في اختفاء عائلة. استكشف منزلاً بأجواء قمعية، أغمض عينيك لتسمع ما وراءه، استخدم مرآتك لترى ما لا ينبغي أن يكون موجودًا واكتشف الحقيقة المخبأة داخل جدرانه."
     },
     {
+      "id": "prison-architect-2",
+      "rawgId": null,
+      "igdbId": 282913,
+      "title": "Prison Architect 2",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7n3h.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq53h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq53i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq53j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq53k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq53l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq53m.jpg"
+      ],
+      "genre": "محاكاة • استراتيجية",
+      "developers": [
+        "Kokku",
+        "Double Eleven"
+      ],
+      "publishers": [
+        "Paradox Interactive"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الثاني 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "مرحباً بالمهندسين المعماريين! قم بتصميم وتطوير سجنك المخصص في Prison Architect 2. لقد تحول بناء السجن الكلاسيكي إلى نموذج ثلاثي الأبعاد، والأمر متروك لك لاحتوائه!"
+    },
+    {
       "id": "revamp",
       "rawgId": null,
       "igdbId": 394666,
@@ -6361,25 +8350,25 @@
       "descriptionAr": "تحكم بشخصية دراكولا في لعبة روجلايت هذه للدفاع عن القلعة. قم بتشكيل حصنك غرفة تلو الأخرى، وقم بقيادة جيش من الوحوش، وادخل في المعركة بنفسك لحماية عرشك من الغزاة البشر الذين لا هوادة فيهم. حرب تشن إلى الأبد من أجل الحب الذي لا تستطيع إنقاذه."
     },
     {
-      "id": "squadron-42",
+      "id": "silent-planet-elegy-of-a-dying-world",
       "rawgId": null,
-      "igdbId": 19128,
-      "title": "Squadron 42",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3pg.jpg",
+      "igdbId": 286178,
+      "title": "Silent Planet: Elegy of a Dying World",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9cs.jpg",
       "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvgzk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvgzo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwx5x.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwx5t.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvgzn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwx5n.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13h1e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13h1f.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13h1g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13h1h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13h1i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13h1j.jpg"
       ],
-      "genre": "تصويب • محاكاة",
+      "genre": "منصات • مغامرة",
       "developers": [
-        "Cloud Imperium Games Corporation"
+        "Vertex Zero"
       ],
       "publishers": [
-        "Cloud Imperium Games Corporation"
+        "Red Dunes Games"
       ],
       "releaseDate": null,
       "releaseWindow": "الربع الثاني 2027",
@@ -6387,10 +8376,12 @@
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
-        "PC"
+        "Xbox",
+        "PC",
+        "PS5"
       ],
       "rating": null,
-      "descriptionAr": "العب دور طيار قتالي مبتدئ في البحرية UEE في مغامرة سينمائية ملحمية للاعب واحد تدور أحداثها في عالم Star Citizen. قاتل في النجوم ووجهًا لوجه بينما تنتقل بسلاسة بين قتال الكلاب والقتال البري. قم بالخدمة على متن سفينة رأسمالية ضخمة تابعة للبحرية حيث تتفاعل شخصيتك المخصصة وتبني علاقات مع طاقم حي يتنفس. يجلب التقاط الأداء المتطور مشاعر وحياة غير مسبوقة لبعض الممثلين المفضلين لديك. تعمل لعبة Squadron 42، المدعومة بواسطة StarEngine، على الارتقاء برسومات الألعاب ودقتها إلى المستوى التالي."
+      "descriptionAr": "Silent Planet هي لعبة تمرير جانبية ذات حركة مظلمة تركز على الاستكشاف ومتجذرة في الرعب الكوني. استكشف الممرات الخانقة لمجمع ضخم تحت الأرض مليء ببقايا الرعب التكنولوجي والبيولوجي الذي خلقته حضارة ميتة."
     },
     {
       "id": "totopia",
@@ -6606,6 +8597,40 @@
       "descriptionAr": "\"Sondro Gomez: A Sunova Story\" هي لعبة منصات مليئة بالإثارة والمغامرات تتبع قصة موسيقي فاشل يُدعى Sondro، والذي يجب عليه البحث عن Mystic Orbs التي تمنح الأمنيات واستعادتها لسداد دينه للرجل المقنع الغامض. هل يمكنه العثور عليهم قبل أن يضربه العديد من المحتالين في Sunova؟"
     },
     {
+      "id": "tempus-vitae",
+      "rawgId": null,
+      "igdbId": 404455,
+      "title": "Tempus Vitae",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ca.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mtm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mtn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mto.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mtp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mtq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mtr.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Whiteboard Games"
+      ],
+      "publishers": [
+        "Whiteboard Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "الربع الرابع 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "أنت Alex، رائد فضاء مشرد عبر الزمن ويكشف النقاب عن محطة الفضاء Theia التي حُكم عليها بالفشل في كل من 2185 التي مزقتها الحرب و2385 ما بعد نهاية العالم للعثور على أخيك المفقود. أتقن ترسانة من قدرات السفر عبر الزمن والأسلحة في لعبة الخيال العلمي Metroidvania FPS: Tempus Vitae."
+    },
+    {
       "id": "the-god-slayer",
       "rawgId": null,
       "igdbId": 259874,
@@ -6664,6 +8689,171 @@
       "descriptionAr": "Daba: Land of Water Scar هي مغامرة حركة جميلة تشبه الأرواح تحكي قصة دمية ذات مظهر بشري تستكشف مدينة Guge القديمة خلال نهاية العالم الوشيكة. من خلال خوض معركة مع مجموعة من الأعداء المرعبين، سيكشف قصة هذا العالم المدمر وقصة نفسه. Daba: Land of Water Scar هو عنوان جديد من Dark Star. يحكي قصة دمية من الطين تشبه الإنسان. عندما يكون العالم على وشك الانهيار، تتتبع الدمية مكان وجود شظايا المياه داخل المدينة القديمة، وطوال رحلتها لهزيمة الأعداء والبحث عن إجابات، تكشف قصة العالم والنفس. تتميز اللعبة بمناظر طبيعية مختلفة بما في ذلك الآثار المهجورة والمدينة القديمة الرائعة والسجن الكئيب والوادي المتصدع الشاسع وحقل الثلج الممتد والغابة القاتلة والمدينة العائمة. المستويات غير الخطية مترابطة ومتميزة ومعقدة."
     },
     {
+      "id": "007-first-light-crown-of-aleph",
+      "rawgId": null,
+      "igdbId": 436426,
+      "title": "007 First Light: Crown of Aleph",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzmu.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17gma.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17gmb.jpg"
+      ],
+      "genre": "مغامرة",
+      "developers": [
+        "IO Interactive"
+      ],
+      "publishers": [
+        "IO Interactive"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "فبراير 2027",
+      "tba": true,
+      "isDlc": true,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "منذ زيارة بوند الأخيرة إلى ألف، حافظ MI6 وBawma على تحالف هش. مع رحيل THEIA، تسعى MI6 جاهدة لإعادة بناء شبكة استخباراتها على الأرض، ولدى Bawma اتصالات في كل مكان. لذلك عندما يطلب ملك القراصنة من بوند شخصيًا المساعدة في مسألة حساسة، يرى MI6 فرصة فريدة. في المقابل، يقدم Bawma شيئًا يريده MI6 بشدة: التقدم على Isola Vale، الذي كان مفقودًا منذ نهاية 007 First Light. على الورق، مهمة بوند بسيطة: معرفة من يهدد ملك القراصنة قبل أن يضربهم. من الناحية العملية، يأخذ الأمر 007 إلى عمق قلب صحراء ألف، حيث يكشف كل دليل سرًا آخر وينتهي مسار الخيانة في مكان لم يتوقعه أحد. بين مطاردات الدراجات النارية عالية السرعة والقتلة الذين لا هوادة فيها، فإن مهمة بوند الأولى كعميل 00 ستضع كل مهاراته على المحك."
+    },
+    {
+      "id": "calame",
+      "rawgId": null,
+      "igdbId": 399999,
+      "title": "Calame",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2a7.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhg.jpg"
+      ],
+      "genre": "تقمص أدوار • استراتيجية",
+      "developers": [
+        "Nextale Games"
+      ],
+      "publishers": [
+        "Nextale Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "فبراير 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "في لعبة تقمص الأدوار التكتيكية هذه التي تعتمد على تبادل الأدوار، يمكن للشهرة أن تغير مسار الحرب. قم بقيادة Kenmare وThe Panthers ضد King of Light، وشكل الوقائع من خلال اختياراتك، واستخدم الأسطورة لقلب المعارك."
+    },
+    {
+      "id": "memoria-wake",
+      "rawgId": null,
+      "igdbId": 348349,
+      "title": "Memoria Wake",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5fc.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcyy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcz2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcyh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcyl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcyr.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Team Crescendo"
+      ],
+      "publishers": [
+        "Team Crescendo"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "فبراير 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "حارب الكوابيس في عالم الأحلام بينما تكتشف انعكاسات الماضي في لعبة Memoria Wake، وهي لعبة مغامرات وحركة تشبه الأرواح."
+    },
+    {
+      "id": "the-long-wake-what-remains-observed",
+      "rawgId": null,
+      "igdbId": 432295,
+      "title": "The Long Wake: What Remains Observed",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codta4.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zuc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zu9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zub.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zue.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zua.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zud.jpg"
+      ],
+      "genre": "مغامرة",
+      "developers": [
+        "Spaceboy"
+      ],
+      "publishers": [],
+      "releaseDate": null,
+      "releaseWindow": "فبراير 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "تعود ديسي إلى مسقط رأسها في زاوية ثلجية من أوروبا، لتجد سكانها قد اختفوا. استكشف واجمع الأدلة واعثر على طريقة للخروج قبل نفاد الوقت في لعبة رعب البقاء القديمة هذه من منظور الشخص الثالث مع جمالية مميزة منخفضة التوليف، حيث قد تكشف كل محاولة شيئًا جديدًا."
+    },
+    {
+      "id": "croak",
+      "rawgId": null,
+      "igdbId": 314420,
+      "title": "Croak",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pqa.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxh.jpg"
+      ],
+      "genre": "منصات • ألعاب مستقلة",
+      "developers": [
+        "WoodRunner Games"
+      ],
+      "publishers": [
+        "WoodRunner Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "مارس 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "rating": null,
+      "descriptionAr": "Croak هي لعبة منصات دقيقة وذكية ومليئة بالتحديات تتميز بميكانيكية تصارع مبتكرة. استخدم لسان الأمير للاندفاع والقفز عبر مئات الغرف المصنوعة يدويًا. تعامل مع البيئة أثناء اجتياز مناطق حيوية مميزة، ولكل منها آليات لعب وزعماء فريدون."
+    },
+    {
       "id": "join-us",
       "rawgId": null,
       "igdbId": 370723,
@@ -6698,6 +8888,41 @@
       "descriptionAr": "قم بقيادة طائفة واستعد لنهاية العالم في انضم إلينا، تجربة البقاء التعاونية القادمة في العالم المفتوح. امتطِ الدببة، وابنِ قاعدتك المثالية، واستعد لنهاية العالم."
     },
     {
+      "id": "kiipluu",
+      "rawgId": null,
+      "igdbId": 360602,
+      "title": "Kiipluu",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg92.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mem.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mek.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mel.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mep.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11meq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11men.jpg"
+      ],
+      "genre": "مغامرة",
+      "developers": [
+        "Nieko Games",
+        "Nieko"
+      ],
+      "publishers": [
+        "Nieko"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "مارس 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "descriptionAr": "Kiipluu هي مغامرة تسلل فاضحة تجري أحداثها في عالم وحشي من العصر الحجري الحديث. كل لقاء هو لغز بقاء متوتر. ادرس طرق الدوريات واستخدم العشب الطويل والظلال والصوت والتضاريس لتظل مخفيًا. نصب الفخاخ، أو اضرب من الكمين، أو انزلق دون أن تراه. يمكن أن يصبح اكتشافك قاتلاً بسرعة. عندما تفشل عملية التخفي، يكون القتال سريعًا ووحشيًا ولا يرحم. الأسلحة بدائية. الإصابات مهمة. لا توجد انتصارات سهلة. على طول الطريق، تطارد Kiipluu رحلات روحية تشبه الحلم ورؤى والده، وهو صياد أسطوري يلوح ظله على كل خيار. قراراتك تشكل من ينجو ومن يضيع ونوع الشخص الذي سيصبح عليه Kiipluu. هذه قصة الخوف والبقاء على قيد الحياة والنشأة في عالم يريدك ميتًا."
+    },
+    {
       "id": "no-rest-for-the-wicked",
       "rawgId": 973539,
       "igdbId": null,
@@ -6729,6 +8954,42 @@
       ],
       "rating": null,
       "descriptionAr": "من Moon Studios، يأتي مطورو Ori and the Blind Forest وOri and the Will of the Wisps الحائزين على جوائز، No Rest for the Wicked، وهي لعبة تقمص أدوار أكشن دقيقة وعميقة تهدف إلى إعادة اختراع هذا النوع. العام 841 - وفاة الملك هارول. مع تردد أصداء خبر وفاته في جميع أنحاء المملكة، انتقل التاج إلى ابنه المتغطرس ماغنوس. والأسوأ من ذلك أن الوباء، وهو طاعون غير مقدس لم يُرى منذ ألف عام، قد عاد. إنه يجتاح الأرض ويفسد كل شيء وكل شخص يلمسه. مادريجال سيلين، شخصية طموحة بلا رحمة في الكنيسة، ترى في الوباء فرصة لإثبات نفسها في نظر إلهها. تتلاقى هذه القوات في منطقة إيسولا ساكرا الراكدة، حيث تتقاتل الجماعات المتمردة والحكومة الإقليمية من أجل السيطرة وسط أنقاض الجزيرة المتهالكة. أنت Cerim – عضو في مجموعة من المحاربين المقدسين الغامضين المشبعين بقوى رائعة وأقسموا على هزيمة الوباء بأي ثمن."
+    },
+    {
+      "id": "haunted-paws",
+      "rawgId": null,
+      "igdbId": 302983,
+      "title": "Haunted Paws",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b7r.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsk9z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scska0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scska3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scska1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scska2.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "LazyFlock"
+      ],
+      "publishers": [
+        "LazyFlock"
+      ],
+      "releaseDate": null,
+      "releaseWindow": "مايو 2027",
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "descriptionAr": "Haunted Paws هي لعبة Cozy Coop Horror حيث ستلعب دور جروين يحاولان إنقاذ صديقهما البشري في قصر مسكون. قم بإنشاء الجرو الخاص بك، واستكشف البيئات المخيفة واهزم المخلوقات الشريرة في مغامرة مليئة بالإثارة!"
     },
     {
       "id": "canyons",
@@ -7764,40 +10025,6 @@
       "descriptionAr": "إنها المشاركة الثمانية في سلسلة مغامرات النقطة والنقر Polda واللعبة النهائية التي يكون Pankrác هو الشخصية الرئيسية فيها. تمامًا مثل الإدخالات السابقة، تركز هذه اللعبة على الألغاز والفكاهة المجنونة، ولكن هذه المرة هناك أيضًا ألعاب حركة صغيرة وثلاثة شخصيات يمكن التحكم فيها."
     },
     {
-      "id": "r-type-tactics-i-2-cosmos-limited-edition",
-      "rawgId": null,
-      "igdbId": 276768,
-      "title": "R-Type Tactics I & II Cosmos: Limited Edition",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7dfu.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0q.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0r.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0s.jpg"
-      ],
-      "genre": "استراتيجية أدوار • تكتيكية",
-      "developers": [
-        "Granzella"
-      ],
-      "publishers": [
-        "NIS America"
-      ],
-      "releaseDate": null,
-      "releaseWindow": null,
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "Xbox",
-        "PS4",
-        "PS5",
-        "Switch"
-      ],
-      "rating": null,
-      "descriptionAr": "تتضمن تكتيكات R-Type I・II Cosmos: إصدار فاخر، وموسيقى تصويرية مكونة من قرصين، ومجموعة بطاقات فنية مفاهيمية (مجموعة من 6)، وحامل أكريليك برأس سهم R-9A، وحامل B-1D Bydo System Alpha أكريليك، وصندوق تجميع"
-    },
-    {
       "id": "re-cord-noah-fractal-of-oblivion",
       "rawgId": null,
       "igdbId": 402327,
@@ -7979,35 +10206,6 @@
       ],
       "rating": null,
       "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
-    },
-    {
-      "id": "splash-girls",
-      "rawgId": null,
-      "igdbId": 341780,
-      "title": "Splash Girls",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo71.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12f7q.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12f7r.jpg"
-      ],
-      "genre": "تصويب",
-      "developers": [
-        "qureate"
-      ],
-      "publishers": [
-        "qureate"
-      ],
-      "releaseDate": null,
-      "releaseWindow": null,
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC",
-        "Switch"
-      ],
-      "rating": null,
-      "descriptionAr": "Splash Girls هي لعبة إطلاق نار مبهجة حيث يجب عليك إنقاذ الفتيات اللاتي أصبحن عملاقات بسبب فيروس غامض. يستخدم اللاعبون مسدسًا لإطلاق اللقاح وحقنة ضخمة للوقوف في وجه الفيروس الهائج. الشيء الوحيد الذي يمكن أن ينقذ هؤلاء الفتيات العملاقات هو حقنتك السميكة للغاية!؟ مهمة إنقاذ براقة ذات نطاق وكثافة غير عاديين على وشك البدء."
     },
     {
       "id": "spook-a-boo",

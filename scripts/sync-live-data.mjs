@@ -43,6 +43,8 @@ const EXCLUDED_TITLE_KEYS = new Set([
   'princeofpersiathesandsoftimeremake',
   'gerenimot',
   'hauntedbyfemboy',
+  'splashgirls',
+  'beautifulsakurafitnessclub2',
 ]);
 
 const DLC_GAME_IDS = new Set([
@@ -69,6 +71,7 @@ const VERIFIED_OVERRIDES_BY_TITLE = {
     releaseDate: '2027-04-08', // Official PlayStation Blog announcement
     releaseWindow: null,
     tba: false,
+    platforms: ['PS5', 'Xbox', 'Switch 2', 'PC'], // Does NOT release on original Switch
   },
   stateofdecay3: {
     releaseDate: '2027-03-02', // Early Access on PC only
@@ -88,9 +91,9 @@ const VERIFIED_OVERRIDES_BY_TITLE = {
     releaseWindow: 'مارس 2027',
   },
   squadron42: {
-    releaseDate: null,
-    tba: true,
-    releaseWindow: 'الربع الثاني 2027',
+    releaseDate: '2027-06-30', // Confirmed official release date
+    releaseWindow: null,
+    tba: false,
   },
   houseflipper2pets: {
     releaseDate: '2027-02-11', // Official Steam store page
@@ -252,6 +255,9 @@ const TEXT_POLISH_RULES = [
   [/فيلم زراعي جريء/g, 'لعبة زراعة جريئة'],
   [/بناء سطح السفينة/g, 'بناء مجموعة البطاقات'],
   [/سطح السفينة/g, 'مجموعة البطاقات'],
+  [/قتال الكلاب/g, 'القتال الجوي'],
+  [/سفينة رأسمالية/g, 'سفينة حربية ضخمة'],
+  [/سفن رأسمالية/g, 'سفن حربية ضخمة'],
   [/\s+([،.؛:!؟])/g, '$1'],
   [/\s{2,}/g, ' '],
 ];
@@ -508,7 +514,7 @@ function isLikelyDlcTitle(title = '') {
 
 function isEditionOrUpdateEntry(title = '') {
   return (
-    /\b(Deluxe Edition|Digital Deluxe|Ultimate Edition|Collector'?s Edition|Premium Edition|Gold Edition)\b/i.test(
+    /\b(Deluxe Edition|Digital Deluxe|Ultimate Edition|Collector'?s Edition|Premium Edition|Gold Edition|Limited Edition|Special Edition|DX Pack|Limited Set|Premium Box|Exclusive Set|Combo Set)\b/i.test(
       title
     ) || /\b(Update|Patch|Version)\s*\d+(\.\d+)?\b/i.test(title)
   );
@@ -516,7 +522,7 @@ function isEditionOrUpdateEntry(title = '') {
 
 function isNsfwEntry(title = '', desc = '', themes = []) {
   if (Array.isArray(themes) && themes.includes(42)) return true; // IGDB Erotic theme
-  return /\b(nsfw|hentai|erotic|porn|femboy|sex with|adult only|18\+|explicit sexual)\b/i.test(
+  return /\b(nsfw|hentai|erotic|porn|femboy|sex with|adult only|18\+|explicit sexual|beautiful sakura|splash girls)\b/i.test(
     `${title} ${desc}`
   );
 }
@@ -676,17 +682,11 @@ function resolveIgdbDates(row, today, todayYear) {
     .filter(Boolean);
   const bestCoarse = sanitizeReleaseWindow(coarseRaw[0] || null, todayYear);
 
-  // Filter exact dates: ignore year-end placeholders (-12-31), and ignore quarter-end placeholders
-  // (-03-31, -06-30, -09-30) whenever a coarse window exists or multiple dates are present
+  // Only reject year-end placeholders (-12-31) automatically; keep official quarter-end dates like Squadron 42 (2027-06-30)
   const exactUpcoming = rds
     .filter((rd) => rd.date && rd.date_format === 0)
     .map((rd) => new Date(rd.date * 1000).toISOString().slice(0, 10))
-    .filter((d) => {
-      if (d < today) return false;
-      if (isYearEndPlaceholder(d)) return false;
-      if (isQuarterEndPlaceholder(d) && bestCoarse) return false;
-      return true;
-    })
+    .filter((d) => d >= today && !isYearEndPlaceholder(d))
     .sort();
 
   if (exactUpcoming.length > 0) {
@@ -737,8 +737,9 @@ async function fetchIgdbUpcomingGames(today, endWindow, todayYear, detailsCache)
     const fields =
       'fields id,name,summary,game_type,themes,hypes,first_release_date,release_dates.date,release_dates.date_format,release_dates.human,platforms,genres.name,involved_companies.developer,involved_companies.publisher,involved_companies.company.name,cover.image_id,screenshots.image_id,aggregated_rating;';
     const platFilter = 'platforms = (167,48,169,49,6,130,508,39,34)';
-    // Exclude NSFW/erotic theme (42) and non-game types (bundles=3, mods=5, episodes=6, seasons=7, packs=13, updates=14)
-    const cleanFilter = 'themes != (42) & game_type != (3,5,6,7,13,14)';
+    // Do NOT put `themes != (42)` or `game_type != (...)` in IGDB SQL — it drops rows where those fields are null!
+    // We filter themes/game_type safely in JavaScript below.
+    const EXCLUDED_GAME_TYPES = new Set([3, 5, 6, 7, 13, 14]);
 
     const q = async (body) => {
       const r = await fetchJson('https://api.igdb.com/v4/games', { method: 'POST', headers, body });
@@ -747,24 +748,28 @@ async function fetchIgdbUpcomingGames(today, endWindow, todayYear, detailsCache)
     };
 
     const hypedRows = await q(
-      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${endEpoch} & cover != null & ${platFilter} & ${cleanFilter}; sort hypes desc; limit 120;`
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${endEpoch} & cover != null & ${platFilter}; sort hypes desc; limit 160;`
     );
     const soonRows = await q(
-      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${soonEndEpoch} & cover != null & platforms = (167,48,169,49,130,508) & ${cleanFilter}; sort first_release_date asc; limit 100;`
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${soonEndEpoch} & cover != null & platforms = (167,48,169,49,130,508); sort first_release_date asc; limit 140;`
+    );
+    const soonHypedRows = await q(
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${soonEndEpoch} & cover != null & platforms = (167,48,169,49,130,508) & hypes >= 1; sort hypes desc; limit 160;`
     );
     const mobileRows = await q(
-      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${endEpoch} & cover != null & platforms = (39,34) & hypes >= 1 & ${cleanFilter}; sort hypes desc; limit 40;`
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${endEpoch} & cover != null & platforms = (39,34) & hypes >= 1; sort hypes desc; limit 40;`
     );
     const mobileSoonRows = await q(
-      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${soonEndEpoch} & cover != null & platforms = (39,34) & release_dates.date_format = 0 & ${cleanFilter}; sort first_release_date asc; limit 30;`
+      `${fields} where first_release_date >= ${startEpoch} & first_release_date <= ${soonEndEpoch} & cover != null & platforms = (39,34) & release_dates.date_format = 0; sort first_release_date asc; limit 30;`
     );
 
     const seen = new Set();
     const out = [];
-    for (const row of [...hypedRows, ...soonRows, ...mobileRows, ...mobileSoonRows]) {
+    for (const row of [...hypedRows, ...soonRows, ...soonHypedRows, ...mobileRows, ...mobileSoonRows]) {
       if (!row?.id || !row?.name || !row?.cover?.image_id || seen.has(row.id)) continue;
       seen.add(row.id);
 
+      if (row.game_type != null && EXCLUDED_GAME_TYPES.has(row.game_type)) continue;
       const title = formatGameTitle(row.name);
       const tKey = normalizeTitleKey(title);
       if (EXCLUDED_GAME_IDS.has(`igdb-${row.id}`) || EXCLUDED_TITLE_KEYS.has(tKey)) continue;
