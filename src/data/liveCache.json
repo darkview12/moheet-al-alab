@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T00:25:58.729Z",
+  "updatedAt": "2026-12-31T06:43:34.947Z",
   "source": "IGDB + RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 334,
+  "totalGames": 343,
   "games": [
     {
       "id": "arcanadea-gleam-gatherers",
@@ -3301,39 +3301,6 @@
       "descriptionAr": "Wake Up هي لعبة مغامرات مثيرة ثنائية وثلاثية الأبعاد من إنتاج R16studio. انغمس في عالم مليء بالغموض والألغاز والرعب النفسي والتوتر حيث يكون كل خيار مهمًا. هل أنت مستعد للاستيقاظ والعثور على الحقيقة أم لا."
     },
     {
-      "id": "grainlock-new-rift",
-      "rawgId": null,
-      "igdbId": 432415,
-      "title": "Grainlock: New Rift",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codth0.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701w.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701u.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701v.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701x.jpg"
-      ],
-      "genre": "مغامرة • ألعاب مستقلة",
-      "developers": [
-        "Villano Wild Studio"
-      ],
-      "publishers": [
-        "Villano Wild Studio"
-      ],
-      "releaseDate": "2027-02-15",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "Xbox",
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": null,
-      "searchAliases": [],
-      "descriptionAr": "عش مغامرة Kay في Grainlock، وهو ملاذ هادئ حيث كل شيء هادئ. تجول في المناظر الطبيعية الجميلة، واجمع الأصداف البحرية، واجمع الأخشاب، وشارك اللحظات مع أصدقاء جدد؛ نسمة من الهواء المنعش حيث الهدوء هو كل شيء... حتى ينتزعك الواقع من Grainlock ليجعلك تدفع ثمن ما فعلته."
-    },
-    {
       "id": "yu-gi-oh-tag-force-gx",
       "rawgId": null,
       "igdbId": 417178,
@@ -5501,6 +5468,41 @@
       "descriptionAr": "Back 4 Blood 2 هي لعبة إطلاق نار تعاونية مليئة بالإثارة من منظور الشخص الأول. أنشئ منظفًا مخصصًا بعتاد مخصص، واكبح جماح الحشد بقدرات قتالية فريدة وقابلة للتكيف، وساعد المجتمع على استعادة السيطرة على Ridden."
     },
     {
+      "id": "bubble-hero-the-five-elements",
+      "rawgId": null,
+      "igdbId": 439132,
+      "title": "Bubble Hero: The Five Elements",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe2r5.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17s51.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17s52.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17s55.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17s56.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17s53.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17s54.jpg"
+      ],
+      "genre": "تقمص أدوار • محاكاة",
+      "developers": [
+        "Dragonark Studios"
+      ],
+      "publishers": [
+        "Dragonark Studios"
+      ],
+      "releaseDate": "2027-05-31",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Android",
+        "PC"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=tH2je7-vAGQ",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "squadron-42",
       "rawgId": null,
       "igdbId": 19128,
@@ -6170,40 +6172,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=ek43hhb5ItI",
       "searchAliases": [],
       "descriptionAr": "Exterminauts هي لعبة إطلاق نار تعاونية من منظور شخص ثالث في وضع لاعب ضد البيئة (PvE) تستخدم أدوات كهربائية مسلحة وأدوات علمية مجنونة لإبادة الآفات الغريبة. احصل على عقود MegaCorp وسط اشتباكات السيطرة على الطاقة، بينما يعطل تعطش الكائنات الفضائية للبلازما متعددة الأشكال الخطط. لكمة في. تنظيف. الحصول على أموال."
-    },
-    {
-      "id": "farsight",
-      "rawgId": null,
-      "igdbId": 403852,
-      "title": "Farsight",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5fv.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kba.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13kbk.jpg"
-      ],
-      "genre": "مغامرة • ألعاب مستقلة",
-      "developers": [
-        "Studio Noori"
-      ],
-      "publishers": [
-        "Studio Noori"
-      ],
-      "releaseDate": null,
-      "releaseWindow": "2027",
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "PC"
-      ],
-      "rating": null,
-      "trailerUrl": "https://www.youtube.com/watch?v=Ek-g7NcVgzM",
-      "searchAliases": [],
-      "descriptionAr": "هناك خطأ كبير في عينيك. يقوم فحص العين الروتيني بسحبك إلى المنزل داخل الجهاز. احذر. الأرقام الموجودة في الصورة أقرب مما تبدو."
     },
     {
       "id": "fate-trigger",
@@ -10527,6 +10495,41 @@
       "descriptionAr": "قم بسحق المخلوقات المتحولة وتفجيرها، واستعادة الحدائق الموبوءة والدفاع عن منطقة بلوملاند التي كانت هادئة في السابق في لعبة الأركيد المحمومة المنفردة أو التعاونية المحلية هذه. اجمع الموارد، وزرع الزهور، وأطعم الحيوانات، وأكمل أعمال الحديقة، وأتقن المستويات المصنوعة يدويًا بصعوبة تكيفية."
     },
     {
+      "id": "breathedge-2",
+      "rawgId": null,
+      "igdbId": 252870,
+      "title": "Breathedge 2",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct26.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwph.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpg.jpg"
+      ],
+      "genre": "تقمص أدوار • محاكاة",
+      "developers": [
+        "RedRuins Softworks"
+      ],
+      "publishers": [
+        "HypeTrain Digital"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=behQy6l5Eus",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "brightfall",
       "rawgId": null,
       "igdbId": 378215,
@@ -10751,6 +10754,43 @@
       "descriptionAr": "انغمس في تجربة عالم مفتوح واقعي وابحث عن طريقك للخروج من أنقاض عالم يحتضر. البقاء على قيد الحياة من التهديدات من المصابين، والأحياء، والأهم من ذلك، البرية. قاتل أو تعاون مع الآخرين، وقم ببناء أراضيك الخاصة. قم ببناء عالم ما بعد نهاية العالم الجديد الخاص بك."
     },
     {
+      "id": "cutout-village",
+      "rawgId": null,
+      "igdbId": 366620,
+      "title": "Cutout Village",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafus.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mo.jpg"
+      ],
+      "genre": "محاكاة • ألعاب مستقلة",
+      "developers": [
+        "DevilishGames"
+      ],
+      "publishers": [
+        "DevilishGames"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=aR2Lawc9Uok",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "deadzone-rogue-2",
       "rawgId": null,
       "igdbId": 403822,
@@ -10858,6 +10898,43 @@
       "trailerUrl": null,
       "searchAliases": [],
       "descriptionAr": "كن التنين! قم بتخصيص وترقية والسيطرة على عالم خيالي واسع. دمر القلاع، وحارب الأعداء، واجمع الكنوز، وحكم عوالم التنين!"
+    },
+    {
+      "id": "dragon-s-brew",
+      "rawgId": null,
+      "igdbId": 317112,
+      "title": "Dragon's Brew",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx70.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4m.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4s.jpg"
+      ],
+      "genre": "تقمص أدوار • محاكاة",
+      "developers": [
+        "Radic Creative"
+      ],
+      "publishers": [
+        "Radic Creative"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=W5X_tfviFbA",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "dumb-ways-to-party",
@@ -11028,6 +11105,40 @@
       "trailerUrl": null,
       "searchAliases": [],
       "descriptionAr": "لعبة رعب أوتومي تجري أحداثها في قرية ذات طقوس من عالم آخر. طوكيو، 202X. في يوم عيد ميلادك العشرين، تصلك رسالة واحدة. لم تتعرف على اسم المرسل، لكن عنوان المرسل يحمل اسم القرية التي كان من المفترض أن تختفي..."
+    },
+    {
+      "id": "into-the-fire",
+      "rawgId": null,
+      "igdbId": 322703,
+      "title": "Into the Fire",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtdw.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12o9y.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12o9u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12o9w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12oa1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12oa2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12oa0.jpg"
+      ],
+      "genre": "مغامرة • ألعاب مستقلة",
+      "developers": [
+        "Starward Industries"
+      ],
+      "publishers": [
+        "Starward Industries"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "PC"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=CM_VJ41OTVg",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "lightsup",
@@ -11290,6 +11401,42 @@
       "descriptionAr": "Neebota: 99 Fails هي مغامرة سريالية ثلاثية الأبعاد تتضمن تحديات صعبة على المنصات الدقيقة ثنائية الأبعاد. استكشف كابوس Zeebo المتكرر، واتقن أشكاله المتغيرة، واكتشف قصته، مع موسيقى David Wise."
     },
     {
+      "id": "out-and-about",
+      "rawgId": null,
+      "igdbId": 161379,
+      "title": "Out and About",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaam7.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3pr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3py.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3p1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3p6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3pb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3q3.jpg"
+      ],
+      "genre": "تقمص أدوار • محاكاة",
+      "developers": [
+        "Yaldi Games"
+      ],
+      "publishers": [
+        "Yaldi Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=3MwACF_kWHw",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "overserved-food-fighters",
       "rawgId": null,
       "igdbId": 398995,
@@ -11365,6 +11512,43 @@
       "descriptionAr": "انتقل إلى حفلة البطريق النهائية! كسر الجليد واستمتع بوقتك في الحديقة! انضم إلى الحفلة المكونة من 20 لاعبًا لتكون النجم! متعة متفجرة في 10 دقائق فقط"
     },
     {
+      "id": "phasmophobia",
+      "rawgId": null,
+      "igdbId": 132516,
+      "title": "Phasmophobia",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coamcz.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuwfj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuwfk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuwfl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuwfm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuwfn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuwfo.jpg"
+      ],
+      "genre": "ألغاز • تكتيكية",
+      "developers": [
+        "Kinetic Games"
+      ],
+      "publishers": [
+        "Kinetic Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=sRa9oeo5KiY",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "polda-8",
       "rawgId": null,
       "igdbId": 291104,
@@ -11397,6 +11581,43 @@
       "descriptionAr": "إنها المشاركة الثمانية في سلسلة مغامرات النقطة والنقر Polda واللعبة النهائية التي يكون Pankrác هو الشخصية الرئيسية فيها. تمامًا مثل الإدخالات السابقة، تركز هذه اللعبة على الألغاز والفكاهة المجنونة، ولكن هذه المرة هناك أيضًا ألعاب حركة صغيرة وثلاثة شخصيات يمكن التحكم فيها."
     },
     {
+      "id": "puzkin-magnetic-odyssey",
+      "rawgId": null,
+      "igdbId": 326506,
+      "title": "Puzkin: Magnetic Odyssey",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co96ry.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuw4s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuw4u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuw4g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuw4w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuw4v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuw4x.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Tokkun Studio"
+      ],
+      "publishers": [
+        "Tokkun Studio"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Android",
+        "PC",
+        "iOS",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=bc5ED4cDOc0",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
       "id": "re-cord-noah-fractal-of-oblivion",
       "rawgId": null,
       "igdbId": 402327,
@@ -11422,6 +11643,80 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Ts8bB60m6z8",
       "searchAliases": [],
       "descriptionAr": "لعبة أوتومي قادمة يجري تطويرها للإصدار العالمي في عام 2026 لجهاز Nintendo Switch. إنه تعاون بين AmuLit و Soyogi Fractal، وهو مشروع توليف صوتي من صنع Yuki Kaji."
+    },
+    {
+      "id": "relic-abyss",
+      "rawgId": null,
+      "igdbId": 307089,
+      "title": "Relic Abyss",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coal79.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg7x.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg81.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg7y.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg80.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg82.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg7z.jpg"
+      ],
+      "genre": "تقمص أدوار • ألعاب مستقلة",
+      "developers": [
+        "Reverse Loop"
+      ],
+      "publishers": [
+        "Mameshiba Games"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=dpoEqhe7kws",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "reloadian",
+      "rawgId": null,
+      "igdbId": 389223,
+      "title": "Reloadian",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobhro.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p88.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p89.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8c.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8g.jpg"
+      ],
+      "genre": "منصات • قتال سريع",
+      "developers": [
+        "BucketPlay"
+      ],
+      "publishers": [
+        "BucketPlay"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=FoTK7pzCFFE",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "road-truckers-new-beginning",
@@ -11695,6 +11990,42 @@
       "trailerUrl": "https://www.youtube.com/watch?v=TUlmtHtLqUo",
       "searchAliases": [],
       "descriptionAr": "في جزيرة شيرين النائية، يصل ماجد، وهو متدرب شاب في علم الأحياء، إلى مركز أبحاث البيان، متوقعًا تحقيق إنجازات علمية. لكن رحلته تتحول إلى نزول إلى الغموض حيث يكتشف حقائق مرعبة، حيث يمتزج الواقع بالأوهام، ليكشف مع كل خطوة المزيد من الأسرار."
+    },
+    {
+      "id": "terminal-war",
+      "rawgId": null,
+      "igdbId": 403368,
+      "title": "Terminal War",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4pk.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ie2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ie3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13idw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13idx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13idy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13idz.jpg"
+      ],
+      "genre": "ألعاب مستقلة",
+      "developers": [
+        "Albatross Interactive"
+      ],
+      "publishers": [
+        "Albatross Interactive"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=dWdhxiAmNtA",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "the-obsessive-shadow-chapter-2",
