@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T12:34:36.852Z",
+  "updatedAt": "2026-12-31T18:29:19.903Z",
   "source": "IGDB + RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 344,
+  "totalGames": 342,
   "games": [
     {
       "id": "arcanadea-gleam-gatherers",
@@ -1088,40 +1088,6 @@
       "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
-      "id": "catfinity",
-      "rawgId": null,
-      "igdbId": 436281,
-      "title": "Catfinity",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzg9.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17fxu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17fxt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17fxw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17fxv.jpg"
-      ],
-      "genre": "تقمص أدوار • محاكاة",
-      "developers": [
-        "Catfinity Studios"
-      ],
-      "publishers": [
-        "Catfinity Studios"
-      ],
-      "releaseDate": "2027-01-19",
-      "releaseWindow": null,
-      "tba": false,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "Android",
-        "PC",
-        "iOS"
-      ],
-      "rating": null,
-      "trailerUrl": "https://www.youtube.com/watch?v=wPXDE7uHKsU",
-      "searchAliases": [],
-      "descriptionAr": "Catfinity عبارة عن لعبة آر بي جي مريحة للقطط خاملة من فن البكسل تحتوي على 21 سلالة و35 وظيفة للقطط وزنزانة لخمس قطط وحفلات مداهمة وحانة وحدائق وحيوانات المزرعة التي تربيها قططك وتركبها في معارك World Boss المشتركة وصيد الأسماك و322 وحشًا متطورًا."
-    },
-    {
       "id": "shutter-story",
       "rawgId": 1021136,
       "igdbId": 358396,
@@ -1791,6 +1757,38 @@
       "isEarlyAccess": false,
       "platforms": [
         "PC"
+      ],
+      "rating": null,
+      "trailerUrl": null,
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
+    {
+      "id": "crown-banner",
+      "rawgId": null,
+      "igdbId": 440173,
+      "title": "Crown & Banner",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe43m.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17vut.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17vur.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17vuu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17vuw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17vus.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17vuv.jpg"
+      ],
+      "genre": "استراتيجية فورية • استراتيجية",
+      "developers": [],
+      "publishers": [],
+      "releaseDate": "2027-01-25",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Android",
+        "PC",
+        "iOS"
       ],
       "rating": null,
       "trailerUrl": null,
@@ -9595,8 +9593,10 @@
       "isDlc": false,
       "isEarlyAccess": false,
       "platforms": [
+        "Switch 2",
         "PC",
-        "PS5"
+        "PS5",
+        "Switch"
       ],
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=ijIg_qm3SmU",
@@ -10529,41 +10529,6 @@
       "descriptionAr": "قم بسحق المخلوقات المتحولة وتفجيرها، واستعادة الحدائق الموبوءة والدفاع عن منطقة بلوملاند التي كانت هادئة في السابق في لعبة الأركيد المحمومة المنفردة أو التعاونية المحلية هذه. اجمع الموارد، وزرع الزهور، وأطعم الحيوانات، وأكمل أعمال الحديقة، وأتقن المستويات المصنوعة يدويًا بصعوبة تكيفية."
     },
     {
-      "id": "breathedge-2",
-      "rawgId": null,
-      "igdbId": 252870,
-      "title": "Breathedge 2",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct26.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwph.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpg.jpg"
-      ],
-      "genre": "تقمص أدوار • محاكاة",
-      "developers": [
-        "RedRuins Softworks"
-      ],
-      "publishers": [
-        "HypeTrain Digital"
-      ],
-      "releaseDate": null,
-      "releaseWindow": null,
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "rating": null,
-      "trailerUrl": "https://www.youtube.com/watch?v=behQy6l5Eus",
-      "searchAliases": [],
-      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
-    },
-    {
       "id": "brightfall",
       "rawgId": null,
       "igdbId": 378215,
@@ -11395,42 +11360,6 @@
       "trailerUrl": null,
       "searchAliases": [],
       "descriptionAr": "Neebota: 99 Fails هي مغامرة سريالية ثلاثية الأبعاد تتضمن تحديات صعبة على المنصات الدقيقة ثنائية الأبعاد. استكشف كابوس Zeebo المتكرر، واتقن أشكاله المتغيرة، واكتشف قصته، مع موسيقى David Wise."
-    },
-    {
-      "id": "out-and-about",
-      "rawgId": null,
-      "igdbId": 161379,
-      "title": "Out and About",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaam7.jpg",
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3pr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3py.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3p1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3p6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3pb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3q3.jpg"
-      ],
-      "genre": "تقمص أدوار • محاكاة",
-      "developers": [
-        "Yaldi Games"
-      ],
-      "publishers": [
-        "Yaldi Games"
-      ],
-      "releaseDate": null,
-      "releaseWindow": null,
-      "tba": true,
-      "isDlc": false,
-      "isEarlyAccess": false,
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "rating": null,
-      "trailerUrl": "https://www.youtube.com/watch?v=3MwACF_kWHw",
-      "searchAliases": [],
-      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "overserved-food-fighters",
