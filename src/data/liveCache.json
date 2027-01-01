@@ -1,9 +1,42 @@
 {
-  "updatedAt": "2027-01-01T12:32:51.949Z",
+  "updatedAt": "2027-01-01T18:23:39.483Z",
   "source": "IGDB + RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 299,
+  "totalGames": 300,
   "games": [
+    {
+      "id": "fourafts",
+      "rawgId": null,
+      "igdbId": 440454,
+      "title": "FouRafts",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe4cb.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17wev.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17weu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17wet.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17wes.jpg"
+      ],
+      "genre": "محاكاة • مغامرة",
+      "developers": [
+        "Maria"
+      ],
+      "publishers": [
+        "Phoenix Reborn Games"
+      ],
+      "releaseDate": "2027-01-01",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "rating": null,
+      "trailerUrl": null,
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
+    },
     {
       "id": "arcanadea-gleam-gatherers",
       "rawgId": null,
