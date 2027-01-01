@@ -16,7 +16,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:10.791Z"
+    "fetchedAt": "2027-01-01T12:32:03.127Z"
   },
   "264720": {
     "hasRawDescription": true,
@@ -41,7 +41,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:14.315Z"
+    "fetchedAt": "2027-01-01T12:32:06.596Z"
   },
   "471026": {
     "hasRawDescription": true,
@@ -57,7 +57,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:11.494Z"
+    "fetchedAt": "2027-01-01T12:32:03.903Z"
   },
   "482919": {
     "hasRawDescription": true,
@@ -90,7 +90,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:13.589Z"
+    "fetchedAt": "2027-01-01T12:32:05.921Z"
   },
   "962150": {
     "hasRawDescription": true,
@@ -106,7 +106,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:16.739Z"
+    "fetchedAt": "2027-01-01T12:32:08.815Z"
   },
   "964145": {
     "hasRawDescription": true,
@@ -123,7 +123,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:28.383Z"
+    "fetchedAt": "2027-01-01T12:32:23.456Z"
   },
   "973370": {
     "hasRawDescription": true,
@@ -139,7 +139,7 @@
     "tba": true,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:25.746Z"
+    "fetchedAt": "2027-01-01T12:32:20.701Z"
   },
   "973389": {
     "hasRawDescription": true,
@@ -151,7 +151,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:23.502Z"
+    "fetchedAt": "2027-01-01T12:32:15.698Z"
   },
   "973539": {
     "hasRawDescription": true,
@@ -167,7 +167,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:12.334Z"
+    "fetchedAt": "2027-01-01T12:32:04.654Z"
   },
   "994083": {
     "hasRawDescription": true,
@@ -181,7 +181,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:19.800Z"
+    "fetchedAt": "2027-01-01T12:32:12.579Z"
   },
   "1004517": {
     "hasRawDescription": true,
@@ -197,7 +197,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:16.038Z"
+    "fetchedAt": "2027-01-01T12:32:08.070Z"
   },
   "1008979": {
     "hasRawDescription": true,
@@ -213,7 +213,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:19.163Z"
+    "fetchedAt": "2027-01-01T12:32:11.840Z"
   },
   "1009837": {
     "hasRawDescription": true,
@@ -227,7 +227,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:27.852Z"
+    "fetchedAt": "2027-01-01T12:32:22.681Z"
   },
   "1011366": {
     "hasRawDescription": true,
@@ -243,7 +243,7 @@
     "tba": true,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:27.022Z"
+    "fetchedAt": "2027-01-01T12:32:21.737Z"
   },
   "1015411": {
     "hasRawDescription": true,
@@ -257,7 +257,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:15.291Z"
+    "fetchedAt": "2027-01-01T12:32:07.419Z"
   },
   "1015421": {
     "hasRawDescription": true,
@@ -273,7 +273,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:12.973Z"
+    "fetchedAt": "2027-01-01T12:32:05.228Z"
   },
   "1015575": {
     "hasRawDescription": false,
@@ -299,19 +299,23 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:17.535Z"
+    "fetchedAt": "2027-01-01T12:32:09.519Z"
   },
   "1017176": {
-    "hasRawDescription": false,
-    "rawDescriptionSample": "",
+    "hasRawDescription": true,
+    "rawDescriptionSample": "METRO 2039 is the next landmark FPS from acclaimed storytellers, 4A Games. Journey into the dark heart of post-apocalyptic Moscow in a harrowing conflict for the very soul of the Metro.",
     "descriptionAr": "",
-    "developers": [],
-    "publishers": [],
+    "developers": [
+      "4A Games"
+    ],
+    "publishers": [
+      "Deep Silver"
+    ],
     "released": "2027-02-04",
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:18.566Z"
+    "fetchedAt": "2027-01-01T12:32:10.680Z"
   },
   "1018013": {
     "hasRawDescription": false,
@@ -339,7 +343,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:18.180Z"
+    "fetchedAt": "2027-01-01T12:32:09.838Z"
   },
   "1018058": {
     "hasRawDescription": true,
@@ -355,7 +359,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:21.938Z"
+    "fetchedAt": "2027-01-01T12:32:14.398Z"
   },
   "1018060": {
     "hasRawDescription": true,
@@ -369,7 +373,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:25.104Z"
+    "fetchedAt": "2027-01-01T12:32:19.484Z"
   },
   "1018090": {
     "hasRawDescription": true,
@@ -385,7 +389,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:22.809Z"
+    "fetchedAt": "2027-01-01T12:32:15.060Z"
   },
   "1018092": {
     "hasRawDescription": true,
@@ -417,7 +421,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:20.901Z"
+    "fetchedAt": "2027-01-01T12:32:13.335Z"
   },
   "1018094": {
     "hasRawDescription": true,
@@ -433,7 +437,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:24.046Z"
+    "fetchedAt": "2027-01-01T12:32:16.515Z"
   },
   "1018106": {
     "hasRawDescription": false,
@@ -445,7 +449,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:24.352Z"
+    "fetchedAt": "2027-01-01T12:32:16.849Z"
   },
   "1019803": {
     "hasRawDescription": false,
@@ -495,7 +499,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:29.274Z"
+    "fetchedAt": "2027-01-01T12:32:24.321Z"
   },
   "1020431": {
     "hasRawDescription": true,
@@ -511,7 +515,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:38.304Z"
+    "fetchedAt": "2027-01-01T12:32:37.591Z"
   },
   "1020693": {
     "hasRawDescription": true,
@@ -527,7 +531,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:30.818Z"
+    "fetchedAt": "2027-01-01T12:32:29.044Z"
   },
   "1020761": {
     "hasRawDescription": true,
@@ -543,7 +547,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:39.216Z"
+    "fetchedAt": "2027-01-01T12:32:38.387Z"
   },
   "1021086": {
     "hasRawDescription": true,
@@ -559,7 +563,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:32.995Z"
+    "fetchedAt": "2027-01-01T12:32:31.577Z"
   },
   "1021122": {
     "hasRawDescription": true,
@@ -575,7 +579,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:34.503Z"
+    "fetchedAt": "2027-01-01T12:32:33.058Z"
   },
   "1021123": {
     "hasRawDescription": true,
@@ -591,7 +595,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:33.694Z"
+    "fetchedAt": "2027-01-01T12:32:32.470Z"
   },
   "1021124": {
     "hasRawDescription": true,
@@ -607,7 +611,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:31.432Z"
+    "fetchedAt": "2027-01-01T12:32:29.632Z"
   },
   "1021136": {
     "hasRawDescription": true,
@@ -623,7 +627,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:37.506Z"
+    "fetchedAt": "2027-01-01T12:32:36.806Z"
   },
   "1021137": {
     "hasRawDescription": true,
@@ -639,7 +643,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:36.697Z"
+    "fetchedAt": "2027-01-01T12:32:35.950Z"
   },
   "1021183": {
     "hasRawDescription": false,
@@ -667,7 +671,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:29.897Z"
+    "fetchedAt": "2027-01-01T12:32:28.425Z"
   },
   "1021345": {
     "hasRawDescription": true,
@@ -683,7 +687,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:35.216Z"
+    "fetchedAt": "2027-01-01T12:32:33.763Z"
   },
   "1021412": {
     "hasRawDescription": true,
@@ -699,7 +703,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:35.963Z"
+    "fetchedAt": "2027-01-01T12:32:35.193Z"
   },
   "1021515": {
     "hasRawDescription": true,
@@ -715,7 +719,7 @@
     "tba": false,
     "screenshotsFetched": false,
     "extraScreenshots": [],
-    "fetchedAt": "2027-01-01T06:46:32.296Z"
+    "fetchedAt": "2027-01-01T12:32:30.309Z"
   },
   "1021532": {
     "hasRawDescription": true,
