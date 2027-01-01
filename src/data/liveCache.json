@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T00:26:06.773Z",
+  "updatedAt": "2027-01-01T06:46:52.350Z",
   "source": "IGDB + RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 298,
+  "totalGames": 299,
   "games": [
     {
       "id": "arcanadea-gleam-gatherers",
@@ -6953,6 +6953,43 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Er73I15tbls",
       "searchAliases": [],
       "descriptionAr": "رعب البقاء السريالي في عالم يقف بين الواقع والأحلام. اكتشف كل ألغاز العالم المظلم، واهرب من مخاوفك، واستكشف العالم المرعب حيث لم تعد النار مشتعلة."
+    },
+    {
+      "id": "bel-s-fanfare",
+      "rawgId": null,
+      "igdbId": 385696,
+      "title": "Bel's Fanfare",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobak5.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11bf6.jpg"
+      ],
+      "genre": "تقمص أدوار • مغامرة",
+      "developers": [
+        "Chibig"
+      ],
+      "publishers": [
+        "Chibig"
+      ],
+      "releaseDate": null,
+      "releaseWindow": null,
+      "tba": true,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=uBnssGAm700",
+      "searchAliases": [],
+      "descriptionAr": "Bel's Fanfare هي لعبة تقمص أدوار تتميز باستكشاف عميق وغني وقتال معبر. ستلعب دور Bel، منظف الهالة الجديد للسفينة الفاخرة The Witch of the Sea."
     },
     {
       "id": "bestiario",
