@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T00:26:38.874Z",
+  "updatedAt": "2027-01-02T06:26:42.831Z",
   "source": "IGDB + RAWG.io",
   "timezone": "Asia/Riyadh",
-  "totalGames": 299,
+  "totalGames": 300,
   "games": [
     {
       "id": "arcanadea-gleam-gatherers",
@@ -168,6 +168,32 @@
       "trailerUrl": "https://www.youtube.com/watch?v=u007omgMhvA",
       "searchAliases": [],
       "descriptionAr": "الأهرامات هي لعبة منصات مليئة بالحركة والألغاز حيث يجب على المستكشف الهروب من الأهرامات بالغنيمة. يتم وضع كل مستوى على شاشة واحدة: يمسك المستكشف بالمفتاح لفتح باب الخروج، ويجمع الذهب ويحاول المغادرة قبل نفاد الساعة. تقوم المجرفة بإنشاء وهدم الكتل الحجرية التي تكون بمثابة غطاء وسلالم وجسور ضد الثعابين والجعارين والجماجم الطائرة والكرات النارية والمسامير. مسدس و TNT يكملان المعدات. يتميز هذا الإصدار برسومات عالية الدقة ومحرر مستوى يمكن مشاركة مستوياته كرموز نصية."
+    },
+    {
+      "id": "counter-vector-salvage-protocol",
+      "rawgId": null,
+      "igdbId": 440653,
+      "title": "Counter Vector: Salvage Protocol",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe4jk.jpg",
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17x3h.jpg"
+      ],
+      "genre": "تصويب",
+      "developers": [],
+      "publishers": [],
+      "releaseDate": "2027-01-08",
+      "releaseWindow": null,
+      "tba": false,
+      "isDlc": false,
+      "isEarlyAccess": false,
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "rating": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=E-sWrC2k14U",
+      "searchAliases": [],
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "idlescape",
@@ -2182,7 +2208,7 @@
       "rating": null,
       "trailerUrl": "https://www.youtube.com/watch?v=pDwHvFIzFZA",
       "searchAliases": [],
-      "descriptionAr": "Fate/EXTRA Record هو تاريخ الحرب التي خاضها السحرة المعاصرون الذين يراهنون بوجودهم على الروابط التي يشكلونها والرغبات التي يحملونها. تتكشف هذه القصة العاطفية بأسلوب فني أنيق مُعاد تصوره ونظام معركة استراتيجي جديد. أول لعبة تقمص أدوار حقيقية في سلسلة Fate تولد من جديد! معلومات إضافية: طبعة جديدة من 2010s Fate/Extra على PSP بواسطة TYPE-MOON studio BB، تم الإعلان عنها في الأصل في عام 2020. ستتميز طريقة اللعب بتغييرات كبيرة، من بينها استبدال ميكانيكي Rock-Paper-Scissor الأصلي بأوامر عمل تستهلك AP. تم إعادة تصميم الرسومات بالكامل من البداية. ستعود العديد من الشخصيات من Fate/Extra الأصلية، مثل Sabre وArcher وCaster وRider وHakuno Kishinami (كل من الأبطال الذكور والإناث) وTohsaka Rin وMatou Shinji وRani VIII."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "i-want-to-play-the-villain",
@@ -7380,7 +7406,7 @@
       "rating": null,
       "trailerUrl": null,
       "searchAliases": [],
-      "descriptionAr": "Daba: Land of Water Scar هي مغامرة حركة جميلة تشبه الأرواح تحكي قصة دمية ذات مظهر بشري تستكشف مدينة Guge القديمة خلال نهاية العالم الوشيكة. من خلال خوض معركة مع مجموعة من الأعداء المروعين، سيكشف قصة هذا العالم المدمر وقصة نفسه. Daba: Land of Water Scar هو عنوان جديد من Dark Star. يحكي قصة دمية من الطين تشبه الإنسان. عندما يكون العالم على وشك الانهيار، تتتبع الدمية مكان وجود شظايا المياه داخل المدينة القديمة، وطوال رحلتها لهزيمة الأعداء والبحث عن إجابات، تكشف قصة العالم والنفس. تتميز اللعبة بمناظر طبيعية مختلفة بما في ذلك الآثار المهجورة والمدينة القديمة الرائعة والسجن الكئيب والوادي المتصدع الشاسع وحقل الثلج الممتد والغابة القاتلة والمدينة العائمة. المستويات غير الخطية مترابطة ومتميزة ومعقدة."
+      "descriptionAr": "لم يُنشر وصف رسمي لهذه اللعبة بعد."
     },
     {
       "id": "decrepit",
